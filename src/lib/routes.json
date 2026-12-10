@@ -1,0 +1,167 @@
+[
+  {
+    "route": "/about",
+    "name": "About",
+    "title": "About us — Buddy4Study"
+  },
+  {
+    "route": "/admissions",
+    "name": "Admissions",
+    "title": "Admissions — Buddy4Study"
+  },
+  {
+    "route": "/applications",
+    "name": "Applications",
+    "title": "Applications — Buddy4Study"
+  },
+  {
+    "route": "/articles",
+    "name": "Articles",
+    "title": "Articles — Buddy4Study"
+  },
+  {
+    "route": "/ask-sparky",
+    "name": "AskSparky",
+    "title": "Ask Sparky — Buddy4Study"
+  },
+  {
+    "route": "/brand-codevya",
+    "name": "BrandCodevya",
+    "title": "Codevya — Partner page — Buddy4Study"
+  },
+  {
+    "route": "/buddy-prerna",
+    "name": "BuddyPrerna",
+    "title": "BuddyPrerna — Buddy4Study"
+  },
+  {
+    "route": "/community",
+    "name": "Community",
+    "title": "Community — Buddy4Study"
+  },
+  {
+    "route": "/contact",
+    "name": "Contact",
+    "title": "Write to us — Buddy4Study"
+  },
+  {
+    "route": "/courses",
+    "name": "Courses",
+    "title": "Academic courses — Buddy4Study"
+  },
+  {
+    "route": "/dashboard",
+    "name": "Dashboard",
+    "title": "Home — Buddy4Study"
+  },
+  {
+    "route": "/documents",
+    "name": "Documents",
+    "title": "Documents — Buddy4Study"
+  },
+  {
+    "route": "/ebooks",
+    "name": "Ebooks",
+    "title": "Ebooks — Buddy4Study"
+  },
+  {
+    "route": "/help",
+    "name": "Help",
+    "title": "Help centre — Buddy4Study"
+  },
+  {
+    "route": "/institute-detail",
+    "name": "InstituteDetail",
+    "title": "Institute detail — Buddy4Study"
+  },
+  {
+    "route": "/job-detail",
+    "name": "JobDetail",
+    "title": "Software engineering intern at Codevya — Buddy4Study"
+  },
+  {
+    "route": "/jobs",
+    "name": "Jobs",
+    "title": "Jobs — Buddy4Study"
+  },
+  {
+    "route": "/loans",
+    "name": "Loans",
+    "title": "Education loans — Buddy4Study"
+  },
+  {
+    "route": "/login",
+    "name": "Login",
+    "title": "Log in — Buddy4Study"
+  },
+  {
+    "route": "/",
+    "name": "Main",
+    "title": "Buddy4Study — Home"
+  },
+  {
+    "route": "/genz",
+    "name": "MainGenZ",
+    "title": "Buddy4Study — Home (Gen Z)"
+  },
+  {
+    "route": "/matches",
+    "name": "Matches",
+    "title": "Matches — Buddy4Study"
+  },
+  {
+    "route": "/news",
+    "name": "News",
+    "title": "B4S in news — Buddy4Study"
+  },
+  {
+    "route": "/offers",
+    "name": "Offers",
+    "title": "Student offers — Buddy4Study"
+  },
+  {
+    "route": "/partner-form",
+    "name": "PartnerForm",
+    "title": "Partner form — Buddy4Study"
+  },
+  {
+    "route": "/partners",
+    "name": "Partners",
+    "title": "Partners — Buddy4Study"
+  },
+  {
+    "route": "/profile",
+    "name": "Profile",
+    "title": "Profile — Buddy4Study"
+  },
+  {
+    "route": "/provider-detail",
+    "name": "ProviderDetail",
+    "title": "Sitara Foundation — Partner page — Buddy4Study"
+  },
+  {
+    "route": "/scholarship-detail",
+    "name": "ScholarshipDetail",
+    "title": "Scholarship detail — Buddy4Study"
+  },
+  {
+    "route": "/scholarships",
+    "name": "Scholarships",
+    "title": "Scholarships — Buddy4Study"
+  },
+  {
+    "route": "/settings",
+    "name": "Settings",
+    "title": "Settings — Buddy4Study"
+  },
+  {
+    "route": "/team",
+    "name": "Team",
+    "title": "Our team — Buddy4Study"
+  },
+  {
+    "route": "/webinars",
+    "name": "Webinars",
+    "title": "Webinars — Buddy4Study"
+  }
+]
