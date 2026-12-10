@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+
+.cl-fab{position:fixed;right:24px;bottom:24px;z-index:80}
+.cl-fab-btn{width:60px;height:60px;border-radius:999px;border:1px solid hsl(var(--border));background:hsl(var(--surface));box-shadow:var(--shadow-lg);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:transform .15s ease-out,box-shadow .15s ease-out}
+.cl-fab-btn:hover{transform:translateY(-2px)}
+.cl-fab-dot{position:absolute;right:4px;top:4px;width:12px;height:12px;border-radius:999px;background:hsl(152 55% 42%);border:2px solid hsl(var(--surface))}
+.cl-chip{transition:background-color .15s,border-color .15s}.cl-chip:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+
+.pf-dl{transition:background-color .15s,color .15s}.pf-dl:hover{background:hsl(var(--primary) / .06)!important;color:hsl(var(--primary))!important}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+/*X*/
+@media (max-width: 900px){
+ .app-side{flex:0 0 0!important;width:0!important;min-height:0!important;border:0!important;align-self:auto!important}
+ .app-side-in{position:static!important}
+ .b4s:has(.app-side){padding-bottom:76px}
+ .b4s .cl-fab{bottom:84px!important;right:16px!important}
+ .b4s [style*="padding: 28px"]{padding-left:16px!important;padding-right:16px!important}
+}
+@media (max-width: 640px){
+ .pf-card{padding:20px 16px!important}
+ .pf-id{flex-direction:column;align-items:flex-start!important;gap:12px!important}
+ .pf-card [style*="height: 26px"]{white-space:nowrap}
+}
+@media (max-width: 640px){
+ nav[aria-label="Profile sections"]{flex:1 1 100%!important;max-width:none!important;flex-direction:row!important;overflow-x:auto;border-right:0!important;padding:0 0 4px!important;gap:6px!important;scrollbar-width:none}
+ nav[aria-label="Profile sections"] > span{display:none}
+ nav[aria-label="Profile sections"] button{flex:0 0 auto!important;border:1px solid hsl(var(--border))!important;border-radius:999px!important;height:40px!important;white-space:nowrap}
+}
+/*/X*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; display: flex; flex-wrap: wrap; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px">
+<div class="app-side" style="flex: 0 0 auto; background: hsl(var(--sidebar-background)); border-right: 1px solid hsl(var(--sidebar-border)); align-self: stretch; min-height: 100vh">
+<div class="app-side-in" style="position: sticky; top: 0"><dc-import name="AppSidebar" active="profile" hint-size="100%,900px"></dc-import></div>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<dc-import name="AppTopbar" title="Profile" hint-size="100%,64px"></dc-import>
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<section class="pf-card" aria-label="Profile summary" style="position: relative; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 16px; box-shadow: var(--shadow-sm); padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div class="pf-id" style="display: flex; align-items: center; gap: 18px; min-width: 0">
+<img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22%3E%3Cdefs%3E%3CclipPath id=%22c%22%3E%3Ccircle cx=%2260%22 cy=%2260%22 r=%2260%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path=%22url(%23c)%22%3E%3Crect width=%22120%22 height=%22120%22 fill=%22%23F6E7B8%22/%3E%3Ccircle cx=%2296%22 cy=%2222%22 r=%2226%22 fill=%22%23F2D98A%22/%3E%3Cpath d=%22M28 50c0-22 14-34 32-34s32 12 32 34v44H28z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M14 120c4-24 22-34 46-34s42 10 46 34z%22 fill=%22%238A4A2A%22/%3E%3Cpath d=%22M48 80h24v14c0 6-5 10-12 10s-12-4-12-10z%22 fill=%22%23B97F5A%22/%3E%3Cpath d=%22M52 96l8 10 8-10%22 fill=%22none%22 stroke=%22%23F6E7B8%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Cellipse cx=%2260%22 cy=%2258%22 rx=%2221%22 ry=%2225%22 fill=%22%23C98E66%22/%3E%3Cpath d=%22M38 52c4-16 14-22 24-22 10 0 19 5 21 18-8-2-17-7-22-13-4 8-12 14-23 17z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M38 50c-3 14-2 30 4 40l4-28z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M82 48c3 14 2 30-4 42l-4-30z%22 fill=%22%232B1B14%22/%3E%3Cellipse cx=%2252%22 cy=%2260%22 rx=%222.4%22 ry=%222.8%22 fill=%22%232B1B14%22/%3E%3Cellipse cx=%2268%22 cy=%2260%22 rx=%222.4%22 ry=%222.8%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M47 53q5-3 9 0M64 53q5-3 9 0%22 fill=%22none%22 stroke=%22%232B1B14%22 stroke-width=%221.8%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M54 72q6 5 12 0%22 fill=%22none%22 stroke=%22%237A3B2A%22 stroke-width=%222.2%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2246%22 cy=%2268%22 r=%223.5%22 fill=%22%23E79A7C%22 opacity=%22.45%22/%3E%3Ccircle cx=%2274%22 cy=%2268%22 r=%223.5%22 fill=%22%23E79A7C%22 opacity=%22.45%22/%3E%3C/g%3E%3C/svg%3E" alt="{{avatarL}}" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 999px; object-fit: cover; display: block; box-shadow: 0 0 0 3px hsl(var(--surface)), 0 0 0 4px hsl(var(--border))">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 800; letter-spacing: -0.015em">{{displayName}}</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 13.5px; color: hsl(var(--muted-foreground))">
+<span style="font-variant-numeric: tabular-nums; letter-spacing: 0.02em">B4S-203050</span>
+<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 999px; background: hsl(var(--border))"></span>
+<span>Last updated 18 Oct 2026, 11:00</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{badges}}" as="bd" hint-placeholder-count="3"><span style="{{bd.style}}"><sc-if value="{{bd.ok}}" hint-placeholder-val="{{ true }}"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></sc-if><sc-if value="{{bd.bad}}" hint-placeholder-val="{{ false }}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg></sc-if>{{bd.t}}<sc-if value="{{bd.bad}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{bd.act}}" style="margin-left: 4px; padding: 0; border: 0; background: transparent; font-size: 12.5px; font-weight: 700; color: inherit; text-decoration: underline; text-underline-offset: 2px">{{bd.actL}}</button></sc-if></span></sc-for>
+</div>
+</div>
+</div>
+<button type="button" class="pf-dl" onClick="{{downloadPdf}}" aria-label="Download profile as PDF" title="Download as PDF" style="position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; color: hsl(var(--muted-foreground))"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path></svg></button>
+</section>
+<sc-if value="{{pdfNote}}" hint-placeholder-val="{{ false }}"><div role="status" style="margin-top: -8px; padding: 10px 14px; border-radius: 12px; background: hsl(var(--primary) / 0.06); color: hsl(var(--primary)); font-size: 13px; font-weight: 500">{{pdfNote}}</div></sc-if>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 800; letter-spacing: -0.01em">Your one form</h2>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">Fill it once. Every admission, scholarship, loan, and job application is pre-filled from here.</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; min-width: 260px">
+<div style="flex: 1 1 auto; height: 8px; border-radius: 999px; background: hsl(var(--muted)); overflow: hidden"><div style="{{totalBar}}"></div></div>
+<span style="font-weight: 600; font-variant-numeric: tabular-nums; color: hsl(var(--primary))">{{totalL}}</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<nav aria-label="Profile sections" style="flex: 1 1 220px; max-width: 260px; padding: 4px 20px 4px 0; border-right: 1px solid hsl(var(--border)); display: flex; flex-direction: column; gap: 4px; align-self: stretch">
+<span style="padding: 0 12px 8px; font-family: var(--font-display); font-size: 15px; font-weight: 800; color: hsl(var(--primary))">Sections</span>
+<sc-for list="{{sections}}" as="sc" hint-placeholder-count="6">
+<button type="button" onClick="{{sc.pick}}" aria-current="{{sc.cur}}" style="{{sc.style}}">
+<span style="{{sc.dot}}"><sc-if value="{{sc.done}}" hint-placeholder-val="{{ false }}"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></sc-if></span>
+<span style="flex: 1 1 auto; text-align: left">{{sc.label}}</span>
+<span style="font-size: 11.5px; font-variant-numeric: tabular-nums; color: hsl(var(--muted-foreground))">{{sc.count}}</span>
+</button>
+</sc-for>
+</nav>
+
+<section style="flex: 3 1 440px; min-width: 0; padding: 4px 8px 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 800; letter-spacing: -0.01em">{{cur.label}}</h2>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">{{cur.help}}</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 20px">
+<sc-for list="{{fields}}" as="f" hint-placeholder-count="6">
+<label style="display: flex; flex-direction: column; gap: 6px">
+<span style="display: flex; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: 500"><span>{{f.label}}</span><span style="{{f.srcStyle}}">{{f.src}}</span></span>
+<sc-if value="{{f.isSelect}}" hint-placeholder-val="{{ false }}">
+<select value="{{f.v}}" onChange="{{f.set}}" style="{{f.style}}"><sc-for list="{{f.opts}}" as="o" hint-placeholder-count="3"><option value="{{o}}">{{o}}</option></sc-for></select>
+</sc-if>
+<sc-if value="{{f.isText}}" hint-placeholder-val="{{ true }}">
+<input type="text" value="{{f.v}}" onChange="{{f.set}}" placeholder="{{f.ph}}" style="{{f.style}}">
+</sc-if>
+</label>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid hsl(var(--border-soft))">
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">Changes sync to every draft application.</span>
+<div style="display: flex; gap: 8px">
+<button type="button" class="btn-outline" onClick="{{prev}}" style="height: 40px; padding: 0 16px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500">Back</button>
+<button type="button" class="btn-primary" onClick="{{next}}" style="height: 40px; padding: 0 18px; border: 0; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500">Save and continue</button>
+</div>
+</div>
+</section>
+
+<aside style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 26px; height: 26px; object-fit: contain"><h2 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Why this section matters</h2></div>
+<span style="font-size: 13px; color: hsl(var(--secondary-foreground))">{{cur.why}}</span>
+<span style="display: inline-flex; align-items: center; align-self: flex-start; height: 22px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: hsl(var(--success-soft)); color: hsl(152 42% 30%)">{{cur.unlock}}</span>
+</section>
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Powering</h2>
+<div style="display: flex; justify-content: space-between; font-size: 13px"><span style="color: hsl(var(--muted-foreground))">Active applications</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">7</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 13px"><span style="color: hsl(var(--muted-foreground))">Matches</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">24</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 13px"><span style="color: hsl(var(--muted-foreground))">Fields pre-filled so far</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">312</span></div>
+</section>
+</aside>
+</div>
+</div>
+</div>
+<div class="cl-fab">
+<sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="Chat with Sparky" style="position: absolute; right: 0; bottom: 76px; width: min(340px, calc(100vw - 48px)); background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid hsl(var(--border-soft))"><span style="width: 36px; height: 36px; border-radius: 999px; background: hsl(var(--brand-yellow) / 0.22); display: inline-flex; align-items: center; justify-content: center"><img src="/_blob/29db35c34e8d9595789db50a154c4b7a" alt="" style="width: 28px; height: 28px; object-fit: contain"></span><span style="flex: 1 1 auto; display: flex; flex-direction: column; line-height: 18px"><span style="font-weight: 600">Ask Sparky</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">Answers on scholarships, colleges, loans and jobs</span></span><button type="button" class="btn-ghost" onClick="{{toggleChat}}" aria-label="Close chat" style="width: 32px; height: 32px; border: 0; border-radius: 4px; background: transparent; display: inline-flex; align-items: center; justify-content: center; color: hsl(var(--muted-foreground))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div>
+<div style="padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; max-width: 88%; padding: 10px 12px; border-radius: 4px 12px 12px 12px; background: hsl(var(--surface-muted)); font-size: 13.5px; line-height: 20px; color: hsl(var(--secondary-foreground))">Hello, I am Sparky. Tell me what you are looking for and I will find what fits your profile.</span>
+<span style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); padding-top: 4px">Suggested questions</span>
+<sc-for list="{{chatPrompts}}" as="q" hint-placeholder-count="3"><a href="AskSparky.dc.html" class="cl-chip" style="align-self: flex-start; padding: 7px 12px; border: 1px solid hsl(var(--border)); border-radius: 999px; background: hsl(var(--surface)); color: hsl(var(--foreground)); font-size: 13px; font-weight: 500; text-decoration: none">{{q}}</a></sc-for>
+<a href="AskSparky.dc.html" style="display: flex; align-items: center; gap: 8px; height: 44px; margin-top: 4px; padding: 0 6px 0 14px; border: 1px solid hsl(var(--input)); border-radius: 999px; color: hsl(var(--muted-foreground)); font-size: 13.5px; text-decoration: none">Type your question<span style="margin-left: auto; width: 32px; height: 32px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a>
+</div>
+</div>
+</sc-if>
+<button type="button" class="cl-fab-btn" onClick="{{toggleChat}}" aria-label="{{chatLabel}}" aria-expanded="{{chatOpen}}" title="Ask Sparky"><img src="/_blob/29db35c34e8d9595789db50a154c4b7a" alt="" style="width: 44px; height: 44px; object-fit: contain"><span class="cl-fab-dot" aria-hidden="true"></span></button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sec: 2, vals: {
+      name: 'Ananya Sharma', dob: '14 Mar 2008', gender: 'Female', mobile: '+91 98••••••21', email: 'ananya.s@[email]',
+      board: 'CBSE', class12: '82%', class10: '89%', stream: 'Science — PCM', jee: '', target: 'B.Tech Computer Science',
+      income: '₹3,80,000', earners: '1', occupation: 'Salaried', parent: 'Rakesh Sharma', siblings: '1',
+      state: 'Uttar Pradesh', district: 'Lucknow', pin: '226010', domicile: '', category: '',
+      bank: '', ifsc: '', holder: 'Ananya Sharma',
+      goal: 'Choosing a college', budget: 'Up to ₹1 lakh a year', relocate: 'Yes, anywhere in India', alerts: 'WhatsApp and SMS',
+    } };
+  }
+  renderVals() {
+    const s = this.state;
+    const F = (k, label, opts, src, ph) => ({ k: k, label: label, opts: opts || null, src: src || '', ph: ph || '' });
+    const SECS = [
+      { label: 'Personal', help: 'Basic details as they appear on your Aadhaar.', why: 'Every provider needs these. Name and date of birth are matched against your documents.', unlock: 'Required for all applications', fields: [F('name', 'Full name', null, 'DigiLocker'), F('dob', 'Date of birth', null, 'DigiLocker'), F('gender', 'Gender', ['Female', 'Male', 'Other', 'Prefer not to say']), F('mobile', 'Mobile', null, 'Verified'), F('email', 'Email')] },
+      { label: 'Academic', help: 'Marks and exams decide most merit scholarships and college cut-offs.', why: 'Your JEE Main score is the one thing missing here — it unlocks cut-off matching for engineering colleges.', unlock: '+5 matches with JEE score', fields: [F('board', 'Class 12 board', ['CBSE', 'ICSE', 'State board']), F('class12', 'Class 12 marks', null, 'DigiLocker'), F('class10', 'Class 10 marks', null, 'DigiLocker'), F('stream', 'Stream', ['Science — PCM', 'Science — PCB', 'Commerce', 'Arts']), F('jee', 'JEE Main percentile', null, '', 'e.g. 92.4'), F('target', 'Target course')] },
+      { label: 'Family and income', help: 'Used only to check eligibility for means-based scholarships and loans.', why: 'Most need-based scholarships set an income limit. Your income certificate must match the figure here.', unlock: 'Used by 11 matches', fields: [F('income', 'Annual family income'), F('earners', 'Earning members', ['1', '2', '3 or more']), F('occupation', 'Parent occupation', ['Salaried', 'Self-employed', 'Farmer', 'Daily wage', 'Not employed']), F('parent', 'Parent or guardian name'), F('siblings', 'Siblings in education', ['0', '1', '2', '3 or more'])] },
+      { label: 'Address and domicile', help: 'State schemes and quota seats depend on your domicile.', why: 'Adding a domicile certificate makes you eligible for the state post-matric scheme and state quota seats.', unlock: '+3 matches with domicile', fields: [F('state', 'State of domicile', ['Uttar Pradesh', 'Maharashtra', 'Karnataka', 'Other']), F('district', 'District'), F('pin', 'PIN code'), F('domicile', 'Domicile certificate number', null, '', 'From your certificate'), F('category', 'Reservation category, if any', ['', 'General', 'OBC', 'SC', 'ST', 'EWS'])] },
+      { label: 'Bank details', help: 'Awards and loan disbursals are paid to this account.', why: 'Providers pay awards by bank transfer only. The account must be in your name.', unlock: 'Needed to receive payouts', fields: [F('holder', 'Account holder name'), F('bank', 'Account number', null, '', 'Bank account number'), F('ifsc', 'IFSC code', null, '', 'e.g. SBIN0001234')] },
+      { label: 'Goals and preferences', help: 'Tell Sparky what you are looking for so your home page stays relevant.', why: 'Your stage and budget decide what shows first on your home page — colleges and scholarships now, jobs later.', unlock: 'Personalises your home page', fields: [F('goal', 'Where you are right now', ['Choosing a college', 'In college', 'Final year, looking for jobs', 'Postgraduate']), F('budget', 'Fee budget', ['Up to ₹1 lakh a year', '₹1 – 3 lakh a year', 'Above ₹3 lakh a year']), F('relocate', 'Open to relocating', ['Yes, anywhere in India', 'Within my state', 'No']), F('alerts', 'Deadline alerts', ['WhatsApp and SMS', 'Email only', 'App only'])] },
+    ];
+    const filled = (sec) => sec.fields.filter((f) => (s.vals[f.k] || '').trim() !== '').length;
+    const total = SECS.reduce((a, x) => a + x.fields.length, 0);
+    const done = SECS.reduce((a, x) => a + filled(x), 0);
+    const cur = SECS[s.sec];
+    const setV = (k) => (e) => { const v = Object.assign({}, s.vals); v[k] = e.target.value; this.setState({ vals: v }); };
+    const inputStyle = (empty) => ({ height: '40px', padding: '0 12px', border: '1px solid ' + (empty ? 'hsl(38 78% 60%)' : 'hsl(220 16% 90%)'), borderRadius: '4px', background: empty ? 'hsl(42 90% 98%)' : 'hsl(0 0% 100%)', fontSize: '14px', width: '100%' });
+    const dn = (s.vals.name || '').trim() || 'Your name';
+    const dw = dn.split(/\s+/).filter(Boolean);
+    return {
+      chatOpen: !!this.state.chatOpen, toggleChat: () => this.setState({ chatOpen: !this.state.chatOpen }), chatLabel: this.state.chatOpen ? 'Close Sparky chat' : 'Ask Sparky',
+      chatPrompts: ['Which matches close this week?', 'Is my income certificate still valid?', 'How much do I still need to fund?'],
+      displayName: dn,
+      badges: [['Email not verified', false], ['Phone verified', true], ['Aadhaar verified', true]].map(([t, ok]) => ({
+        t: t, ok: ok, bad: !ok, actL: s.emailSent ? 'Link sent' : 'Verify now',
+        act: () => this.setState({ emailSent: true }),
+        style: { display: 'inline-flex', alignItems: 'center', gap: '6px', height: '26px', padding: '0 10px', borderRadius: '999px', fontSize: '12.5px', fontWeight: 600,
+          border: '1px solid ' + (ok ? 'hsl(152 42% 42% / 0.35)' : 'hsl(4 70% 50% / 0.35)'), background: ok ? 'hsl(var(--success-soft))' : 'hsl(4 80% 96%)', color: ok ? 'hsl(152 42% 30%)' : 'hsl(4 65% 42%)' },
+      })),
+      pdfNote: s.pdfNote || '',
+      downloadPdf: () => {
+        const esc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+        const body = SECS.map((x) => '<h2>' + esc(x.label) + '</h2><table>' + x.fields.map((f) => '<tr><th>' + esc(f.label) + '</th><td>' + (esc(s.vals[f.k]) || '<span class="m">Not added</span>') + '</td></tr>').join('') + '</table>').join('');
+        const html = '<!doctype html><html><head><meta charset="utf-8"><title>' + esc(dn) + ' - Buddy4Study profile</title><style>@page{margin:18mm}body{font-family:Inter,Arial,sans-serif;color:#1d2330;font-size:12px;line-height:1.5}header{border-bottom:2px solid #84421f;padding-bottom:12px;margin-bottom:8px}h1{font-family:Nunito,Arial,sans-serif;font-size:26px;margin:0}.meta{color:#666;margin-top:4px}.b{display:inline-block;margin:8px 6px 0 0;padding:2px 8px;border-radius:99px;background:#e9f6ef;color:#2b6b4a;font-weight:600;font-size:11px}h2{font-family:Nunito,Arial,sans-serif;font-size:15px;color:#84421f;margin:18px 0 6px}table{width:100%;border-collapse:collapse}th{width:38%;text-align:left;font-weight:500;color:#666;padding:4px 0;border-bottom:1px solid #eee}td{padding:4px 0;border-bottom:1px solid #eee;font-weight:600}.m{color:#b07a1a;font-weight:500}footer{margin-top:24px;color:#999;font-size:10px}</style></head><body><header><h1>' + esc(dn) + '</h1><div class="meta">B4S-203050 · Last updated 18 Oct 2026</div><span class="b">Email verified</span><span class="b">Phone verified</span><span class="b">Aadhaar verified</span></header>' + body + '<footer>Generated from Buddy4Study</footer></body></html>';
+        try {
+          const fr = document.createElement('iframe');
+          fr.setAttribute('aria-hidden', 'true');
+          fr.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+          document.body.appendChild(fr);
+          const d = fr.contentWindow.document; d.open(); d.write(html); d.close();
+          setTimeout(() => { try { fr.contentWindow.focus(); fr.contentWindow.print(); } catch (e) {} setTimeout(() => fr.remove(), 2000); }, 300);
+          this.setState({ pdfNote: 'Your profile is ready. Choose Save as PDF in the print window to download it.' });
+        } catch (e) { this.setState({ pdfNote: 'Download is not available in this preview.' }); }
+      },
+      displayMeta: [s.vals.target, s.vals.district].filter(Boolean).join(' · '),
+      avatarIni: (dw.length > 1 ? dw[0][0] + dw[dw.length - 1][0] : dn.slice(0, 2)).toUpperCase(),
+      avatarL: dn + ' avatar',
+      totalL: Math.round((done / total) * 100) + '% complete',
+      totalBar: { height: '100%', width: Math.round((done / total) * 100) + '%', background: 'hsl(var(--primary))', transition: 'width .25s ease-out' },
+      sections: SECS.map((x, i) => {
+        const n = filled(x); const complete = n === x.fields.length; const on = s.sec === i;
+        return { label: x.label, count: n + '/' + x.fields.length, done: complete, cur: on ? 'step' : 'false', pick: () => this.setState({ sec: i }),
+          style: { display: 'flex', alignItems: 'center', gap: '10px', height: '44px', padding: '0 12px', border: 0, borderRadius: '6px', fontSize: '14px', fontWeight: on ? 600 : 500, background: on ? 'hsl(var(--primary) / 0.08)' : 'transparent', color: on ? 'hsl(var(--primary))' : 'hsl(222 25% 20%)' },
+          dot: { width: '18px', height: '18px', borderRadius: '999px', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: complete ? 'hsl(152 42% 42%)' : 'hsl(0 0% 100%)', border: complete ? '0' : '1.5px solid hsl(38 78% 50%)', color: 'hsl(0 0% 100%)' } };
+      }),
+      cur: cur,
+      fields: cur.fields.map((f) => {
+        const v = s.vals[f.k] || '';
+        return { label: f.label, v: v, ph: f.ph || 'Add ' + f.label.toLowerCase(), set: setV(f.k), isSelect: !!f.opts, isText: !f.opts, opts: f.opts || [],
+          src: f.src || (v ? '' : 'Missing'),
+          srcStyle: { fontSize: '11.5px', fontWeight: 500, color: f.src ? 'hsl(152 42% 32%)' : 'hsl(32 80% 36%)' },
+          style: inputStyle(!v) };
+      }),
+      prev: () => this.setState({ sec: Math.max(0, s.sec - 1) }),
+      next: () => this.setState({ sec: Math.min(SECS.length - 1, s.sec + 1) }),
+    };
+  }
+}
+</script>
+</body>
+</html>

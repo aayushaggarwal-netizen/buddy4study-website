@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scholarships — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.btn-ghost{transition:background-color .15s}.btn-ghost:hover{background:hsl(var(--primary) / .1)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.pill-q{transition:background-color .15s,border-color .15s}.pill-q:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+.row-h{transition:background-color .15s}.row-h:hover{background:hsl(220 20% 97%)!important}
+.b4s input[type=range],.b4s input[type=checkbox],.b4s input[type=radio]{accent-color:hsl(var(--primary))}
+.sch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}@media (max-width: 900px){.sch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width: 560px){.sch-grid{grid-template-columns:1fr}.sch-thumb{display:none!important}}
+.sch-card{text-decoration:none}.sch-card:hover .sch-cta,.sch-card:focus-visible .sch-cta{opacity:1!important}.sch-card:hover{border-color:hsl(222 25% 14% / .2)!important;box-shadow:var(--shadow-md)!important}
+.ad-rail{position:sticky;top:24px}@media (max-width: 860px){.ad-rail{display:none!important}}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="position: relative; width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="sch" hint-size="100%,64px"></dc-import>
+
+<section style="background: hsl(var(--surface)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h1 style="margin: 0; font-size: 36px; line-height: 44px; font-weight: 600; letter-spacing: -0.02em">Scholarships</h1>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: hsl(var(--muted-foreground))">Merit, need-based, and state schemes for school, college, and postgraduate students. Filter by what fits you, then apply with one profile.</p>
+</div>
+</div>
+
+<!-- Featured reels -->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span style="width: 30px; height: 30px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.22); display: inline-flex; align-items: center; justify-content: center"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 22px; height: 22px; object-fit: contain"></span>Sparky's picks this week</span>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">30-second explainers · swipe for more</span>
+</div>
+<div role="list" aria-label="Featured scholarships" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 10px">
+<sc-for list="{{reels}}" as="r" hint-placeholder-count="6">
+<article role="listitem" style="{{r.frame}}">
+<div style="position: absolute; left: 10px; right: 10px; top: 10px; display: flex; gap: 3px"><span style="flex: 1 1 0; height: 3px; border-radius: 999px; background: hsl(0 0% 100% / 0.9)"></span><span style="flex: 1 1 0; height: 3px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="flex: 1 1 0; height: 3px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span></div>
+<div style="position: absolute; left: 10px; right: 10px; top: 22px; display: flex; justify-content: space-between; align-items: center">
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px 0 4px; border-radius: 999px; background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); font-size: 11px; font-weight: 700"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 18px; height: 18px; object-fit: contain">Sparky's pick</span>
+<span style="height: 20px; padding: 0 6px; border-radius: 4px; background: hsl(0 0% 0% / 0.45); color: hsl(0 0% 100%); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center">{{r.dur}}</span>
+</div>
+<sc-if value="{{r.notPlaying}}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 0; right: 0; top: 52px; bottom: 132px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px; padding: 0 16px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: hsl(0 0% 100% / 0.7)">{{r.kicker}}</span>
+<span style="font-size: 22px; line-height: 26px; font-weight: 800; letter-spacing: -0.01em; color: hsl(0 0% 100%)">{{r.hookA}} <span style="background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); padding: 0 4px; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone">{{r.hookB}}</span></span>
+<button type="button" onClick="{{r.play}}" aria-label="{{r.playLabel}}" style="align-self: center; margin-top: 6px; width: 52px; height: 52px; border-radius: 999px; border: 0; background: hsl(0 0% 100%); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center; box-shadow: var(--shadow-lg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"></path></svg></button>
+</div>
+</sc-if>
+<sc-if value="{{r.playing}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; right: 0; top: 52px; bottom: 132px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 12px; text-align: center; color: hsl(0 0% 100% / 0.8); font-size: 12px">
+<span>[Sparky explainer reel — 9:16 video]</span>
+<button type="button" onClick="{{r.pause}}" style="height: 30px; padding: 0 12px; border: 1px solid hsl(0 0% 100% / 0.45); border-radius: 4px; background: transparent; color: hsl(0 0% 100%); font-size: 12px; font-weight: 500">Pause</button>
+</div>
+</sc-if>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px; background: hsl(0 0% 0% / 0.55); color: hsl(0 0% 100%); display: flex; flex-direction: column; gap: 5px">
+<span style="font-size: 20px; line-height: 24px; font-weight: 700; color: hsl(var(--brand-yellow)); font-variant-numeric: tabular-nums">{{r.award}}</span>
+<span style="font-size: 12.5px; line-height: 17px; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{r.title}}</span>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; padding-top: 2px">
+<span style="{{r.dueStyle}}">{{r.due}}</span>
+<a href="ScholarshipDetail.dc.html" style="font-size: 12px; font-weight: 600; color: hsl(0 0% 100%); text-decoration: underline; text-underline-offset: 3px">View</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; gap: 28px; align-items: flex-start">
+
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 14px; color: hsl(var(--muted-foreground))"><span style="font-weight: 600; color: hsl(var(--foreground)); font-variant-numeric: tabular-nums">{{count}}</span> scholarships</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<div role="group" aria-label="Layout" style="display: inline-flex; padding: 3px; gap: 2px; background: hsl(var(--muted)); border-radius: 999px">
+<button type="button" onClick="{{setList}}" aria-pressed="{{isList}}" aria-label="List view" style="{{listBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h.01M3 18h.01M3 6h.01M8 12h13M8 18h13M8 6h13"></path></svg></button>
+<button type="button" onClick="{{setGrid}}" aria-pressed="{{isGrid}}" aria-label="Card view" style="{{gridBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg></button>
+</div>
+<button type="button" class="btn-outline" onClick="{{openFilters}}" aria-haspopup="dialog" aria-expanded="{{filtersOpen}}" style="display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 4px; border: 1px solid hsl(var(--input)); background: hsl(var(--surface)); color: hsl(var(--foreground)); font-size: 13px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"></path></svg>Filters<sc-if value="{{hasActive}}" hint-placeholder-val="{{ false }}"><span style="min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums">{{activeCount}}</span></sc-if></button>
+<span style="position: relative">
+<button type="button" class="btn-outline" onClick="{{toggleSort}}" aria-haspopup="listbox" aria-expanded="{{sortOpen}}" aria-label="Sort scholarships" style="display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 0 14px; border-radius: 4px; border: 1px solid hsl(var(--input)); background: hsl(var(--surface)); color: hsl(var(--foreground)); font-size: 13px; font-weight: 500; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-4 4-4-4"></path><path d="M17 20V4"></path><path d="m3 8 4-4 4 4"></path><path d="M7 4v16"></path></svg><span style="color: hsl(var(--muted-foreground))">Sort:</span>{{sortLabel}}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: hsl(var(--muted-foreground))"><path d="m6 9 6 6 6-6"></path></svg></button>
+<sc-if value="{{sortOpen}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{closeSort}}" style="position: fixed; inset: 0; z-index: 35"></div>
+<div role="listbox" aria-label="Sort by" style="position: absolute; right: 0; top: 44px; z-index: 40; width: 240px; padding: 8px; background: hsl(var(--surface)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 6px 10px 8px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Sort by</span>
+<sc-for list="{{sorts}}" as="o" hint-placeholder-count="4">
+<button type="button" role="option" aria-selected="{{o.on}}" class="nav-item" onClick="{{o.pick}}" style="{{o.style}}">
+<span style="flex: 1 1 auto; display: flex; flex-direction: column; line-height: 18px"><span>{{o.label}}</span><span style="font-size: 12px; font-weight: 400; color: hsl(var(--muted-foreground))">{{o.hint}}</span></span>
+<sc-if value="{{o.on}}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; color: hsl(var(--primary))"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>
+</button>
+</sc-for>
+</div>
+</sc-if>
+</span>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 16px 20px; background: hsl(var(--brand-yellow) / 0.12); border: 1px solid hsl(var(--brand-yellow) / 0.4); border-radius: 12px">
+<img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 36px; height: 36px; object-fit: contain">
+<div style="flex: 1 1 300px">
+<div style="font-weight: 600">See your match score on every scholarship</div>
+<div style="font-size: 13px; color: hsl(var(--secondary-foreground))">Log in and Sparky ranks this list by your eligibility, flags missing documents, and pre-fills applications.</div>
+</div>
+<a href="{{loginHref}}" class="btn-primary" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500; text-decoration: none">{{authT0}}</a>
+</div>
+
+<div style="aspect-ratio: 900 / 120; border-radius: 12px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Promotional banner — 900 × 120]</span></div>
+
+<sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 48px 24px; text-align: center; background: hsl(var(--card)); border: 1px dashed hsl(var(--input)); border-radius: 12px; color: hsl(var(--muted-foreground))">No scholarships match these filters. Try removing a type or widening the income range.</div>
+</sc-if>
+
+<sc-if value="{{isList}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="6">
+<a href="ScholarshipDetail.dc.html" class="card-h sch-card" aria-label="{{r.title}} — view details" style="position: relative; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 16px; display: flex; gap: 18px; color: hsl(var(--foreground)); text-decoration: none">
+<div class="sch-thumb" style="{{r.thumb}}"><span aria-hidden="true" style="position: absolute; inset: 0; container-type: inline-size; overflow: hidden; color: hsl(0 0% 100%); text-align: left">
+<span style="position: absolute; right: -14%; top: -34%; width: 72%; aspect-ratio: 1; border-radius: 999px; background: hsl(0 0% 100% / 0.07)"></span>
+<span style="position: absolute; right: 5%; bottom: -16%; width: 42%; aspect-ratio: 1; border-radius: 999px; background: hsl(48 100% 55%)"></span>
+<svg viewBox="0 0 100 100" style="position: absolute; right: 7%; bottom: -16%; width: 38%; height: auto; color: {{r.bg}}"><circle cx="50" cy="44" r="15" fill="currentColor"></circle><path d="M16 100c0-24 15-36 34-36s34 12 34 36z" fill="currentColor"></path><path d="M29 30 50 19l21 11-21 11z" fill="hsl(222 25% 14%)"></path><path d="M66 32v10" stroke="hsl(222 25% 14%)" stroke-width="2.5" stroke-linecap="round"></path></svg>
+<span style="position: absolute; right: 40%; bottom: 30%; width: 13cqw; height: 13cqw; border-radius: 3.5cqw; background: hsl(0 0% 100%); color: {{r.bg}}; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px hsl(0 0% 0% / 0.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 60%; height: 60%"><path d="{{r.icon}}"></path></svg></span>
+<span style="position: absolute; left: 6%; top: 11%; width: 52%; display: flex; flex-direction: column; gap: 2.2cqw">
+<span style="font-size: 3.1cqw; line-height: 1.2; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(0 0% 100% / 0.75)">{{r.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 7cqw; line-height: 1.05; font-weight: 800">{{r.short}}</span>
+<span style="align-self: flex-start; padding: 0.8cqw 2.4cqw; border-radius: 999px; background: hsl(48 100% 55%); color: hsl(222 25% 14%); font-size: 3.6cqw; font-weight: 800; white-space: nowrap">{{r.award}}</span>
+<span style="font-size: 3.1cqw; font-weight: 600; color: hsl(0 0% 100% / 0.85)">Last date: {{r.dateShort}}</span>
+</span>
+</span><span class="sch-cta" aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: hsl(222 25% 14% / 0.35); opacity: 0; transition: opacity .15s"><span style="display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 18px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 13.5px; font-weight: 500; box-shadow: var(--shadow-md)">View details<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></span></div>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<span role="img" aria-label="{{r.provider}} logo" style="height: 40px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 11px 0 8px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); white-space: nowrap"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto"><sc-for list="{{r.lg}}" as="p" hint-placeholder-count="2"><path d="{{p.d}}" fill="{{p.f}}"></path></sc-for></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="{{r.lgStyle}}">{{r.lgName}}</span><span style="margin-top: 2px; font-size: 6.5px; font-weight: 700; letter-spacing: 0.16em; color: hsl(222 15% 45%)">{{r.lgSub}}</span></span></span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{r.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 17px; line-height: 23px; font-weight: 700; color: hsl(var(--foreground)); text-decoration: none">{{r.title}}</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13.5px; line-height: 20px; color: hsl(var(--secondary-foreground))">{{r.intro}}</p>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Eligibility</span><sc-for list="{{r.elig}}" as="e" hint-placeholder-count="2"><span style="display: flex; gap: 6px; font-size: 12.5px; line-height: 18px; color: hsl(var(--secondary-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 32%)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg>{{e}}</span></sc-for></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 12px; border-top: 1px solid hsl(var(--border-soft))">
+<div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Award</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.award}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Slots</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.slots}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Deadline</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.date}}</span></div>
+<sc-if value="{{r.authBadge}}" hint-placeholder-val="{{ false }}"><span style="{{r.badgeStyle}}">{{r.badgeT}}</span></sc-if><span style="{{r.dueStyle}}">{{r.due}}</span>
+</div>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{isGrid}}" hint-placeholder-val="{{ false }}">
+<div class="sch-grid">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="6">
+<a href="ScholarshipDetail.dc.html" class="card-h sch-card" aria-label="{{r.title}} — view details" style="position: relative; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{r.cover}}"><span aria-hidden="true" style="position: absolute; inset: 0; container-type: inline-size; overflow: hidden; color: hsl(0 0% 100%); text-align: left">
+<span style="position: absolute; right: -14%; top: -34%; width: 72%; aspect-ratio: 1; border-radius: 999px; background: hsl(0 0% 100% / 0.07)"></span>
+<span style="position: absolute; right: 5%; bottom: -16%; width: 42%; aspect-ratio: 1; border-radius: 999px; background: hsl(48 100% 55%)"></span>
+<svg viewBox="0 0 100 100" style="position: absolute; right: 7%; bottom: -16%; width: 38%; height: auto; color: {{r.bg}}"><circle cx="50" cy="44" r="15" fill="currentColor"></circle><path d="M16 100c0-24 15-36 34-36s34 12 34 36z" fill="currentColor"></path><path d="M29 30 50 19l21 11-21 11z" fill="hsl(222 25% 14%)"></path><path d="M66 32v10" stroke="hsl(222 25% 14%)" stroke-width="2.5" stroke-linecap="round"></path></svg>
+<span style="position: absolute; right: 40%; bottom: 30%; width: 13cqw; height: 13cqw; border-radius: 3.5cqw; background: hsl(0 0% 100%); color: {{r.bg}}; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px hsl(0 0% 0% / 0.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 60%; height: 60%"><path d="{{r.icon}}"></path></svg></span>
+<span style="position: absolute; left: 6%; top: 11%; width: 52%; display: flex; flex-direction: column; gap: 2.2cqw">
+<span style="font-size: 3.1cqw; line-height: 1.2; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(0 0% 100% / 0.75)">{{r.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 7cqw; line-height: 1.05; font-weight: 800">{{r.short}}</span>
+<span style="align-self: flex-start; padding: 0.8cqw 2.4cqw; border-radius: 999px; background: hsl(48 100% 55%); color: hsl(222 25% 14%); font-size: 3.6cqw; font-weight: 800; white-space: nowrap">{{r.award}}</span>
+<span style="font-size: 3.1cqw; font-weight: 600; color: hsl(0 0% 100% / 0.85)">Last date: {{r.dateShort}}</span>
+</span>
+</span>
+<span class="sch-cta" aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: hsl(222 25% 14% / 0.35); opacity: 0; transition: opacity .15s"><span style="display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 18px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 13.5px; font-weight: 500; box-shadow: var(--shadow-md)">View details<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></span>
+<span style="position: absolute; left: 14px; bottom: -20px"><span role="img" aria-label="{{r.provider}} logo" style="height: 40px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 11px 0 8px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); white-space: nowrap"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto"><sc-for list="{{r.lg}}" as="p" hint-placeholder-count="2"><path d="{{p.d}}" fill="{{p.f}}"></path></sc-for></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="{{r.lgStyle}}">{{r.lgName}}</span><span style="margin-top: 2px; font-size: 6.5px; font-weight: 700; letter-spacing: 0.16em; color: hsl(222 15% 45%)">{{r.lgSub}}</span></span></span></span>
+<span style="position: absolute; right: 10px; top: 10px; display: flex; align-items: center; gap: 6px"><sc-if value="{{r.authBadge}}" hint-placeholder-val="{{ false }}"><span style="{{r.badgeStyle}}">{{r.badgeT}}</span></sc-if><span style="{{r.dueStyle}}">{{r.due}}</span></span>
+</div>
+<div style="flex: 1 1 auto; padding: 28px 16px 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{r.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 16px; line-height: 21px; font-weight: 700; color: hsl(var(--foreground)); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{r.title}}</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 19px; color: hsl(var(--secondary-foreground)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{r.intro}}</p>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Eligibility</span><sc-for list="{{r.elig}}" as="e" hint-placeholder-count="2"><span style="display: flex; gap: 6px; font-size: 12.5px; line-height: 18px; color: hsl(var(--secondary-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 32%)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg>{{e}}</span></sc-for></div>
+<div style="flex: 1 1 auto"></div>
+<div style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 8px; padding: 10px 12px; background: hsl(var(--surface-muted)); border-radius: 8px">
+<div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Award</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.award}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Slots</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.slots}}</span></div>
+</div>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="display: flex; justify-content: center; padding-top: 8px">
+<button type="button" class="btn-outline" style="height: 40px; padding: 0 20px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500">Load more scholarships</button>
+</div>
+</div>
+
+<aside aria-label="Advertisements" class="ad-rail" style="flex: 0 0 160px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Advertisement</span>
+<div style="width: 160px; height: 600px; border: 1px dashed hsl(var(--input)); border-radius: 12px; background: hsl(var(--surface-muted)); display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px; font-size: 12.5px; color: hsl(var(--muted-foreground))">[Google Ad slot — 160 × 600]</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Advertisement</span>
+<div style="width: 160px; height: 600px; border: 1px dashed hsl(var(--input)); border-radius: 12px; background: hsl(var(--surface-muted)); display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px; font-size: 12.5px; color: hsl(var(--muted-foreground))">[Google Ad slot — 160 × 600]</div>
+</div>
+</aside>
+</main>
+
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+
+<sc-if value="{{filtersOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; z-index: 60">
+<div onClick="{{closeFilters}}" style="position: absolute; inset: 0; background: hsl(222 25% 14% / 0.4)"></div>
+<div role="dialog" aria-modal="true" aria-label="Filters" style="position: absolute; left: 0; top: 0; bottom: 0; width: min(360px, 92vw); background: hsl(var(--surface)); box-shadow: var(--shadow-lg)">
+<div style="position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid hsl(var(--border))">
+<span style="font-family: var(--font-display); font-size: 18px; font-weight: 700">Filters</span>
+<button type="button" class="btn-ghost" onClick="{{closeFilters}}" aria-label="Close filters" style="width: 36px; height: 36px; border: 0; border-radius: 4px; background: transparent; display: inline-flex; align-items: center; justify-content: center; color: hsl(var(--muted-foreground))"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+<div style="flex: 1 1 auto; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 20px">
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<legend style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); padding: 0; margin-bottom: 10px">Level</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{levels}}" as="l" hint-placeholder-count="4"><button type="button" onClick="{{l.pick}}" aria-pressed="{{l.on}}" style="{{l.style}}">{{l.label}}</button></sc-for>
+</div>
+</fieldset>
+<fieldset style="border: 0; margin: 0; padding: 16px 0 0; border-top: 1px solid hsl(var(--border-soft)); display: flex; flex-direction: column; gap: 10px">
+<legend style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); padding: 0; margin-bottom: 10px; float: left; width: 100%">Type</legend>
+<sc-for list="{{types}}" as="t" hint-placeholder-count="4">
+<label style="display: flex; align-items: center; gap: 10px; font-size: 14px"><input type="checkbox" checked="{{t.on}}" onChange="{{t.toggle}}" style="width: 16px; height: 16px; margin: 0">{{t.label}}<span style="margin-left: auto; font-size: 12px; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums">{{t.count}}</span></label>
+</sc-for>
+</fieldset>
+<label style="display: flex; flex-direction: column; gap: 6px; padding-top: 16px; border-top: 1px solid hsl(var(--border-soft))">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Family income</span>
+<select value="{{income}}" onChange="{{onIncome}}" style="height: 40px; padding: 0 12px; border: 1px solid hsl(var(--input)); border-radius: 4px; background: hsl(var(--surface)); font-size: 14px">
+<option value="any">Any income</option>
+<option value="250000">Up to ₹2.5 lakh</option>
+<option value="500000">Up to ₹5 lakh</option>
+<option value="800000">Up to ₹8 lakh</option>
+</select>
+</label>
+<label style="display: flex; align-items: center; gap: 10px; padding-top: 16px; border-top: 1px solid hsl(var(--border-soft)); font-size: 14px"><input type="checkbox" checked="{{soon}}" onChange="{{toggleSoon}}" style="width: 16px; height: 16px; margin: 0">Closing in the next 14 days</label>
+</div>
+<div style="display: flex; gap: 10px; padding: 16px 20px; border-top: 1px solid hsl(var(--border))">
+<button type="button" class="btn-outline" onClick="{{reset}}" style="flex: 0 0 auto; height: 44px; padding: 0 18px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500">Reset</button>
+<button type="button" class="btn-primary" onClick="{{closeFilters}}" style="flex: 1 1 auto; height: 44px; padding: 0 18px; border-radius: 4px; border: 0; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500">{{showLabel}}</button>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2200}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sortOpen: false, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), filtersOpen: false, playing: -1, view: 'list', level: 'all', types: [], income: 'any', soon: false, sort: 'recommended', q: '', sq: '', applied: [], thinking: false };
+  }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} if (this._t) clearTimeout(this._t); }
+  sparky(text) {
+    const t = (text || '').toLowerCase().trim();
+    if (!t) return;
+    const next = { level: 'all', types: [], income: 'any', soon: false, q: '' };
+    const lab = [];
+    if (/class ?1[12]|school|11th|12th/.test(t)) { next.level = 'school'; lab.push('Class 11–12'); }
+    else if (/post ?grad|\bpg\b|master|mba|m\.?tech|phd|research/.test(t)) { next.level = 'pg'; lab.push('Postgraduate'); }
+    else if (/under ?grad|\bug\b|b\.?tech|b\.?sc|b\.?com|college|degree|graduation|nursing|engineering/.test(t)) { next.level = 'ug'; lab.push('Undergraduate'); }
+    if (/girl|women|female/.test(t)) { next.types.push('girls'); lab.push('Girls'); }
+    if (/merit|topper|marks|%/.test(t)) { next.types.push('merit'); lab.push('Merit-based'); }
+    if (/need|means|poor|low income/.test(t)) { next.types.push('means'); lab.push('Means-based'); }
+    if (/state|government|govt|post.?matric/.test(t)) { next.types.push('state'); lab.push('State government'); }
+    const m = t.match(/(\d+(?:\.\d+)?)\s*(lakh|lac|l\b)/);
+    if (m) { const v = parseFloat(m[1]); const inc = v <= 2.5 ? '250000' : v <= 5 ? '500000' : '800000'; next.income = inc; lab.push('Income up to ₹' + (Number(inc) / 100000) + ' lakh'); }
+    if (/clos|urgent|soon|this week|deadline/.test(t)) { next.soon = true; lab.push('Closing in 14 days'); }
+    if (lab.length === 0) { next.q = text.trim(); lab.push('“' + text.trim() + '”'); }
+    if (this._t) clearTimeout(this._t);
+    this.setState({ thinking: true, sq: text });
+    this._t = setTimeout(() => this.setState(Object.assign({}, next, { applied: lab, thinking: false })), 600);
+  }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    v.authT0 = a ? 'Go to my dashboard' : 'Log in';
+    const badge = (list) => (list || []).map((x, i) => Object.assign({}, x, { authBadge: a, badgeT: i % 3 === 1 ? 'Applied' : 'You match', badgeStyle: { flexShrink: 0, display: 'inline-flex', alignItems: 'center', gap: '5px', height: '24px', padding: '0 10px', borderRadius: '999px', fontSize: '12px', fontWeight: 600, fontFamily: 'var(--font-sans)', lineHeight: 1, whiteSpace: 'nowrap', background: i % 3 === 1 ? 'hsl(214 80% 96%)' : 'hsl(var(--success-soft))', color: i % 3 === 1 ? 'hsl(214 65% 38%)' : 'hsl(152 42% 28%)', border: '1px solid ' + (i % 3 === 1 ? 'hsl(214 65% 50% / 0.3)' : 'hsl(152 42% 42% / 0.35)') } }));
+    v.rows = badge(v.rows);
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const pill = (tone) => {
+      const t = { success: ['hsl(152 45% 95%)', 'hsl(152 42% 32%)'], warning: ['hsl(42 90% 95%)', 'hsl(32 80% 32%)'], destructive: ['hsl(0 75% 96%)', 'hsl(0 65% 45%)'], muted: ['hsl(220 16% 96%)', 'hsl(220 10% 40%)'], primary: ['hsl(var(--primary) / 0.08)', 'hsl(var(--primary))'] }[tone];
+      return { display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: t[0], color: t[1], whiteSpace: 'nowrap' };
+    };
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const days = (iso) => Math.max(0, Math.round((new Date(iso + 'T00:00:00') - today) / 86400000));
+    const fmt = (iso) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    const LEVELS = [['all', 'All levels'], ['school', 'Class 11–12'], ['ug', 'Undergraduate'], ['pg', 'Postgraduate']];
+    const LEVEL_LABEL = { school: 'Class 11–12', ug: 'Undergraduate', pg: 'Postgraduate' };
+    const TYPES = [['merit', 'Merit-based'], ['means', 'Means-based'], ['girls', 'Girls'], ['state', 'State government']];
+    const DATA = [
+      { title: 'Sitara Foundation Merit Scholarship 2026–27', logo: 'SF', lg: [{'d': 'M12 1C12.9 7.5 16.5 11.1 23 12 16.5 12.9 12.9 16.5 12 23 11.1 16.5 7.5 12.9 1 12 7.5 11.1 11.1 7.5 12 1Z', 'f': 'hsl(42 95% 50%)'}, {'d': 'M19 1.5C19.3 3.6 20 4.3 22 4.6 20 4.9 19.3 5.6 19 7.6 18.7 5.6 18 4.9 16 4.6 18 4.3 18.7 3.6 19 1.5Z', 'f': 'hsl(222 55% 28%)'}], lgName: 'sitara', lgSub: 'FOUNDATION', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(222 55% 26%)', 'fontSize': '15px', 'letterSpacing': '-0.01em'}, intro: 'Yearly support for first-year college students who scored well in Class 12.', elig: ['Class 12 with 70%+', 'Family income up to ₹5 lakh'], slots: 500, provider: 'Sitara Foundation', level: 'ug', types: ['merit', 'means'], award: 50000, awardL: 'Up to ₹50,000', inc: 500000, short: 'Merit Scholarship 2026–27', bg: 'hsl(222 55% 24%)', icon: 'M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5', date: '2026-10-20' },
+      { title: 'Udaan Girls in STEM Scholarship 2026', logo: 'UT', lg: [{'d': 'M2 20 22 4 14 20Z', 'f': 'hsl(185 60% 38%)'}, {'d': 'M2 20 22 4 9 12.5Z', 'f': 'hsl(195 65% 22%)'}], lgName: 'UDAAN', lgSub: 'TECH CSR', lgStyle: {'fontWeight': 800, 'color': 'hsl(190 60% 26%)', 'fontSize': '13px', 'letterSpacing': '0.14em'}, intro: 'Helps young women pursue engineering, science and technology degrees.', elig: ['Girls in B.Tech / B.Sc', 'Family income up to ₹8 lakh'], slots: 250, provider: 'Udaan Tech CSR', level: 'ug', types: ['girls', 'merit'], award: 30000, awardL: '₹30,000 / yr', inc: 800000, short: 'Girls in STEM Scholarship', bg: 'hsl(190 50% 24%)', icon: 'M10 2v7.31M14 9.3V1.99M8.5 2h7M14 9.3a6.5 6.5 0 1 1-4 0M5.52 16h12.96', date: '2026-11-02' },
+      { title: 'Pragati Post-Matric Scholarship Scheme', logo: 'PS', lg: [{'d': 'M3 15h4v6H3z', 'f': 'hsl(150 45% 45%)'}, {'d': 'M10 10h4v11h-4z', 'f': 'hsl(150 50% 30%)'}, {'d': 'M17 4h4v17h-4z', 'f': 'hsl(28 85% 50%)'}], lgName: 'Pragati', lgSub: 'SOCIAL WELFARE', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(150 50% 26%)', 'fontSize': '14px'}, intro: 'Covers full tuition for students from eligible families studying in the state.', elig: ['Resident of the state', 'Family income up to ₹2.5 lakh'], slots: 10000, provider: 'Pragati State Social Welfare Dept.', level: 'ug', types: ['state', 'means'], award: 120000, awardL: 'Full tuition', inc: 250000, short: 'Post-Matric Scholarship', bg: 'hsl(150 40% 22%)', icon: 'M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z', date: '2026-11-30' },
+      { title: 'Vidya Jyoti Means-cum-Merit Award', logo: 'VJ', lg: [{'d': 'M2.5 13.5h19a9.5 7 0 0 1-19 0z', 'f': 'hsl(22 75% 38%)'}, {'d': 'M12 1.5c3 3.8 3.2 7 0 10.5-3.2-3.5-3-6.7 0-10.5z', 'f': 'hsl(40 95% 50%)'}], lgName: 'Vidya Jyoti', lgSub: 'TRUST', lgStyle: {'fontFamily': "Georgia, 'Times New Roman', serif", 'fontStyle': 'italic', 'fontWeight': 700, 'color': 'hsl(22 70% 30%)', 'fontSize': '14px'}, intro: 'Supports bright school students so they can finish Class 12 without fee worries.', elig: ['Class 10 with 65%+', 'Family income up to ₹3.5 lakh'], slots: 1200, provider: 'Vidya Jyoti Trust', level: 'school', types: ['means', 'merit'], award: 12000, awardL: '₹12,000 / yr', inc: 350000, short: 'Class 11–12 Merit Award', bg: 'hsl(22 65% 30%)', icon: 'M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z', date: '2026-10-26' },
+      { title: 'Navyug Bank PG Excellence Scholarship', logo: 'NB', lg: [{'d': 'M2 2h20v20H2z', 'f': 'hsl(265 45% 35%)'}, {'d': 'M7 7h10v10H7z', 'f': 'hsl(0 0% 100%)'}, {'d': 'M10 10h4v4h-4z', 'f': 'hsl(265 45% 35%)'}], lgName: 'navyug', lgSub: 'BANK FOUNDATION', lgStyle: {'fontWeight': 800, 'color': 'hsl(265 45% 32%)', 'fontSize': '15px', 'letterSpacing': '-0.02em'}, intro: 'Rewards top graduates starting a master\'s degree in any discipline.', elig: ['Graduation with 75%+', 'Admitted to a PG course'], slots: 100, provider: 'Navyug Bank Foundation', level: 'pg', types: ['merit'], award: 75000, awardL: 'Up to ₹75,000', inc: 0, short: 'PG Excellence Scholarship', bg: 'hsl(265 35% 28%)', icon: 'm15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526M12 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z', date: '2026-12-10' },
+      { title: 'Shakti Girls Higher Education Grant', logo: 'SW', lg: [{'d': 'M12 1a11 11 0 1 0 0 22 11 11 0 1 0 0-22z', 'f': 'hsl(330 60% 42%)'}, {'d': 'M12 1a5.5 5.5 0 0 1 0 11 5.5 5.5 0 0 0 0 11 11 11 0 0 1 0-22z', 'f': 'hsl(330 70% 82%)'}], lgName: 'SHAKTI', lgSub: 'WOMEN\'S TRUST', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(330 60% 36%)', 'fontSize': '13px', 'letterSpacing': '0.1em'}, intro: 'A one-time grant to help girls start their undergraduate studies.', elig: ['Girls in any UG course', 'Family income up to ₹3 lakh'], slots: 400, provider: 'Shakti Women\'s Trust', level: 'ug', types: ['girls', 'means'], award: 40000, awardL: '₹40,000 one-time', inc: 300000, short: 'Girls Higher Education Grant', bg: 'hsl(335 45% 30%)', icon: 'M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5', date: '2026-10-29' },
+      { title: 'Kalpana Board Toppers Merit Award', logo: 'KB', lg: [{'d': 'M12 1a11 11 0 1 0 0 22 11 11 0 1 0 0-22z', 'f': 'hsl(210 65% 32%)'}, {'d': 'M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 1 0 0-17z', 'f': 'hsl(0 0% 100%)'}, {'d': 'M12 6.5l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z', 'f': 'hsl(210 65% 32%)'}], lgName: 'KALPANA', lgSub: 'EDUCATION BOARD', lgStyle: {'fontFamily': "Georgia, 'Times New Roman', serif", 'fontWeight': 700, 'color': 'hsl(210 65% 28%)', 'fontSize': '13px', 'letterSpacing': '0.08em'}, intro: 'Recognises the highest scorers in the state Class 12 board exams.', elig: ['Top 5% in state board', 'Studying in a state school'], slots: 2000, provider: 'Kalpana State Education Board', level: 'school', types: ['state', 'merit'], award: 25000, awardL: '₹25,000 one-time', inc: 0, short: 'Class 12 Toppers Award', bg: 'hsl(205 60% 28%)', icon: 'M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z', date: '2026-11-18' },
+      { title: 'Seva Nursing and Allied Health Scholarship', logo: 'SH', lg: [{'d': 'M9 2h6v7h7v6h-7v7H9v-7H2V9h7z', 'f': 'hsl(355 70% 46%)'}, {'d': 'M12 10.2c.6-.9 2.6-.9 2.6.8 0 1.2-1.6 2.2-2.6 3-1-.8-2.6-1.8-2.6-3 0-1.7 2-1.7 2.6-.8z', 'f': 'hsl(0 0% 100%)'}], lgName: 'seva', lgSub: 'HEALTHCARE', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(355 65% 40%)', 'fontSize': '16px', 'letterSpacing': '-0.01em'}, intro: 'For students training as nurses, lab technicians and other health workers.', elig: ['Enrolled in nursing / allied health', 'Family income up to ₹6 lakh'], slots: 300, provider: 'Seva Healthcare CSR', level: 'ug', types: ['means'], award: 60000, awardL: 'Up to ₹60,000', inc: 600000, short: 'Nursing Scholarship 2026', bg: 'hsl(355 50% 30%)', icon: 'M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z', date: '2026-12-01' },
+      { title: 'Anveshan Doctoral Research Fellowship', logo: 'AU', lg: [{'d': 'M12 1 21 4v7c0 6-4 10-9 12C7 21 3 17 3 11V4z', 'f': 'hsl(215 45% 22%)'}, {'d': 'M6 11.5 12 7.5l6 4V14l-6-4-6 4z', 'f': 'hsl(42 85% 52%)'}, {'d': 'M8 16h8v2.2H8z', 'f': 'hsl(0 0% 100%)'}], lgName: 'ANVESHAN', lgSub: 'UNIVERSITY', lgStyle: {'fontFamily': "Georgia, 'Times New Roman', serif", 'fontWeight': 700, 'color': 'hsl(215 45% 22%)', 'fontSize': '12.5px', 'letterSpacing': '0.06em'}, intro: 'Monthly stipend for research scholars working on a master\'s or PhD thesis.', elig: ['Enrolled in M.Phil / PhD', 'Valid NET / GATE score'], slots: 60, provider: 'Anveshan University', level: 'pg', types: ['merit'], award: 150000, awardL: '₹1,50,000 / yr', inc: 0, short: 'Doctoral Research Fellowship', bg: 'hsl(210 25% 22%)', icon: 'M6 18h8M3 22h18M14 22a7 7 0 1 0 0-14h-1M9 14h2M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2ZM12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3', date: '2027-01-15' },
+    ];
+    const q = s.q.trim().toLowerCase();
+    let rows = DATA.filter((d) => (s.level === 'all' || d.level === s.level)
+      && (s.types.length === 0 || s.types.some((t) => d.types.includes(t)))
+      && (s.income === 'any' || d.inc === 0 || d.inc >= Number(s.income))
+      && (!s.soon || days(d.date) <= 14)
+      && (!q || (d.title + ' ' + d.provider).toLowerCase().includes(q)));
+    const META = DATA.map((d, i) => ({ added: [3, 12, 1, 20, 7, 2, 15, 9, 5][i], applied: [18400, 9200, 41000, 6100, 3300, 7800, 12500, 5400, 1900][i] }));
+    const meta = (d) => META[DATA.indexOf(d)];
+    const rec = (d) => meta(d).applied / 1000 + d.award / 10000 - Math.min(days(d.date), 60) / 6;
+    rows = rows.sort((a, b) => s.sort === 'deadline' ? days(a.date) - days(b.date)
+      : s.sort === 'newest' ? meta(a).added - meta(b).added
+      : s.sort === 'applied' ? meta(b).applied - meta(a).applied
+      : rec(b) - rec(a));
+    const typeLabel = Object.fromEntries(TYPES);
+    const out = rows.map((d) => {
+      const n = days(d.date);
+      const HUES = { ug: 18, school: 152, pg: 222 };
+      const h = (HUES[d.level] + d.title.length * 7) % 360;
+      return {
+        title: d.title, provider: d.provider.replace(/[\[\]]/g, ''), logo: d.logo, intro: d.intro, elig: d.elig,
+        slots: d.slots.toLocaleString('en-IN') + ' slots',
+        bg: d.bg, short: d.short, icon: d.icon, mark: d.mark, lg: d.lg, lgName: d.lgName, lgSub: d.lgSub, lgStyle: d.lgStyle,
+        cover: { position: 'relative', aspectRatio: '16 / 9', background: d.bg, display: 'flex', flexDirection: 'column', gap: '6px', alignItems: 'center', justifyContent: 'center', color: 'hsl(' + h + ' 25% 40%)', fontSize: '12px' },
+        thumb: { position: 'relative', overflow: 'hidden', flex: '0 0 168px', alignSelf: 'flex-start', aspectRatio: '16 / 9', borderRadius: '8px', background: d.bg, display: 'flex', flexDirection: 'column', gap: '6px', alignItems: 'center', justifyContent: 'center', color: 'hsl(' + h + ' 25% 40%)', fontSize: '11.5px', textAlign: 'center', padding: '8px' },
+        meta: d.provider + ' · ' + (d.inc ? 'Family income up to ₹' + (d.inc / 100000) + ' lakh' : 'No income limit'),
+        award: d.awardL,
+        tags: [{ t: LEVEL_LABEL[d.level], style: pill('primary') }].concat(d.types.map((t) => ({ t: typeLabel[t], style: pill('muted') }))),
+        due: n === 0 ? 'Closes today' : 'Closes in ' + n + (n === 1 ? ' day' : ' days'),
+        dueStyle: pill(n <= 7 ? 'destructive' : n <= 21 ? 'warning' : 'muted'),
+        date: fmt(d.date), dateShort: new Date(d.date + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }),
+      };
+    });
+    const chip = (on) => ({ height: '36px', padding: '0 14px', borderRadius: '999px', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(220 16% 90%)'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(0 0% 100%)', color: on ? 'hsl(var(--primary))' : 'hsl(222 25% 20%)', fontSize: '13px', fontWeight: on ? 600 : 500 });
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      sq: s.sq, onSq: (e) => this.setState({ sq: e.target.value }),
+      onSqKey: (e) => { if (e.key === 'Enter') this.sparky(s.sq); },
+      askSparky: () => this.sparky(s.sq),
+      askLabel: s.thinking ? 'Thinking' : 'Ask Sparky',
+      hasApplied: s.applied.length > 0, noApplied: s.applied.length === 0,
+      applied: s.applied, appliedLead: 'Sparky filtered for',
+      clearSparky: () => this.setState({ applied: [], sq: '', level: 'all', types: [], income: 'any', soon: false, q: '' }),
+      tries: ['Girls in B.Tech, income under 5 lakh', 'Class 12 merit scholarships', 'State schemes closing soon'].map((q) => ({ q: q, run: () => this.sparky(q) })),
+      levels: LEVELS.map((l) => ({ label: l[1], on: s.level === l[0], style: chip(s.level === l[0]), pick: () => this.setState({ level: l[0] }) })),
+      types: TYPES.map((t) => ({ label: t[1], on: s.types.includes(t[0]), count: DATA.filter((d) => d.types.includes(t[0])).length,
+        toggle: () => this.setState({ types: s.types.includes(t[0]) ? s.types.filter((x) => x !== t[0]) : s.types.concat([t[0]]) }) })),
+      income: s.income, onIncome: (e) => this.setState({ income: e.target.value }),
+      soon: s.soon, toggleSoon: () => this.setState({ soon: !s.soon }),
+      sortOpen: s.sortOpen, toggleSort: () => this.setState({ sortOpen: !s.sortOpen }), closeSort: () => this.setState({ sortOpen: false }),
+      sortLabel: { recommended: 'Recommended', deadline: 'Closes soon first', newest: 'Newest added', applied: 'Most applied' }[s.sort],
+      sorts: [['recommended', 'Recommended', 'Best mix of fit, award and deadline'], ['deadline', 'Closes soon first', 'Nearest deadline at the top'], ['newest', 'Newest added', 'Recently listed scholarships'], ['applied', 'Most applied', 'Popular with students like you']].map((o) => ({
+        label: o[1], hint: o[2], on: s.sort === o[0], pick: () => this.setState({ sort: o[0], sortOpen: false }),
+        style: { display: 'flex', alignItems: 'center', gap: '10px', minHeight: '48px', padding: '6px 10px', border: 0, borderRadius: '8px', background: s.sort === o[0] ? 'hsl(var(--primary) / 0.06)' : 'transparent', fontSize: '14px', fontWeight: s.sort === o[0] ? 600 : 500, textAlign: 'left' } })),
+      reset: () => this.setState({ level: 'all', types: [], income: 'any', soon: false, q: '', applied: [], sq: '' }),
+      rows: out, count: out.length, empty: out.length === 0,
+      reels: DATA.slice().sort((a, b) => days(a.date) - days(b.date)).slice(0, 7).map((d, i) => {
+        const n = days(d.date);
+        const BG = ['hsl(18 45% 24%)', 'hsl(222 40% 22%)', 'hsl(152 30% 20%)', 'hsl(280 25% 24%)', 'hsl(195 40% 20%)', 'hsl(222 15% 22%)', 'hsl(30 40% 22%)'];
+        const on = s.playing === i;
+        const HOOK = {
+          'girls': ['Girls in STEM?', '₹30,000 every year'],
+          'state': ['Your state may pay', 'your full tuition'],
+          'school': ['Class 11–12 students:', '₹12,000 a year'],
+          'pg': ['Doing a master’s?', 'Up to ₹75,000'],
+          'merit': ['Scored 70%+ in Class 12?', 'Claim up to ₹50,000'],
+          'means': ['Family income under ₹6 lakh?', 'Read this'],
+        };
+        const key = d.types.includes('girls') ? 'girls' : d.types.includes('state') && d.level !== 'school' ? 'state' : d.level === 'school' ? 'school' : d.level === 'pg' ? 'pg' : d.types.includes('merit') ? 'merit' : 'means';
+        const KICK = { school: 'Class 11–12', ug: 'Undergraduate', pg: 'Postgraduate' };
+        return { kicker: KICK[d.level] + ' · ' + d.provider, hookA: HOOK[key][0], hookB: HOOK[key][1], title: d.title, award: d.awardL, dur: '0:' + (28 + (i * 7) % 30), playing: on, notPlaying: !on,
+          play: () => this.setState({ playing: i }), pause: () => this.setState({ playing: -1 }), playLabel: 'Play explainer: ' + d.title,
+          due: n === 0 ? 'Closes today' : n + ' days left',
+          dueStyle: { display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11px', fontWeight: 600, background: n <= 7 ? 'hsl(0 75% 96%)' : 'hsl(0 0% 100% / 0.92)', color: n <= 7 ? 'hsl(0 65% 42%)' : 'hsl(222 25% 14%)' },
+          frame: { flex: '0 0 196px', scrollSnapAlign: 'start', position: 'relative', aspectRatio: '9 / 16', borderRadius: '16px', overflow: 'hidden', background: BG[i % BG.length], boxShadow: on ? '0 0 0 3px hsl(48 100% 55%), var(--shadow-lg)' : 'var(--shadow-md)' } };
+      }),
+      filtersOpen: s.filtersOpen, openFilters: () => this.setState({ filtersOpen: true }), closeFilters: () => this.setState({ filtersOpen: false }),
+      activeCount: (s.level !== 'all' ? 1 : 0) + s.types.length + (s.income !== 'any' ? 1 : 0) + (s.soon ? 1 : 0),
+      hasActive: s.level !== 'all' || s.types.length > 0 || s.income !== 'any' || s.soon,
+      showLabel: 'Show ' + out.length + (out.length === 1 ? ' scholarship' : ' scholarships'),
+      isList: s.view === 'list', isGrid: s.view === 'grid',
+      setList: () => this.setState({ view: 'list' }), setGrid: () => this.setState({ view: 'grid' }),
+      listBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'list' ? 600 : 500, background: s.view === 'list' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'list' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'list' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+      gridBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'grid' ? 600 : 500, background: s.view === 'grid' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'grid' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'grid' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+    };
+  }
+}
+</script>
+</body>
+</html>

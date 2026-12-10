@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Log in — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.b4s input[type=checkbox]{accent-color:hsl(var(--primary))}
+.lg-input{height:46px;padding:0 14px;border:1px solid hsl(var(--input));border-radius:12px;background:hsl(var(--surface));font-size:14px;transition:border-color .15s,box-shadow .15s}
+.lg-input:focus{outline:none;border-color:hsl(var(--primary) / .6);box-shadow:0 0 0 3px hsl(var(--primary) / .12)}
+.lg-field{display:flex;align-items:center;height:46px;border:1px solid hsl(var(--input));border-radius:12px;background:hsl(var(--surface));overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.lg-field:focus-within{border-color:hsl(var(--primary) / .6);box-shadow:0 0 0 3px hsl(var(--primary) / .12)}
+@keyframes spFloat{0%,100%{transform:translate(-50%,-50%) rotate(-2deg)}50%{transform:translate(-50%,-56%) rotate(2deg)}}
+@keyframes spShadow{0%,100%{transform:translateX(-50%) scaleX(1);opacity:1}50%{transform:translateX(-50%) scaleX(.82);opacity:.6}}
+@keyframes spSpin{to{transform:rotate(360deg)}}
+@keyframes spIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes spBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.sp-float{animation:spFloat 4.5s ease-in-out infinite;transform-origin:50% 90%}
+.sp-shadow{animation:spShadow 4.5s ease-in-out infinite}
+.sp-ring{animation:spSpin 40s linear infinite}
+.sp-chip{opacity:0;animation:spIn .5s ease-out forwards,spBob 5s ease-in-out infinite}
+.sp-chip-1{animation-delay:.4s,1s}.sp-chip-2{animation-delay:.7s,1.8s}.sp-chip-3{animation-delay:1s,2.6s}
+@media (prefers-reduced-motion: reduce){.sp-float,.sp-shadow,.sp-ring,.sp-chip{animation:none!important;opacity:1!important}}
+@media (max-width: 900px){.lg-visual{display:none!important}}
+.lg-link{border:0;background:transparent;padding:0;font-size:inherit;font-weight:600;color:hsl(var(--primary));text-decoration:underline;text-underline-offset:2px;cursor:pointer;color:hsl(var(--primary))!important}
+.lg-link:hover{color:hsl(var(--primary-hover))}
+.lg-lang-opt{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:8px 12px;border:0;border-radius:8px;background:transparent;font-size:14px;text-align:left}
+.lg-lang-opt:hover{background:hsl(var(--primary) / .06)}
+@keyframes lgIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.lg-modal{animation:lgIn .18s ease-out}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; display: flex; flex-direction: column; {{themeVars}}">
+<header style="width: 100%; max-width: 1180px; margin: 0 auto; padding: 12px 32px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" aria-label="Buddy4Study home" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: hsl(var(--foreground))"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 34px; height: 34px; object-fit: contain"><span style="font-family: var(--font-display); font-size: 18px; font-weight: 800; letter-spacing: -0.01em">Buddy4Study</span></a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleLang}}" aria-haspopup="listbox" aria-expanded="{{langOpen}}" style="display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border: 1px solid hsl(var(--border)); border-radius: 999px; background: hsl(var(--surface)); font-size: 13.5px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>{{langLabel}}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<sc-if value="{{langOpen}}" hint-placeholder-val="{{ false }}">
+<div role="listbox" style="position: absolute; right: 0; top: 46px; z-index: 20; width: 220px; padding: 6px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: 0 12px 32px -12px hsl(222 25% 14% / 0.2)">
+<sc-for list="{{langs}}" as="l" hint-placeholder-count="6"><button type="button" role="option" class="lg-lang-opt" onClick="{{l.pick}}" style="{{l.style}}"><span>{{l.native}}</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{l.en}}</span></button></sc-for>
+</div>
+</sc-if>
+</div>
+</header>
+
+<main style="flex: 1 1 auto; width: 100%; max-width: 1180px; margin: 0 auto; padding: 16px 32px 64px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px">
+
+<!-- Form card -->
+<div style="flex: 1 1 420px; max-width: 480px; min-width: 0; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 20px; box-shadow: 0 12px 32px -12px hsl(222 25% 14% / 0.14); padding: 36px 36px 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: hsl(var(--primary))">{{eyebrow}}</span>
+<h1 style="margin: 0; font-size: 30px; line-height: 38px; font-weight: 800; letter-spacing: -0.01em">{{heading}}</h1>
+<p style="margin: 0; color: hsl(var(--muted-foreground))">{{sub}}</p>
+</div>
+
+<sc-if value="{{isSignup}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<a href="Dashboard.dc.html" onClick="{{signIn}}" class="btn-outline" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; height: 48px; border-radius: 999px; border: 1px solid hsl(var(--border)); background: hsl(var(--surface)); color: hsl(var(--foreground)); font-size: 15px; font-weight: 600; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.07 5.07 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A11 11 0 0 0 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/></svg>Continue with Google</a>
+<a href="Dashboard.dc.html" onClick="{{signIn}}" class="btn-outline" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; height: 48px; border-radius: 999px; border: 1px solid hsl(var(--border)); background: hsl(var(--surface)); color: hsl(var(--foreground)); font-size: 15px; font-weight: 600; text-decoration: none"><span style="display: inline-flex; color: hsl(214 70% 40%)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></span>Continue with DigiLocker<span style="height: 20px; padding: 0 8px; border-radius: 999px; background: hsl(var(--success-soft)); color: hsl(152 42% 28%); font-size: 11px; font-weight: 700; display: inline-flex; align-items: center">Verified docs</span></a>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; color: hsl(var(--muted-foreground))"><span style="flex: 1 1 auto; height: 1px; background: hsl(var(--border))"></span>or continue with OTP<span style="flex: 1 1 auto; height: 1px; background: hsl(var(--border))"></span></div>
+<div role="tablist" aria-label="Sign up with" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px">
+<button type="button" role="tab" aria-selected="{{useMobile}}" onClick="{{toMobile}}" style="{{mStyle}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"></rect><path d="M12 18h.01"></path></svg>Mobile + OTP</button>
+<button type="button" role="tab" aria-selected="{{useEmail}}" onClick="{{toEmail}}" style="{{eStyle}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Email + OTP</button>
+</div>
+</sc-if>
+
+<sc-if value="{{useMobile}}" hint-placeholder-val="{{ true }}"><label style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600">Mobile number</span>
+<span class="lg-field"><span style="padding: 0 14px; height: 100%; display: inline-flex; align-items: center; background: hsl(var(--primary) / 0.05); border-right: 1px solid hsl(var(--input)); color: hsl(var(--muted-foreground)); font-size: 14px; font-weight: 500">+91</span><input type="tel" inputmode="numeric" value="{{mobile}}" onChange="{{onMobile}}" placeholder="10-digit mobile number" style="flex: 1 1 auto; min-width: 0; height: 100%; border: 0; outline: none; padding: 0 14px; background: transparent; font-size: 14px; font-variant-numeric: tabular-nums"></span>
+</label></sc-if>
+<sc-if value="{{useEmail}}" hint-placeholder-val="{{ false }}"><label style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600">Email address</span><input class="lg-input" type="email" value="{{email}}" onChange="{{onEmail}}" placeholder="you@example.com" autocomplete="email"></label></sc-if>
+
+<sc-if value="{{otpSent}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 13px; font-weight: 600"><span>One-time password</span><button type="button" class="lg-link" onClick="{{changeNumber}}" style="font-size: 13px">{{changeL}}</button></span>
+<input class="lg-input" type="text" inputmode="numeric" maxlength="6" value="{{otp}}" onChange="{{onOtp}}" placeholder="6-digit code" aria-label="One-time password" style="font-size: 18px; letter-spacing: 0.3em; font-variant-numeric: tabular-nums">
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{otpHelp}}</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 10px 12px; border-radius: 12px; background: hsl(var(--primary) / 0.05); font-size: 13px">
+<sc-if value="{{waiting}}" hint-placeholder-val="{{ true }}"><span style="color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums">Resend OTP in {{countdown}}</span></sc-if>
+<sc-if value="{{canResend}}" hint-placeholder-val="{{ false }}"><button type="button" class="lg-link" onClick="{{resend}}" style="font-size: 13px">Resend OTP</button></sc-if>
+<sc-if value="{{useMobile}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{viaWhatsapp}}" style="display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; padding: 0; font-size: 13px; font-weight: 600; color: hsl(142 55% 30%)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>{{waLabel}}</button></sc-if>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{isSignup}}" hint-placeholder-val="{{ false }}">
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: hsl(var(--muted-foreground))"><input type="checkbox" style="width: 16px; height: 16px; margin: 3px 0 0; flex-shrink: 0"><span>I agree to the <button type="button" class="lg-link" onClick="{{openTerms}}">Terms</button> and <button type="button" class="lg-link" onClick="{{openPrivacy}}">Privacy policy</button>, and to receive deadline alerts on WhatsApp and SMS.</span></label>
+</sc-if>
+
+<sc-if value="{{otpSent}}" hint-placeholder-val="{{ false }}">
+<a href="Dashboard.dc.html" onClick="{{signIn}}" class="btn-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">{{verifyLabel}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="btn-primary" onClick="{{sendOtp}}" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border: 0; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600">Send OTP<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
+</sc-if>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: -8px; text-align: center; font-size: 12.5px; color: hsl(var(--muted-foreground))">
+<sc-if value="{{isLogin}}" hint-placeholder-val="{{ true }}"><span>By continuing, you agree to our <button type="button" class="lg-link" onClick="{{openTerms}}">Terms</button> and <button type="button" class="lg-link" onClick="{{openPrivacy}}">Privacy policy</button></span></sc-if>
+<button type="button" onClick="{{openHelp}}" style="display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; padding: 0; font-size: 13px; font-weight: 600; color: hsl(var(--primary))"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>Need help?</button>
+</div>
+
+<sc-if value="{{isLogin}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; color: hsl(var(--muted-foreground))"><span style="flex: 1 1 auto; height: 1px; background: hsl(var(--border))"></span>or continue with<span style="flex: 1 1 auto; height: 1px; background: hsl(var(--border))"></span></div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+<a href="Dashboard.dc.html" onClick="{{signIn}}" class="btn-outline" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; border-radius: 999px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>DigiLocker</a>
+<a href="Dashboard.dc.html" onClick="{{signIn}}" class="btn-outline" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; border-radius: 999px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Email</a>
+</div>
+</sc-if>
+<p style="margin: 0; display: flex; gap: 8px; align-items: flex-start; font-size: 12px; line-height: 18px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 42%)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><rect width="18" height="11" x="3" y="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Your data is private and secure. Buddy4Study never shares your documents without your consent.</p>
+</div>
+
+<!-- Sparky visual + perks -->
+<div class="lg-visual" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
+<div style="position: relative; width: 100%; max-width: 400px; aspect-ratio: 1 / 1">
+<div style="position: absolute; inset: 9%; border-radius: 999px; background: hsl(48 100% 55% / 0.18)"></div>
+<div class="sp-ring" style="position: absolute; inset: 1%; border-radius: 999px; border: 1px dashed hsl(220 16% 84%)"></div>
+<div class="sp-shadow" style="position: absolute; left: 50%; bottom: 12%; width: 34%; height: 4%; border-radius: 999px; background: hsl(222 25% 14% / 0.12); transform: translateX(-50%)"></div>
+<img class="sp-float" src="/_blob/7976792dbb44149ea6c65b1bb9903b9f" alt="Sparky, the Buddy4Study mascot, waving hello" style="position: absolute; left: 50%; top: 50%; width: 62%; height: auto; transform: translate(-50%, -50%)">
+<div class="sp-chip sp-chip-1" style="position: absolute; left: -8%; top: 10%; display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 10px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: 0 4px 12px hsl(222 25% 14% / 0.08)"><span style="width: 36px; height: 36px; border-radius: 8px; background: hsl(var(--success-soft)); color: hsl(var(--success)); display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 17px"><span style="font-family: var(--font-display); font-size: 15px; line-height: 20px; font-weight: 800">Match score</span><span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">On every opportunity</span></span></div>
+<div class="sp-chip sp-chip-2" style="position: absolute; right: -10%; top: 38%; display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 10px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: 0 4px 12px hsl(222 25% 14% / 0.08)"><span style="width: 36px; height: 36px; border-radius: 8px; background: hsl(var(--primary) / 0.1); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 17px"><span style="font-family: var(--font-display); font-size: 15px; line-height: 20px; font-weight: 800">Documents checked</span><span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">By Sparky, before you apply</span></span></div>
+<div class="sp-chip sp-chip-3" style="position: absolute; left: -6%; bottom: 14%; display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 10px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: 0 4px 12px hsl(222 25% 14% / 0.08)"><span style="width: 36px; height: 36px; border-radius: 8px; background: hsl(var(--warning-soft)); color: hsl(32 80% 38%); display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 17px"><span style="font-family: var(--font-display); font-size: 15px; line-height: 20px; font-weight: 800">Deadline alerts</span><span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">On WhatsApp and SMS</span></span></div>
+</div>
+<div style="text-align: center; max-width: 420px; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 26px; line-height: 34px; font-weight: 800; letter-spacing: -0.01em">One form opens every door</h2>
+<p style="margin: 0; color: hsl(var(--muted-foreground))">Admissions, scholarships, loans, offers and jobs, ranked by how well you qualify.</p>
+</div>
+</div>
+</main>
+
+<sc-if value="{{modalOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="{{modalTitle}}" style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 24px; background: hsl(222 25% 14% / 0.45)" onClick="{{closeModal}}">
+<div class="lg-modal" onClick="{{stop}}" style="width: 100%; max-width: 520px; max-height: 80vh; overflow: auto; background: hsl(var(--card)); border-radius: 20px; box-shadow: 0 24px 48px -16px hsl(222 25% 14% / 0.35); padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 800">{{modalTitle}}</h2>
+<button type="button" onClick="{{closeModal}}" aria-label="Close" style="width: 36px; height: 36px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid hsl(var(--border)); background: hsl(var(--surface))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+</div>
+<sc-if value="{{isDoc}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px; color: hsl(var(--muted-foreground))">
+<sc-for list="{{docSections}}" as="d" hint-placeholder-count="4"><div><div style="font-weight: 600; color: hsl(var(--foreground)); margin-bottom: 2px">{{d.h}}</div><div>{{d.b}}</div></div></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isHelp}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; color: hsl(var(--muted-foreground))">Stuck on OTP or sign-up? Reach us without leaving this page.</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{helpOpts}}" as="h" hint-placeholder-count="3"><button type="button" onClick="{{h.go}}" style="display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 16px; border: 1px solid hsl(var(--border)); border-radius: 12px; background: hsl(var(--surface)); text-align: left"><span style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; background: {{h.bg}}; color: {{h.fg}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{h.icon}}"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 19px"><span style="font-weight: 600">{{h.t}}</span><span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{h.d}}</span></span></button></sc-for>
+</div>
+<sc-if value="{{helpNote}}" hint-placeholder-val="{{ false }}"><div style="padding: 10px 12px; border-radius: 12px; background: hsl(var(--success-soft)); color: hsl(var(--success)); font-size: 13px; font-weight: 500">{{helpNote}}</div></sc-if>
+</sc-if>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":960}}'>
+const LANGS = [['en', 'English', 'English'], ['hi', 'हिन्दी', 'Hindi'], ['kn', 'ಕನ್ನಡ', 'Kannada'], ['mr', 'मराठी', 'Marathi'], ['gu', 'ગુજરાતી', 'Gujarati'], ['bn', 'বাংলা', 'Bengali']];
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), mode: 'login', mobile: '', otpSent: false, otp: '', lang: 'en', langOpen: false, modal: null, timer: 0, channel: 'sms', helpNote: '' }; }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} this._stopTimer(); }
+  _stopTimer() { if (this._iv) { clearInterval(this._iv); this._iv = null; } }
+  _startTimer() {
+    this._stopTimer();
+    this.setState({ timer: 30 });
+    this._iv = setInterval(() => { const t = this.state.timer - 1; if (t <= 0) { this._stopTimer(); this.setState({ timer: 0 }); } else this.setState({ timer: t }); }, 1000);
+  }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.signIn = () => b4sSetAuth(true);
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const tab = (on) => ({ flex: '1 1 0', height: '40px', border: 0, borderRadius: '999px', fontSize: '14px', fontWeight: 600, background: on ? 'hsl(var(--primary))' : 'transparent', color: on ? 'hsl(var(--primary-foreground))' : 'hsl(var(--primary))', transition: 'background-color .15s' });
+    const login = false;
+    const digits = s.mobile.replace(/\D/g, '');
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      theme: this.state.theme,
+      setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      eyebrow: 'Log in or sign up',
+      heading: 'Welcome to Buddy4Study',
+      sub: 'New or returning, it works the same way. We will log you in or create your free profile.',
+      isLogin: login, isSignup: !login,
+      toLogin: () => this.setState({ mode: 'login' }), toSignup: () => this.setState({ mode: 'signup' }),
+      tabLogin: tab(login), tabSignup: tab(!login),
+      useEmail: !login && s.method === 'email', useMobile: login || s.method !== 'email',
+      toMobile: () => { this._stopTimer(); this.setState({ method: 'mobile', otpSent: false, otp: '' }); },
+      toEmail: () => { this._stopTimer(); this.setState({ method: 'email', otpSent: false, otp: '' }); },
+      mStyle: ((on) => ({ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', height: '44px', borderRadius: '999px', fontSize: '14px', fontWeight: 600, cursor: 'pointer', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(var(--border))'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(var(--surface))', color: on ? 'hsl(var(--primary))' : 'hsl(var(--foreground))' }))(login || s.method !== 'email'),
+      eStyle: ((on) => ({ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', height: '44px', borderRadius: '999px', fontSize: '14px', fontWeight: 600, cursor: 'pointer', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(var(--border))'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(var(--surface))', color: on ? 'hsl(var(--primary))' : 'hsl(var(--foreground))' }))(!login && s.method === 'email'),
+      email: s.email || '', onEmail: (e) => this.setState({ email: e.target.value }),
+      changeL: !login && s.method === 'email' ? 'Change email' : 'Change number',
+      mobile: s.mobile, onMobile: (e) => this.setState({ mobile: e.target.value }),
+      otpSent: s.otpSent, notSent: !s.otpSent,
+      sendOtp: () => { this.setState({ otpSent: true, channel: 'sms', otp: '' }); this._startTimer(); },
+      resend: () => { this.setState({ otp: '', channel: 'sms' }); this._startTimer(); },
+      viaWhatsapp: () => { this.setState({ otp: '', channel: 'whatsapp' }); this._startTimer(); },
+      waLabel: s.channel === 'whatsapp' ? 'Sent on WhatsApp' : 'Get OTP on WhatsApp',
+      changeNumber: () => { this._stopTimer(); this.setState({ otpSent: false, otp: '', timer: 0, mobile: '' }); },
+      waiting: s.timer > 0, canResend: s.timer <= 0,
+      countdown: '0:' + String(s.timer).padStart(2, '0'),
+      langOpen: s.langOpen, toggleLang: () => this.setState({ langOpen: !s.langOpen }),
+      langLabel: (LANGS.find((l) => l[0] === s.lang) || LANGS[0])[1],
+      langs: LANGS.map((l) => ({ native: l[1], en: l[2], pick: () => this.setState({ lang: l[0], langOpen: false }), style: l[0] === s.lang ? { background: 'hsl(var(--primary) / 0.08)', color: 'hsl(var(--primary))', fontWeight: 600 } : {} })),
+      modalOpen: !!s.modal, isDoc: s.modal === 'terms' || s.modal === 'privacy', isHelp: s.modal === 'help',
+      modalTitle: s.modal === 'terms' ? 'Terms of use' : s.modal === 'privacy' ? 'Privacy policy' : 'Need help?',
+      openTerms: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ modal: 'terms', langOpen: false }); },
+      openPrivacy: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ modal: 'privacy', langOpen: false }); },
+      openHelp: () => this.setState({ modal: 'help', helpNote: '', langOpen: false }),
+      closeModal: () => this.setState({ modal: null }),
+      stop: (e) => { if (e && e.stopPropagation) e.stopPropagation(); },
+      docSections: s.modal === 'privacy' ? [
+        { h: 'What we collect', b: 'Your name, mobile number, education details and the documents you choose to upload.' },
+        { h: 'How we use it', b: 'To match you with admissions, scholarships, loans, offers and jobs, and to send deadline alerts.' },
+        { h: 'Who sees it', b: 'Providers see your documents only when you apply to them. We never sell your data.' },
+        { h: 'Your control', b: 'Download or delete your profile at any time from account settings.' },
+      ] : [
+        { h: 'Using Buddy4Study', b: 'Buddy4Study is free for students. Use your own details and keep your login private.' },
+        { h: 'Applications', b: 'Each opportunity is run by its provider, who decides eligibility and results.' },
+        { h: 'Alerts', b: 'We send deadline and status alerts on SMS and WhatsApp. You can turn these off any time.' },
+        { h: 'Changes', b: 'We will tell you before these terms change in a way that affects you.' },
+      ],
+      helpNote: s.helpNote,
+      helpOpts: [
+        { t: 'Chat with Sparky', d: 'Instant answers about OTP, sign-up and documents', icon: 'M12 8V4H8M4 12h16M6 8h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2ZM9 15h.01M15 15h.01', bg: 'hsl(48 100% 55% / 0.22)', fg: 'hsl(32 80% 32%)', go: () => this.setState({ helpNote: 'Sparky chat would open here, over this page.' }) },
+        { t: 'WhatsApp support', d: 'Message our team, replies within 30 minutes', icon: 'M7.9 20A9 9 0 1 0 4 16.1L2 22Z', bg: 'hsl(142 55% 92%)', fg: 'hsl(142 55% 30%)', go: () => this.setState({ helpNote: 'WhatsApp support would open in a new tab, this page stays open.' }) },
+        { t: 'Request a call back', d: 'Monday to Saturday, 10 am to 6 pm', icon: 'M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z', bg: 'hsl(var(--primary) / 0.1)', fg: 'hsl(var(--primary))', go: () => this.setState({ helpNote: 'Call back requested. We will call you on the number you entered.' }) },
+      ],
+      otp: s.otp, onOtp: (e) => this.setState({ otp: e.target.value.replace(/\D/g, '').slice(0, 6) }),
+      otpHelp: (!login && s.method === 'email') ? 'Sent to ' + ((s.email || '').includes('@') ? (s.email.split('@')[0].slice(0, 2) + '•••@' + s.email.split('@')[1]) : 'your email') + ' · valid for 10 minutes' : (s.channel === 'whatsapp' ? 'Sent on WhatsApp to +91 ' : 'Sent by SMS to +91 ') + (digits.length >= 10 ? digits.slice(0, 2) + '••••••' + digits.slice(-2) : 'your number') + ' · valid for 10 minutes',
+      verifyLabel: 'Verify and continue',
+      perks: [
+        { t: 'A match score on every opportunity', d: 'Admissions, scholarships, loans, offers, and jobs ranked by your eligibility.' },
+        { t: 'Your net cost plan', d: 'Fees, awards, and loan cover tracked against your target college.' },
+        { t: 'Documents checked by Sparky', d: 'Expiry and mismatch flagged before a provider rejects them.' },
+        { t: 'Deadline alerts', d: 'On WhatsApp, SMS, and the app — never miss a closing date.' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

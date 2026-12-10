@@ -1,0 +1,607 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Admissions.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Admissions",
+      "w": 1440,
+      "x": 4560,
+      "y": 0
+    },
+    "AppSidebar.dc.html": {
+      "h": 900,
+      "page": "components",
+      "title": "App sidebar",
+      "w": 240,
+      "x": 0,
+      "y": 868
+    },
+    "AppTopbar.dc.html": {
+      "h": 64,
+      "page": "components",
+      "title": "App top bar",
+      "w": 1200,
+      "x": 0,
+      "y": 684
+    },
+    "Applications.dc.html": {
+      "expand": "fill",
+      "h": 1600,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Applications",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "AskSparky.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Ask Sparky — AI search",
+      "w": 1440,
+      "x": 12160,
+      "y": 0
+    },
+    "Dashboard.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Dashboard — post-login home",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Documents.dc.html": {
+      "expand": "fill",
+      "h": 1600,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Documents",
+      "w": 1440,
+      "x": 4560,
+      "y": 0
+    },
+    "InstituteDetail.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Institute detail",
+      "w": 1440,
+      "x": 4560,
+      "y": 2420
+    },
+    "Jobs.dc.html": {
+      "expand": "fill",
+      "h": 1900,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Jobs",
+      "w": 1440,
+      "x": 9120,
+      "y": 0
+    },
+    "Loans.dc.html": {
+      "expand": "fill",
+      "h": 2500,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Student loans",
+      "w": 1440,
+      "x": 6080,
+      "y": 0
+    },
+    "Login.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Log in / Create account",
+      "w": 1440,
+      "x": 10640,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 4800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Home",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Matches.dc.html": {
+      "expand": "fill",
+      "h": 2000,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Matches",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "Offers.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Offers",
+      "w": 1440,
+      "x": 7600,
+      "y": 0
+    },
+    "Profile.dc.html": {
+      "expand": "fill",
+      "h": 1700,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Profile — one form",
+      "w": 1440,
+      "x": 6080,
+      "y": 0
+    },
+    "PublicFooter.dc.html": {
+      "h": 420,
+      "page": "components",
+      "title": "Public footer",
+      "w": 1440,
+      "x": 0,
+      "y": 184
+    },
+    "PublicHeader.dc.html": {
+      "h": 64,
+      "is_interactive": true,
+      "page": "components",
+      "title": "Public header",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "ScholarshipDetail.dc.html": {
+      "expand": "fill",
+      "h": 2700,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Scholarship detail",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "Scholarships.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Scholarships",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "StageBentoDesktop.dc.html": {
+      "h": 820,
+      "page": "options",
+      "title": "A · Bento grid — desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "StageBentoMobile.dc.html": {
+      "h": 1300,
+      "page": "options",
+      "title": "A · Bento grid — mobile",
+      "w": 390,
+      "x": 1520,
+      "y": 0
+    },
+    "StageHybridDesktop.dc.html": {
+      "h": 1180,
+      "is_interactive": true,
+      "page": "options",
+      "title": "D · Five verticals + stage switcher — desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 5460
+    },
+    "StageHybridMobile.dc.html": {
+      "h": 1400,
+      "is_interactive": true,
+      "page": "options",
+      "title": "D · Five verticals + stage switcher — mobile",
+      "w": 390,
+      "x": 1520,
+      "y": 5460
+    },
+    "StageJourneyDesktop.dc.html": {
+      "h": 900,
+      "is_interactive": true,
+      "page": "options",
+      "title": "B · Journey timeline — desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 1720
+    },
+    "StageJourneyMobile.dc.html": {
+      "h": 1300,
+      "is_interactive": true,
+      "page": "options",
+      "title": "B · Journey timeline — mobile",
+      "w": 390,
+      "x": 1520,
+      "y": 1720
+    },
+    "StageSwitcherDesktop.dc.html": {
+      "h": 1000,
+      "is_interactive": true,
+      "page": "options",
+      "title": "C · Where are you now? — desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 3740
+    },
+    "StageSwitcherMobile.dc.html": {
+      "h": 1300,
+      "is_interactive": true,
+      "page": "options",
+      "title": "C · Where are you now? — mobile",
+      "w": 390,
+      "x": 1520,
+      "y": 3740
+    },
+    "JobDetail.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Job detail",
+      "w": 1440,
+      "x": 9120,
+      "y": 2420
+    },
+    "About.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "About us",
+      "w": 1440,
+      "x": 0,
+      "y": 5200
+    },
+    "Team.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Our team",
+      "w": 1440,
+      "x": 1520,
+      "y": 5200
+    },
+    "Partners.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Partners",
+      "w": 1440,
+      "x": 3040,
+      "y": 5200
+    },
+    "PartnerForm.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Partner form",
+      "w": 1440,
+      "x": 4560,
+      "y": 5200
+    },
+    "Articles.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Articles",
+      "w": 1440,
+      "x": 6080,
+      "y": 5200
+    },
+    "BuddyPrerna.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "BuddyPrerna",
+      "w": 1440,
+      "x": 7600,
+      "y": 5200
+    },
+    "Ebooks.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Ebooks",
+      "w": 1440,
+      "x": 9120,
+      "y": 5200
+    },
+    "Courses.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Academic courses",
+      "w": 1440,
+      "x": 10640,
+      "y": 5200
+    },
+    "Webinars.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Webinars",
+      "w": 1440,
+      "x": 12160,
+      "y": 5200
+    },
+    "News.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "B4S in news",
+      "w": 1440,
+      "x": 13680,
+      "y": 5200
+    },
+    "Help.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Help centre",
+      "w": 1440,
+      "x": 15200,
+      "y": 5200
+    },
+    "Contact.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Write to us",
+      "w": 1440,
+      "x": 16720,
+      "y": 5200
+    },
+    "MainGenZ.dc.html": {
+      "expand": "fill",
+      "h": 4800,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Home — Gen Z version",
+      "w": 1440,
+      "x": -1520,
+      "y": 0
+    },
+    "ProviderDetail.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Partner page — Sitara Foundation",
+      "w": 1440,
+      "x": 3040,
+      "y": 2820
+    },
+    "BrandCodevya.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Partner page — Codevya",
+      "w": 1440,
+      "x": 9120,
+      "y": 5220
+    },
+    "HeroOptions.dc.html": {
+      "expand": "fill",
+      "h": 1150,
+      "is_interactive": true,
+      "page": "public",
+      "title": "Classic hero heading — options",
+      "w": 1440,
+      "x": -3040,
+      "y": 0
+    },
+    "Settings.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Settings",
+      "w": 1440,
+      "x": 7600,
+      "y": 0
+    },
+    "Community.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "is_interactive": true,
+      "page": "app",
+      "title": "Community",
+      "w": 1440,
+      "x": 9120,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-15T10:30:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/code/artifact/fc021a9d-d162-48f6-9391-cc957f5f9572",
+      "copiedAt": "2026-10-15T10:30:00Z",
+      "namespace": "buddy4study",
+      "title": "Buddy4Study Design System",
+      "version": "1792039953-5061"
+    }
+  ],
+  "launch": {
+    "page": "public",
+    "view": "canvas"
+  },
+  "notes": {
+    "tapp": {
+      "kind": "title1",
+      "maxW": 7520,
+      "page": "app",
+      "text": "Post-login app",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "tcomp": {
+      "kind": "title1",
+      "maxW": 1440,
+      "page": "components",
+      "text": "Shared components",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "toptA": {
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "options",
+      "text": "A · Bento grid",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "toptB": {
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "options",
+      "text": "B · Journey timeline",
+      "w": 240,
+      "x": 0,
+      "y": 1420
+    },
+    "toptC": {
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "options",
+      "text": "C · Where are you now? switcher",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "toptD": {
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "options",
+      "text": "D · Five verticals + stage switcher",
+      "w": 240,
+      "x": 0,
+      "y": 5160
+    },
+    "tpublic": {
+      "kind": "title1",
+      "maxW": 8000,
+      "page": "public",
+      "text": "Pre-login website",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "tfooter": {
+      "kind": "title1",
+      "maxW": 18000,
+      "page": "public",
+      "text": "Footer pages",
+      "w": 240,
+      "x": 0,
+      "y": 4900
+    }
+  },
+  "order": [
+    "HeroOptions.dc.html",
+    "Main.dc.html",
+    "MainGenZ.dc.html",
+    "Scholarships.dc.html",
+    "ScholarshipDetail.dc.html",
+    "ProviderDetail.dc.html",
+    "Admissions.dc.html",
+    "InstituteDetail.dc.html",
+    "Loans.dc.html",
+    "Offers.dc.html",
+    "Jobs.dc.html",
+    "JobDetail.dc.html",
+    "BrandCodevya.dc.html",
+    "Login.dc.html",
+    "AskSparky.dc.html",
+    "About.dc.html",
+    "Team.dc.html",
+    "Partners.dc.html",
+    "PartnerForm.dc.html",
+    "Articles.dc.html",
+    "BuddyPrerna.dc.html",
+    "Ebooks.dc.html",
+    "Courses.dc.html",
+    "Webinars.dc.html",
+    "News.dc.html",
+    "Help.dc.html",
+    "Contact.dc.html",
+    "Dashboard.dc.html",
+    "Matches.dc.html",
+    "Applications.dc.html",
+    "Documents.dc.html",
+    "Profile.dc.html",
+    "Settings.dc.html",
+    "Community.dc.html",
+    "StageBentoDesktop.dc.html",
+    "StageBentoMobile.dc.html",
+    "StageJourneyDesktop.dc.html",
+    "StageJourneyMobile.dc.html",
+    "StageSwitcherDesktop.dc.html",
+    "StageSwitcherMobile.dc.html",
+    "StageHybridDesktop.dc.html",
+    "StageHybridMobile.dc.html",
+    "PublicHeader.dc.html",
+    "PublicFooter.dc.html",
+    "AppTopbar.dc.html",
+    "AppSidebar.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "public",
+      "name": "Pre-login website"
+    },
+    {
+      "id": "app",
+      "name": "Post-login app"
+    },
+    {
+      "id": "components",
+      "name": "Shared components"
+    },
+    {
+      "id": "options",
+      "name": "Journey section options"
+    }
+  ],
+  "title": "Buddy4Study Homepage — Opportunity Matrix"
+}

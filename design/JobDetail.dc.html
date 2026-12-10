@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Software engineering intern at Codevya — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+
+.jd-sticky{position:sticky;top:24px}@media (max-width: 900px){.jd-sticky{position:static}}@media (max-width: 760px){.jd-deco{display:none!important}}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="job" hint-size="100%,64px"></dc-import>
+
+<!-- Banner -->
+<div role="img" aria-label="Banner: Software engineering intern at Codevya" style="position: relative; width: 100%; overflow: hidden; background: hsl(210 45% 22%); color: hsl(0 0% 100%)">
+<span class="jd-deco" aria-hidden="true" style="position: absolute; right: -60px; top: -100px; width: 380px; height: 380px; border-radius: 999px; background: hsl(0 0% 100% / 0.07)"></span>
+<span class="jd-deco" aria-hidden="true" style="position: absolute; right: 200px; bottom: -130px; width: 260px; height: 260px; border-radius: 999px; border: 28px solid hsl(48 100% 55% / 0.9)"></span>
+<span class="jd-deco" aria-hidden="true" style="position: absolute; right: 80px; top: 44px; width: 116px; height: 116px; border-radius: 24px; background: hsl(48 100% 55%); color: hsl(222 25% 14%); display: flex; align-items: center; justify-content: center; transform: rotate(10deg)"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg></span>
+<div style="position: relative; max-width: 1180px; margin: 0 auto; padding: 40px 32px 44px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 10px 0 4px; border-radius: 999px; background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); font-size: 12px; font-weight: 700"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 20px; height: 20px; object-fit: contain">Sparky's pick</span>
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: hsl(0 0% 100% / 0.14); font-size: 12px; font-weight: 600">Internship · 2027 graduates</span>
+</div>
+<span role="img" aria-label="Codevya logo" style="align-self: flex-start; height: 40px; display: inline-flex; align-items: center; gap: 8px; padding: 0 12px 0 6px; border-radius: 8px; background: hsl(0 0% 100%); box-shadow: var(--shadow-sm)"><span style="width: 28px; height: 28px; border-radius: 7px; background: hsl(210 55% 32%); color: hsl(0 0% 100%); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 16px; font-weight: 800">C</span><span style="font-family: var(--font-display); font-size: 16px; font-weight: 800; color: hsl(210 55% 32%)">Codevya</span></span>
+<h1 style="margin: 0; max-width: 640px; font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; font-weight: 800; letter-spacing: -0.01em">Software engineering intern</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: hsl(0 0% 100% / 0.85)">
+<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Remote</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>6 months</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; color: hsl(48 100% 62%); font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3M9 13c6.667 0 6.667-10 0-10"></path></svg>₹25,000 a month</span>
+</div>
+</div>
+</div>
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 32px"><h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700">About the company</h2>
+<span role="img" aria-label="Codevya logo" style="align-self: flex-start; height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 12px 0 6px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm)"><span style="width: 30px; height: 30px; border-radius: 7px; background: hsl(210 55% 32%); color: hsl(0 0% 100%); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 17px; font-weight: 800">C</span><span style="font-family: var(--font-display); font-size: 17px; font-weight: 800; color: hsl(210 55% 32%)">Codevya</span></span>
+<p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Codevya builds billing and inventory software for small businesses across India. The team of 250 works out of Bengaluru and remotely, and has hired more than 400 interns from Indian colleges since 2018.</p>
+<a href="BrandCodevya.dc.html" class="btn-outline" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500; text-decoration: none">See all roles at Codevya<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</section>
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700">About the role</h2>
+<p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Join Codevya's product engineering team for six months and ship features used by thousands of small businesses. You will work with a mentor on real code, take part in code reviews, and present your work to the team at the end of the internship.</p>
+<p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Strong performers get a pre-placement offer for a full-time role after graduation.</p>
+<h3 style="margin: 8px 0 0; font-size: 16px; line-height: 22px; font-weight: 700">What you will do</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="4"><div style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; color: hsl(var(--primary))"><path d="m9 18 6-6-6-6"></path></svg><span style="font-size: 14.5px; line-height: 23px">{{t}}</span></div></sc-for>
+</div>
+<h3 style="margin: 8px 0 0; font-size: 16px; line-height: 22px; font-weight: 700">Perks</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{perks}}" as="p" hint-placeholder-count="4"><div style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; color: hsl(var(--primary))"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M12 8v13"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path></svg><span style="font-size: 14.5px; line-height: 23px">{{p}}</span></div></sc-for>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700">Requirements</h2><h3 style="margin: 0; font-size: 16px; line-height: 22px; font-weight: 700">Who can apply</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 28px">
+<sc-for list="{{elig}}" as="c" hint-placeholder-count="4"><div style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 38%)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 3px"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><div><div style="font-weight: 500">{{c.t}}</div><div style="font-size: 13px; color: hsl(var(--muted-foreground))">{{c.d}}</div></div></div></sc-for>
+</div>
+<h3 style="margin: 8px 0 0; font-size: 16px; line-height: 22px; font-weight: 700">Skills</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{skills}}" as="k" hint-placeholder-count="6"><span style="display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); font-size: 13px; font-weight: 500">{{k}}</span></sc-for>
+</div>
+<h3 style="margin: 8px 0 0; font-size: 16px; line-height: 22px; font-weight: 700">Documents required</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{docs}}" as="d" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid hsl(var(--border-soft))">
+<span style="width: 32px; height: 32px; border-radius: 8px; background: hsl(var(--surface-muted)); color: hsl(var(--muted-foreground)); display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span>
+<span style="flex: 1 1 auto">{{d.t}}</span>
+<span style="{{d.style}}">{{d.src}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 32px 0 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700">Selection process</h2>
+<div style="overflow-x: auto; padding-bottom: 4px">
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr)); min-width: 560px">
+<sc-for list="{{process}}" as="tl" hint-placeholder-count="4">
+<li style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center"><span style="{{tl.dot}}"></span><span style="{{tl.line}}"></span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-right: 14px"><span style="font-size: 12px; font-weight: 600; color: hsl(var(--primary))">{{tl.when}}</span><span style="font-weight: 600; font-size: 14px; line-height: 20px">{{tl.t}}</span><span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground))">{{tl.d}}</span></div>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+</div>
+
+<aside style="flex: 1 1 320px; min-width: 0; align-self: stretch">
+<div class="jd-sticky" style="display: flex; flex-direction: column; gap: 20px">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: hsl(var(--primary) / 0.06); border-bottom: 1px solid hsl(var(--border-soft))">
+<span role="img" aria-label="Codevya logo" style="width: 44px; height: 44px; flex: 0 0 auto; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); display: inline-flex; align-items: center; justify-content: center"><span style="width: 30px; height: 30px; border-radius: 7px; background: hsl(210 55% 32%); color: hsl(0 0% 100%); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 17px; font-weight: 800">C</span></span>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Designation</span><span style="font-family: var(--font-display); font-size: 15px; line-height: 20px; font-weight: 700">Software engineering intern</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">at Codevya</span></div>
+<button type="button" class="nav-item" onClick="{{toggleSave}}" aria-pressed="{{saved}}" aria-label="{{saveLabel}}" title="{{saveLabel}}" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid hsl(var(--border)); border-radius: 4px; background: hsl(var(--surface)); display: inline-flex; align-items: center; justify-content: center; color: {{saveColor}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="{{saveFill}}" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg></button>
+</div>
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; padding: 14px 16px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.16); border: 1px solid hsl(var(--brand-yellow) / 0.45)"><span style="font-size: 12px; font-weight: 500; color: hsl(var(--secondary-foreground))">Stipend</span><span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; font-variant-numeric: tabular-nums">₹25,000 a month</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">Paid monthly · pre-placement offer for top performers</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{facts}}" as="x" hint-placeholder-count="4"><div style="min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{x.icon}}"></path></svg></span>{{x.l}}</span><span style="font-size: 14px; line-height: 19px; font-weight: 600">{{x.v}}</span></div></sc-for>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border-radius: 8px; border: 1px solid hsl(var(--border))"><span style="display: flex; flex-direction: column; gap: 1px"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></span>Application deadline</span><span style="font-size: 14px; font-weight: 600">22 Oct 2026</span></span><span style="{{dueStyle}}">{{due}}</span></div>
+<a href="{{applyHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">{{authT0}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 8px; margin-top: -4px">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 38%)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Free to apply · about 3 minutes</span>
+<button type="button" class="btn-ghost" onClick="{{share}}" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; padding: 0 6px; border: 0; border-radius: 4px; background: transparent; color: hsl(var(--primary)); font-size: 13px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"></path></svg>{{shareLabel}}</button>
+</div>
+</div>
+</div>
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 28px; height: 28px; object-fit: contain"><span style="font-size: 15px; font-weight: 600">Sparky applies with you</span></div>
+<p style="margin: 0; font-size: 13px; color: hsl(var(--secondary-foreground))">Log in and Sparky fills the application from your profile, attaches your resume, and tells you which skills to highlight for this role.</p>
+</div>
+</div>
+</aside>
+</main>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 8px 32px 64px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; line-height: 28px; font-weight: 700">Similar roles</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{similar}}" as="f" hint-placeholder-count="3">
+<a href="JobDetail.dc.html" class="card-h" aria-label="{{f.title}} at {{f.co}}" style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 18px; display: flex; flex-direction: column; gap: 8px; color: hsl(var(--foreground)); text-decoration: none">
+<span role="img" aria-label="{{f.co}} logo" style="align-self: flex-start; height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border))"><span style="{{f.markStyle}}">{{f.mark}}</span><span style="{{f.wordStyle}}">{{f.co}}</span></span>
+<span style="font-family: var(--font-display); font-size: 16px; font-weight: 700">{{f.title}}</span>
+<span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{f.loc}} · {{f.type}}</span>
+<span style="font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums">{{f.pay}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<div class="m-apply"><a href="{{applyHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">{{authT0}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div>
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), faq: 0, saved: false, shared: false }; }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    v.authT0 = a ? 'Apply now' : 'Log in and apply';
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const n = Math.max(0, Math.round((new Date('2026-10-22T00:00:00') - today) / 86400000));
+    const pillS = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', alignSelf: 'flex-start', height: '22px', padding: '0 10px', borderRadius: '999px', fontSize: '12px', fontWeight: 600, background: bg, color: fg, whiteSpace: 'nowrap' });
+    const FAQ = [
+      ['Is this internship paid?', 'Yes. The stipend is ₹25,000 a month, paid on the first working day of every month.'],
+      ['Can I do this alongside college?', 'The role is full-time for six months. Most interns take it during their final-year project semester with college approval.'],
+      ['Will I get a certificate?', 'Every intern gets a completion certificate and a letter of recommendation from their mentor.'],
+      ['Is there a full-time offer?', 'Interns who perform well are offered a full-time role after graduation, decided in the last month of the internship.'],
+    ];
+    const co = (name, hue) => { const col = 'hsl(' + hue + ' 55% 32%)'; return { co: name, mark: name.charAt(0), markStyle: { width: '24px', height: '24px', borderRadius: '6px', background: col, color: 'hsl(0 0% 100%)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800 }, wordStyle: { fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800, color: col } }; };
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      saved: s.saved, toggleSave: () => this.setState({ saved: !s.saved }), saveLabel: s.saved ? 'Remove bookmark' : 'Save this role',
+      saveFill: s.saved ? 'currentColor' : 'none', saveColor: s.saved ? 'hsl(var(--primary))' : 'hsl(var(--muted-foreground))',
+      share: () => this.setState({ shared: true }), shareLabel: s.shared ? 'Link copied' : 'Share',
+      due: n === 0 ? 'Closes today' : n + (n === 1 ? ' day' : ' days') + ' left',
+      dueStyle: Object.assign(n <= 7 ? pillS('hsl(0 75% 96%)', 'hsl(0 65% 45%)') : pillS('hsl(42 90% 95%)', 'hsl(32 80% 32%)'), { alignSelf: 'center' }),
+      facts: [
+        { l: 'Location', v: 'Remote', icon: 'M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0M12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z' },
+        { l: 'Duration', v: '6 months', icon: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2' },
+        { l: 'Employment type', v: 'Internship, full-time', icon: 'M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16M2 6h20v14H2z' },
+        { l: 'Education', v: 'B.Tech, BCA or B.Sc CS', icon: 'M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5' },
+      ],
+      tasks: ['Build and test features in React and Node.js', 'Fix bugs reported by customers and write tests', 'Take part in code reviews and daily stand-ups', 'Present a project demo to the team at the end'],
+      elig: [
+        { t: 'B.Tech, BCA or B.Sc Computer Science', d: 'Final-year students or 2027 graduates' },
+        { t: '60% or above in your degree so far', d: 'Latest semester marksheet accepted' },
+        { t: 'Available full-time for six months', d: 'January to June 2027' },
+        { t: 'Laptop and stable internet', d: 'The role is fully remote' },
+      ],
+      docs: [
+        { t: 'Resume (PDF, one page)', src: 'Upload' },
+        { t: 'Latest semester marksheet', src: 'DigiLocker' },
+        { t: 'College ID card', src: 'Upload' },
+        { t: 'No-objection letter from college', src: 'Upload' },
+      ].map((d) => Object.assign(d, { style: ((bg, fg) => ({ display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: bg, color: fg, whiteSpace: 'nowrap' }))(d.src === 'DigiLocker' ? 'hsl(152 45% 95%)' : 'hsl(220 16% 96%)', d.src === 'DigiLocker' ? 'hsl(152 42% 32%)' : 'hsl(220 10% 40%)') })),
+      skills: ['JavaScript', 'React', 'Node.js', 'Git', 'SQL basics', 'Problem solving'],
+      perks: ['₹25,000 monthly stipend', 'Pre-placement offer for top performers', 'One-to-one mentor from the engineering team', 'Certificate and letter of recommendation'],
+      process: [
+        ['By 22 Oct', 'Apply online', 'Submit the form and your resume.'],
+        ['25 – 30 Oct', 'Coding test', 'A 60-minute online test on basics and logic.'],
+        ['3 – 10 Nov', 'Interviews', 'One technical and one team-fit call.'],
+        ['By 20 Nov', 'Offer', 'Offer letter in your inbox, joining in January.'],
+      ].map((t, i, all) => ({ when: t[0], t: t[1], d: t[2],
+        dot: { width: '14px', height: '14px', flex: '0 0 auto', borderRadius: '999px', border: '3px solid hsl(var(--primary))', background: i === 0 ? 'hsl(var(--primary))' : 'hsl(var(--surface))', boxSizing: 'border-box' },
+        line: { flex: '1 1 auto', height: '2px', background: i === all.length - 1 ? 'transparent' : 'hsl(var(--border))' } })),
+      faqs: FAQ.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, toggle: () => this.setState({ faq: s.faq === i ? -1 : i }), chev: { display: 'inline-flex', color: 'hsl(220 10% 46%)', transform: s.faq === i ? 'rotate(180deg)' : 'none', transition: 'transform .2s' } })),
+      similar: [
+        Object.assign(co('Datanest', 265), { title: 'Data analytics intern', loc: 'Hybrid · Pune', type: 'Internship', pay: '₹20,000 / month' }),
+        Object.assign(co('Infrabyte', 195), { title: 'Associate engineer', loc: 'Bengaluru', type: 'Full-time', pay: '₹4.8 LPA' }),
+        Object.assign(co('Finlytics', 160), { title: 'Graduate analyst', loc: 'Bengaluru', type: 'Full-time', pay: '₹6.5 LPA' }),
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

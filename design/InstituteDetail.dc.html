@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Institute detail — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.btn-ghost{transition:background-color .15s}.btn-ghost:hover{background:hsl(var(--primary) / .1)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.pill-q{transition:background-color .15s,border-color .15s}.pill-q:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+.row-h{transition:background-color .15s}.row-h:hover{background:hsl(220 20% 97%)!important}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="adm" hint-size="100%,64px"></dc-import>
+<div role="img" aria-label="Campus banner — 1920 × 400 placeholder" style="width: 100%; height: clamp(180px, 24vw, 320px); border-radius: 0; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Campus banner — 1920 × 400]</span></div>
+
+<!-- ============ HEADER BAND ============ -->
+<section style="background: hsl(var(--surface)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 28px 32px 0; display: flex; flex-direction: column; gap: 20px">
+<div style="margin-top: -68px; margin-bottom: -6px; position: relative; display: flex"><span role="img" aria-label="Northfield Institute of Technology logo" style="width: 88px; height: 88px; flex-shrink: 0; position: relative; border-radius: 12px; background: hsl(var(--surface)); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: hsl(var(--secondary-foreground))">IA</span></div>
+<nav aria-label="Breadcrumb" style="font-size: 12px; color: hsl(var(--muted-foreground))"><a href="Main.dc.html" style="color: hsl(var(--muted-foreground)); text-decoration: none">Home</a> · <a href="Admissions.dc.html" style="color: hsl(var(--muted-foreground)); text-decoration: none">Admissions</a> · <span>Northfield Institute of Technology</span></nav>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: flex-start">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; gap: 18px; align-items: flex-start">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<span style="display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary))">NIRF #8 · Engineering</span>
+<span style="display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 999px; font-size: 11.5px; font-weight: 500; background: hsl(var(--muted)); color: hsl(var(--muted-foreground))">NAAC [grade]</span>
+<span style="display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 999px; font-size: 11.5px; font-weight: 500; background: hsl(var(--success-soft)); color: hsl(var(--success))">Applications open</span>
+</div>
+<h1 style="margin: 0; font-size: 32px; line-height: 40px; font-weight: 600; letter-spacing: -0.02em">Northfield Institute of Technology</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: hsl(var(--muted-foreground))">
+<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>[City], [State]</span>
+<span>Private · Est. [year]</span>
+<span>[Approvals]</span>
+</div>
+</div>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<a href="{{applyHref}}" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 22px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500; text-decoration: none">Apply now<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a href="Admissions.dc.html" class="btn-outline" style="display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500; text-decoration: none">Compare</a>
+<button type="button" onClick="{{toggleSave}}" aria-pressed="{{saved}}" aria-label="Save college" style="{{saveStyle}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="{{saveFill}}" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg></button>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: hsl(var(--border-soft)); border: 1px solid hsl(var(--border)); border-radius: 12px; overflow: hidden">
+<sc-for list="{{stats}}" as="st" hint-placeholder-count="6">
+<div style="background: hsl(var(--surface)); padding: 14px 18px; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">{{st.l}}</span>
+<span style="font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums">{{st.v}}</span>
+</div>
+</sc-for>
+</div>
+
+<div role="tablist" aria-label="College sections" style="display: flex; gap: 4px; overflow-x: auto">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
+<button type="button" role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ============ BODY ============ -->
+<main style="max-width: 1180px; margin: 0 auto; padding: 28px 32px 48px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<!-- Overview -->
+<sc-if value="{{tab.overview}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">About the college</h2>
+<p style="margin: 0; font-size: 15px; line-height: 24px; color: hsl(var(--secondary-foreground))">[Two to three sentences from the institute describing its focus, programmes, and campus. Pulled from the institute record.]</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
+<sc-for list="{{gallery}}" as="g" hint-placeholder-count="4">
+<div role="img" aria-label="{{g.aria}}" style="aspect-ratio: 4 / 3; border-radius: 8px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>{{g.label}}</span></div>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; padding-top: 4px">
+<sc-for list="{{highlights}}" as="h" hint-placeholder-count="4">
+<div style="background: hsl(var(--surface-muted)); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">{{h.l}}</span>
+<span style="font-weight: 600">{{h.v}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">Admission process 2027</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{timeline}}" as="tl" hint-placeholder-count="5">
+<div style="display: flex; gap: 14px">
+<div style="display: flex; flex-direction: column; align-items: center"><span style="{{tl.dot}}"></span><span style="{{tl.line}}"></span></div>
+<div style="padding-bottom: 16px; display: flex; flex-direction: column"><span style="font-weight: 600">{{tl.t}}</span><span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{tl.d}}</span></div>
+</div>
+</sc-for>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- Courses and fees -->
+<sc-if value="{{tab.courses}}" hint-placeholder-val="{{ false }}">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden">
+<div style="padding: 20px 24px 12px"><h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">Courses and fees</h2><span style="font-size: 13px; color: hsl(var(--muted-foreground))">Select a course to see the full fee breakdown</span></div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; min-width: 620px">
+<thead><tr style="text-align: left; background: hsl(var(--surface-muted))">
+<th scope="col" style="padding: 10px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Course</th>
+<th scope="col" style="padding: 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Duration</th>
+<th scope="col" style="padding: 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Annual fee</th>
+<th scope="col" style="padding: 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Seats</th>
+<th scope="col" style="padding: 10px 24px 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Entrance</th>
+</tr></thead>
+<tbody>
+<sc-for list="{{courses}}" as="c" hint-placeholder-count="5">
+<tr class="row-h" style="{{c.rowStyle}}">
+<td style="padding: 12px 24px"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.sel}}" style="border: 0; background: transparent; padding: 0; text-align: left; font-weight: 600; color: hsl(var(--foreground))">{{c.name}}</button></td>
+<td style="padding: 12px">{{c.dur}}</td>
+<td style="padding: 12px; font-variant-numeric: tabular-nums; font-weight: 500">{{c.feeL}}</td>
+<td style="padding: 12px; font-variant-numeric: tabular-nums">{{c.seats}}</td>
+<td style="padding: 12px 24px 12px 12px">{{c.exam}}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="padding: 20px 24px; border-top: 1px solid hsl(var(--border-soft)); display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">{{feeTitle}}</span>
+<sc-for list="{{feeRows}}" as="f" hint-placeholder-count="4">
+<div style="display: flex; justify-content: space-between; font-size: 14px"><span style="color: hsl(var(--secondary-foreground))">{{f.l}}</span><span style="font-variant-numeric: tabular-nums; font-weight: 500">{{f.v}}</span></div>
+</sc-for>
+<div style="display: flex; justify-content: space-between; padding-top: 10px; border-top: 1px solid hsl(var(--border-soft)); font-weight: 600"><span>Total per year</span><span style="font-variant-numeric: tabular-nums">{{feeTotal}}</span></div>
+</div>
+</section>
+</sc-if>
+
+<!-- Placements -->
+<sc-if value="{{tab.placements}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px">
+<sc-for list="{{placeStats}}" as="p" hint-placeholder-count="4">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 18px 20px; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{p.l}}</span>
+<span style="font-size: 24px; line-height: 30px; font-weight: 700; font-variant-numeric: tabular-nums">{{p.v}}</span>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{p.d}}</span>
+</div>
+</sc-for>
+</div>
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">Median package by branch · 2025 batch</h2>
+<sc-for list="{{branches}}" as="b" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 160px minmax(0, 1fr) 80px; gap: 12px; align-items: center">
+<span style="font-size: 13.5px">{{b.n}}</span>
+<div style="height: 10px; border-radius: 999px; background: hsl(var(--muted)); overflow: hidden"><div style="{{b.bar}}"></div></div>
+<span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right">{{b.v}}</span>
+</div>
+</sc-for>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px; border-top: 1px solid hsl(var(--border-soft))">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); width: 100%; padding-top: 8px">Top recruiters</span>
+<sc-for list="{{recruiters}}" as="r" hint-placeholder-count="6"><span style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border: 1px solid hsl(var(--border)); border-radius: 8px; background: hsl(var(--surface)); font-size: 13px; font-weight: 500"><span role="img" aria-label="{{r.logoLabel}}" style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 8px; background: hsl(var(--surface)); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: hsl(var(--secondary-foreground))">{{r.ini}}</span>{{r.n}}</span></sc-for>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- Cut-offs -->
+<sc-if value="{{tab.cutoffs}}" hint-placeholder-val="{{ false }}">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden">
+<div style="padding: 20px 24px 12px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: flex-end">
+<div><h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">JEE Main closing ranks</h2><span style="font-size: 13px; color: hsl(var(--muted-foreground))">All-India quota · final round</span></div>
+<div style="display: flex; gap: 4px; padding: 3px; background: hsl(var(--muted)); border-radius: 6px">
+<sc-for list="{{years}}" as="y" hint-placeholder-count="2"><button type="button" onClick="{{y.pick}}" aria-pressed="{{y.on}}" style="{{y.style}}">{{y.label}}</button></sc-for>
+</div>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; min-width: 480px">
+<thead><tr style="text-align: left; background: hsl(var(--surface-muted))">
+<th scope="col" style="padding: 10px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Branch</th>
+<th scope="col" style="padding: 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Closing rank</th>
+<th scope="col" style="padding: 10px 24px 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Trend</th>
+</tr></thead>
+<tbody>
+<sc-for list="{{cutoffs}}" as="co" hint-placeholder-count="5">
+<tr style="border-top: 1px solid hsl(var(--border-soft))">
+<td style="padding: 12px 24px; font-weight: 500">{{co.b}}</td>
+<td style="padding: 12px; font-variant-numeric: tabular-nums; font-weight: 600">{{co.r}}</td>
+<td style="padding: 12px 24px 12px 12px"><span style="{{co.trendStyle}}">{{co.trend}}</span></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="padding: 14px 24px; border-top: 1px solid hsl(var(--border-soft)); font-size: 12px; color: hsl(var(--muted-foreground))">Sample cut-off data. Log in and Sparky compares your rank against every round.</div>
+</section>
+</sc-if>
+
+<!-- Scholarships -->
+<sc-if value="{{tab.scholarships}}" hint-placeholder-val="{{ false }}">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0 0 6px; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em">Scholarships you can use here</h2>
+<sc-for list="{{schs}}" as="s" hint-placeholder-count="4">
+<a href="{{s.href}}" class="row-h" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 14px 12px; margin: 0 -12px; border-radius: 8px; text-decoration: none; color: hsl(var(--foreground))">
+<span style="{{s.tagStyle}}">{{s.tag}}</span>
+<span style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column"><span style="font-weight: 600">{{s.t}}</span><span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{s.d}}</span></span>
+<span style="font-weight: 600; font-variant-numeric: tabular-nums">{{s.v}}</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="hsl(220 10% 56%)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+</a>
+</sc-for>
+</section>
+</sc-if>
+</div>
+
+<!-- ============ RIGHT RAIL ============ -->
+<aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Your net cost here</h2>
+<label style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 500">Course</span>
+<select value="{{selCourse}}" onChange="{{onCourse}}" style="height: 40px; padding: 0 12px; border: 1px solid hsl(var(--input)); border-radius: 4px; background: hsl(var(--surface)); font-size: 14px">
+<sc-for list="{{courseOpts}}" as="o" hint-placeholder-count="5"><option value="{{o.v}}">{{o.l}}</option></sc-for>
+</select></label>
+<label style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 500">Annual family income</span>
+<select value="{{income}}" onChange="{{onIncome}}" style="height: 40px; padding: 0 12px; border: 1px solid hsl(var(--input)); border-radius: 4px; background: hsl(var(--surface)); font-size: 14px">
+<option value="a">Up to ₹2.5 lakh</option><option value="b">₹2.5 – 5 lakh</option><option value="c">₹5 – 8 lakh</option><option value="d">Above ₹8 lakh</option>
+</select></label>
+<div style="display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: hsl(var(--muted))"><div style="{{nc.gBar}}"></div><div style="{{nc.lBar}}"></div><div style="{{nc.nBar}}"></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between"><span style="color: hsl(var(--muted-foreground))">Annual fee</span><span style="font-variant-numeric: tabular-nums; font-weight: 500">{{nc.fee}}</span></div>
+<div style="display: flex; justify-content: space-between"><span style="display: inline-flex; align-items: center; gap: 8px; color: hsl(var(--muted-foreground))"><span style="width: 8px; height: 8px; border-radius: 2px; background: hsl(152 42% 42%)"></span>Likely scholarships</span><span style="font-variant-numeric: tabular-nums; font-weight: 500; color: hsl(var(--success))">{{nc.grant}}</span></div>
+<div style="display: flex; justify-content: space-between"><span style="display: inline-flex; align-items: center; gap: 8px; color: hsl(var(--muted-foreground))"><span style="width: 8px; height: 8px; border-radius: 2px; background: hsl(215 45% 40%)"></span>Zero-collateral loan</span><span style="font-variant-numeric: tabular-nums; font-weight: 500; color: hsl(215 45% 36%)">{{nc.loan}}</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 10px; border-top: 1px solid hsl(var(--border-soft))"><span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600"><span style="width: 8px; height: 8px; border-radius: 2px; background: hsl(var(--primary))"></span>You pay / year</span><span style="font-variant-numeric: tabular-nums; font-weight: 700; font-size: 22px; color: hsl(var(--primary))">{{nc.net}}</span></div>
+</div>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">Indicative — based on sample fee data and average awards.</span>
+<a href="{{loginHref}}" class="btn-primary" style="display: inline-flex; align-items: center; justify-content: center; height: 40px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500; text-decoration: none">Check my eligibility</a>
+</section>
+
+<section style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Important dates</h2>
+<sc-for list="{{dates}}" as="d" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="{{d.tile}}"><span style="font-size: 15px; font-weight: 700; line-height: 17px; font-variant-numeric: tabular-nums">{{d.day}}</span><span style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em">{{d.mon}}</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 13.5px; font-weight: 500">{{d.t}}</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{d.left}}</span></span>
+</div>
+</sc-for>
+</section>
+
+<section style="background: hsl(var(--card)); border: 1.5px solid hsl(var(--primary) / 0.28); border-radius: 12px; box-shadow: 0 0 0 5px hsl(48 100% 55% / 0.14); padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 32px; height: 32px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.22); display: inline-flex; align-items: center; justify-content: center"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 24px; height: 24px; object-fit: contain"></span>
+<h2 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Ask Sparky about this college</h2>
+</div>
+<sc-if value="{{asked}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="align-self: flex-end; max-width: 90%; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); border-radius: 12px 12px 4px 12px; padding: 8px 12px; font-size: 13px">{{askedQ}}</div>
+<div style="background: hsl(var(--surface-muted)); border-radius: 8px; padding: 8px 12px; font-size: 13px; color: hsl(var(--secondary-foreground))">{{answer}}</div>
+</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{asks}}" as="a" hint-placeholder-count="3"><button type="button" class="pill-q" onClick="{{a.pick}}" style="display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 12px; border: 1px solid hsl(var(--border)); border-radius: 8px; background: hsl(var(--surface)); font-size: 13px; text-align: left; color: hsl(var(--secondary-foreground))"><svg width="12" height="12" viewBox="0 0 24 24" fill="hsl(38 78% 50%)" aria-hidden="true" style="flex-shrink: 0"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path></svg>{{a.q}}</button></sc-for>
+</div>
+</section>
+</aside>
+</main>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 0 32px 64px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em">Similar colleges</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{similar}}" as="s" hint-placeholder-count="3">
+<a href="InstituteDetail.dc.html" class="card-h" style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: hsl(var(--foreground))">
+<div role="img" aria-label="Campus photo placeholder" style="aspect-ratio: 16 / 9; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Campus photo]</span></div>
+<span style="padding: 20px; display: flex; gap: 14px; align-items: center">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary)); display: inline-flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0"><span style="font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; line-height: 12px">NIRF</span><span style="font-size: 15px; font-weight: 700; line-height: 18px">{{s.rank}}</span></span>
+<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 15px; font-weight: 600">{{s.n}}</span><span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">{{s.d}}</span></span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<div class="m-apply"><a href="{{applyHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">Apply now<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div>
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2200}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), tab: 'overview', course: 'cse', income: 'b', year: 2025, saved: false, askedQ: '' }; }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+    const pill = (tone) => {
+      const t = { success: ['hsl(152 45% 95%)', 'hsl(152 42% 32%)'], warning: ['hsl(42 90% 95%)', 'hsl(32 80% 32%)'], destructive: ['hsl(0 75% 96%)', 'hsl(0 65% 45%)'], muted: ['hsl(220 16% 96%)', 'hsl(220 10% 40%)'], primary: ['hsl(var(--primary) / 0.08)', 'hsl(var(--primary))'] }[tone];
+      return { display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: t[0], color: t[1], whiteSpace: 'nowrap' };
+    };
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const days = (iso) => Math.round((new Date(iso + 'T00:00:00') - today) / 86400000);
+
+    const TABS = [['overview', 'Overview'], ['courses', 'Courses and fees'], ['placements', 'Placements'], ['cutoffs', 'Cut-offs'], ['scholarships', 'Scholarships']];
+    const COURSES = [
+      { v: 'cse', name: 'B.Tech Computer Science', dur: '4 years', fee: 220000, seats: 180, exam: 'JEE Main', hostel: 90000 },
+      { v: 'ece', name: 'B.Tech Electronics', dur: '4 years', fee: 200000, seats: 120, exam: 'JEE Main', hostel: 90000 },
+      { v: 'me', name: 'B.Tech Mechanical', dur: '4 years', fee: 180000, seats: 120, exam: 'JEE Main', hostel: 90000 },
+      { v: 'mtech', name: 'M.Tech Data Science', dur: '2 years', fee: 160000, seats: 40, exam: 'GATE', hostel: 90000 },
+      { v: 'mba', name: 'MBA', dur: '2 years', fee: 450000, seats: 60, exam: 'CAT', hostel: 110000 },
+    ];
+    const c = COURSES.find((x) => x.v === s.course) || COURSES[0];
+    const rate = { a: 0.45, b: 0.3, c: 0.15, d: 0.05 }[s.income];
+    const grant = Math.round((c.fee * rate) / 500) * 500;
+    const loan = Math.round(Math.min((c.fee - grant) * 0.8, 187500) / 500) * 500;
+    const net = Math.max(0, c.fee - grant - loan);
+    const pc = (n) => (n / c.fee) * 100 + '%';
+    const D = [['2026-11-15', 'Application form closes'], ['2026-12-20', 'Entrance score submission'], ['2027-05-10', 'Counselling round 1']];
+    const tlStage = 1;
+    const CUT = { 2025: [['Computer Science', 4120, 3880], ['Electronics', 9850, 10400], ['Electrical', 14200, 14900], ['Mechanical', 21800, 20100], ['Civil', 32500, 31000]], 2024: [['Computer Science', 3880, 3600], ['Electronics', 10400, 9900], ['Electrical', 14900, 15500], ['Mechanical', 20100, 22400], ['Civil', 31000, 33800]] };
+    const yearBtn = (on) => ({ height: '28px', padding: '0 10px', border: 0, borderRadius: '4px', fontSize: '12.5px', fontWeight: on ? 600 : 500, background: on ? 'hsl(0 0% 100%)' : 'transparent', color: on ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)' });
+    const ANS = {
+      'Is the hostel compulsory for first-year students?': 'Sparky would answer from the institute’s published hostel rules — log in to ask follow-ups.',
+      'What JEE rank do I need for Computer Science?': 'Last year’s final-round closing rank was 4,120 in the sample data. Log in and Sparky compares it with your rank.',
+      'Which scholarships can I use at this college?': '4 scholarships in this sample accept students of this college — see the Scholarships tab.',
+    };
+    const BR = [['Computer Science', 16.5], ['Electronics', 12.8], ['Electrical', 10.4], ['Mechanical', 7.9], ['Civil', 6.2]];
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      saved: s.saved, saveFill: s.saved ? 'currentColor' : 'none',
+      toggleSave: () => this.setState({ saved: !s.saved }),
+      saveStyle: { width: '44px', height: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', borderRadius: '4px', border: '1px solid ' + (s.saved ? 'hsl(var(--primary))' : 'hsl(var(--primary) / 0.3)'), background: s.saved ? 'hsl(var(--primary) / 0.08)' : 'hsl(0 0% 100%)', color: 'hsl(var(--primary))' },
+      stats: [{ l: 'NIRF rank', v: '#8 Engineering' }, { l: 'B.Tech CS fee', v: '₹2,20,000 / yr' }, { l: 'Median package', v: '₹16.5 LPA' }, { l: 'Placement rate', v: '[x]%' }, { l: 'Total seats', v: '520' }, { l: 'Entrance', v: 'JEE Main' }],
+      tabs: TABS.map((t) => ({ label: t[1], on: s.tab === t[0], pick: () => this.setState({ tab: t[0] }),
+        style: { height: '46px', padding: '0 14px', border: 0, borderBottom: '2px solid ' + (s.tab === t[0] ? 'hsl(var(--primary))' : 'transparent'), background: 'transparent', fontSize: '14px', fontWeight: s.tab === t[0] ? 600 : 500, color: s.tab === t[0] ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', whiteSpace: 'nowrap' } })),
+      tab: { overview: s.tab === 'overview', courses: s.tab === 'courses', placements: s.tab === 'placements', cutoffs: s.tab === 'cutoffs', scholarships: s.tab === 'scholarships' },
+      highlights: [{ l: 'Campus', v: '[n] acres' }, { l: 'Hostel', v: 'Boys and girls' }, { l: 'Student–faculty ratio', v: '[n] : 1' }, { l: 'Accreditation', v: '[NBA / NAAC]' }],
+      timeline: [['Applications open', '1 Oct 2026'], ['Application form closes', '15 Nov 2026'], ['Entrance score submission', '20 Dec 2026'], ['Counselling round 1', '10 May 2027'], ['Classes begin', 'Aug 2027']].map((x, i, arr) => ({ t: x[0], d: i < tlStage ? x[1] + ' · done' : i === tlStage ? x[1] + ' · next' : x[1],
+        dot: { width: '14px', height: '14px', borderRadius: '999px', marginTop: '4px', flexShrink: 0, background: i < tlStage ? 'hsl(152 42% 42%)' : i === tlStage ? 'hsl(0 0% 100%)' : 'hsl(220 16% 90%)', border: i === tlStage ? '3px solid hsl(var(--primary))' : '0', boxShadow: i === tlStage ? '0 0 0 4px hsl(var(--primary) / 0.1)' : 'none' },
+        line: { width: '2px', flex: '1 1 auto', minHeight: '16px', background: i === arr.length - 1 ? 'transparent' : i < tlStage ? 'hsl(152 42% 42%)' : 'hsl(220 16% 90%)' } })),
+      courses: COURSES.map((x) => ({ name: x.name, dur: x.dur, feeL: inr(x.fee), seats: String(x.seats), exam: x.exam, sel: s.course === x.v, pick: () => this.setState({ course: x.v }),
+        rowStyle: { borderTop: '1px solid hsl(220 16% 95%)', background: s.course === x.v ? 'hsl(var(--primary) / 0.06)' : 'transparent' } })),
+      feeTitle: 'Fee breakdown · ' + c.name,
+      feeRows: [{ l: 'Tuition', v: inr(c.fee * 0.85) }, { l: 'Development and lab', v: inr(c.fee * 0.1) }, { l: 'Exam and registration', v: inr(c.fee * 0.05) }, { l: 'Hostel and mess (optional)', v: inr(c.hostel) }],
+      feeTotal: inr(c.fee + c.hostel),
+      placeStats: [{ l: 'Median package', v: '₹16.5 LPA', d: 'B.Tech CS · 2025' }, { l: 'Highest package', v: '[₹x] LPA', d: 'Domestic' }, { l: 'Students placed', v: '[x]%', d: 'Of those who opted in' }, { l: 'Recruiters', v: '[n]', d: 'Visited campus' }],
+      branches: BR.map((b) => ({ n: b[0], v: '₹' + b[1] + ' LPA', bar: { height: '100%', width: (b[1] / 18) * 100 + '%', background: 'hsl(var(--primary))' } })),
+      recruiters: [1, 2, 3, 4, 5, 6].map((i) => ({ n: '[Recruiter ' + i + ']', ini: 'R' + i, logoLabel: '[Recruiter ' + i + '] logo' })),
+      gallery: ['[Campus photo]', '[Library photo]', '[Hostel photo]', '[Lab photo]'].map((l) => ({ label: l, aria: l.slice(1, -1) + ' placeholder' })),
+      years: [2025, 2024].map((y) => ({ label: String(y), on: s.year === y, pick: () => this.setState({ year: y }), style: yearBtn(s.year === y) })),
+      cutoffs: CUT[s.year].map((r) => { const up = r[1] < r[2]; return { b: r[0], r: r[1].toLocaleString('en-IN'), trend: up ? 'Tougher than last year' : 'Easier than last year', trendStyle: pill(up ? 'warning' : 'success') }; }),
+      schs: [
+        { tag: 'Merit-cum-means', tagStyle: pill('success'), t: '[Foundation] Undergraduate Merit Scholarship', d: 'Family income up to ₹5 lakh · 70% in Class 12', v: 'Up to ₹50,000', href: 'ScholarshipDetail.dc.html' },
+        { tag: 'Girls · STEM', tagStyle: pill('success'), t: '[Corporate] Girls in STEM Scholarship', d: 'B.Tech students · 75% in Class 12', v: '₹30,000 / yr', href: 'ScholarshipDetail.dc.html' },
+        { tag: 'State scheme', tagStyle: pill('muted'), t: '[State] Post-Matric Scholarship', d: 'State domicile · income up to ₹2.5 lakh', v: 'Full tuition', href: 'ScholarshipDetail.dc.html' },
+        { tag: 'Institute', tagStyle: pill('primary'), t: 'Northfield Institute of Technology merit fee waiver', d: 'Top 5% of entrance rank among admitted students', v: '25% of tuition', href: 'ScholarshipDetail.dc.html' },
+      ],
+      selCourse: s.course, onCourse: (e) => this.setState({ course: e.target.value }),
+      courseOpts: COURSES.map((x) => ({ v: x.v, l: x.name })),
+      income: s.income, onIncome: (e) => this.setState({ income: e.target.value }),
+      nc: { fee: inr(c.fee), grant: '− ' + inr(grant), loan: '− ' + inr(loan), net: inr(net),
+        gBar: { width: pc(grant), background: 'hsl(152 42% 42%)', transition: 'width .25s ease-out' }, lBar: { width: pc(loan), background: 'hsl(215 45% 40%)', transition: 'width .25s ease-out' }, nBar: { width: pc(net), background: 'hsl(var(--primary))', transition: 'width .25s ease-out' } },
+      dates: D.map((x) => { const d = new Date(x[0] + 'T00:00:00'); const n = days(x[0]); return { t: x[1], day: String(d.getDate()), mon: d.toLocaleDateString('en-IN', { month: 'short' }), left: n > 0 ? 'In ' + n + ' days' : 'Passed',
+        tile: { width: '42px', height: '42px', borderRadius: '8px', flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: n <= 30 ? 'hsl(42 90% 95%)' : 'hsl(220 16% 96%)', color: n <= 30 ? 'hsl(32 80% 32%)' : 'hsl(222 25% 20%)' } }; }),
+      asks: Object.keys(ANS).map((q) => ({ q: q, pick: () => this.setState({ askedQ: q }) })),
+      asked: !!s.askedQ, askedQ: s.askedQ, answer: ANS[s.askedQ] || '',
+      similar: [{ rank: '#21', n: 'Deccan Engineering College', d: 'B.Tech · ₹1,80,000 / yr · ₹9.8 LPA' }, { rank: '#34', n: 'Sahyadri Institute of Technology', d: 'B.Tech · ₹3,40,000 / yr · ₹12.4 LPA' }, { rank: '#57', n: 'Coastal College of Engineering', d: 'B.Tech · ₹1,20,000 / yr · ₹6.2 LPA' }],
+    };
+  }
+}
+</script>
+</body>
+</html>

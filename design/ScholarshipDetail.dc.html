@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scholarship detail — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.btn-ghost{transition:background-color .15s}.btn-ghost:hover{background:hsl(var(--primary) / .1)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+.row-h{transition:background-color .15s}.row-h:hover{background:hsl(220 20% 97%)!important}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+
+@media (max-width: 760px){.sd-deco{display:none!important}}
+.sch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}@media (max-width: 900px){.sch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width: 560px){.sch-grid{grid-template-columns:1fr}}
+.sch-card{text-decoration:none}.sch-card:hover .sch-cta,.sch-card:focus-visible .sch-cta{opacity:1!important}.sch-card:hover{border-color:hsl(222 25% 14% / .2)!important;box-shadow:var(--shadow-md)!important}
+.sd-sticky{position:sticky;top:24px}@media (max-width: 900px){.sd-sticky{position:static}}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+/*X*/
+@media (max-width: 900px){.sd-deco{opacity:.3}}
+@media (max-width: 640px){[aria-label^="Banner:"]{height:auto!important;min-height:220px}.sd-banner-copy{padding:28px 16px!important}}
+/*/X*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="sch" hint-size="100%,64px"></dc-import>
+
+<div role="img" aria-label="Banner: Sitara Foundation Merit Scholarship 2026–27, up to ₹50,000 a year" style="position: relative; width: 100%; height: clamp(220px, 24vw, 320px); overflow: hidden; background: hsl(222 55% 24%); color: hsl(0 0% 100%)">
+<span class="sd-deco" aria-hidden="true" style="position: absolute; right: -60px; top: -90px; width: 360px; height: 360px; border-radius: 999px; background: hsl(0 0% 100% / 0.07)"></span>
+<span class="sd-deco" aria-hidden="true" style="position: absolute; right: 180px; bottom: -120px; width: 260px; height: 260px; border-radius: 999px; border: 28px solid hsl(48 100% 55% / 0.9)"></span>
+<span class="sd-deco" aria-hidden="true" style="position: absolute; right: 70px; top: 40px; width: 120px; height: 120px; border-radius: 24px; background: hsl(48 100% 55%); transform: rotate(12deg)"></span>
+<span class="sd-deco" aria-hidden="true" style="position: absolute; right: 92px; top: 62px; width: 76px; height: 76px; display: flex; align-items: center; justify-content: center; color: hsl(222 25% 14%); transform: rotate(12deg)"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>
+<span class="sd-deco" aria-hidden="true" style="position: absolute; right: 320px; top: 34px; display: grid; grid-template-columns: repeat(5, 6px); gap: 10px">
+<span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span>
+<span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span>
+<span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span><span style="width: 6px; height: 6px; border-radius: 999px; background: hsl(0 0% 100% / 0.35)"></span>
+</span>
+<div class="sd-banner-copy" style="position: relative; max-width: 1180px; height: 100%; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 10px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: hsl(0 0% 100% / 0.14); font-size: 12px; font-weight: 600; letter-spacing: 0.04em">Scholarship 2026–27 · Applications open</span>
+<h1 style="margin: 0; max-width: 620px; font-family: var(--font-display); font-size: clamp(26px, 3.4vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.01em"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Sitara Foundation Merit Scholarship 2026–27: </span>Up to <span style="color: hsl(48 100% 60%)">₹50,000 a year</span> for first-year undergraduates</h1>
+<span style="max-width: 560px; font-size: clamp(13px, 1.2vw, 16px); line-height: 1.5; color: hsl(0 0% 100% / 0.82)">Scored 70% or more in Class 12 and family income under ₹5 lakh? Apply before 20 October 2026.</span>
+</div>
+</div>
+
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<section id="about" style="display: flex; flex-direction: column; gap: 16px; padding: 4px 0 32px"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">About the program</h2><p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">The Sitara Foundation Merit Scholarship 2026–27 helps first-year college students from low and middle-income families pay for their degree. It rewards students who did well in Class 12 and keeps supporting them every year they continue to perform.</p><p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Each scholar gets up to ₹50,000 a year for tuition and academic fees, along with access to mentoring and career sessions run by the foundation.</p></section>
+<section id="provider" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">About the provider</h2>
+<div style="align-self: flex-start"><span role="img" aria-label="Sitara Foundation logo" style="height: 52px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 11px 0 8px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); white-space: nowrap"><svg width="31" height="31" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto"><path d="M12 1C12.9 7.5 16.5 11.1 23 12 16.5 12.9 12.9 16.5 12 23 11.1 16.5 7.5 12.9 1 12 7.5 11.1 11.1 7.5 12 1Z" fill="hsl(42 95% 50%)"></path><path d="M19 1.5C19.3 3.6 20 4.3 22 4.6 20 4.9 19.3 5.6 19 7.6 18.7 5.6 18 4.9 16 4.6 18 4.3 18.7 3.6 19 1.5Z" fill="hsl(222 55% 28%)"></path></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: var(--font-display); font-weight: 800; color: hsl(222 55% 26%); font-size: 19px; letter-spacing: -0.01em">sitara</span><span style="margin-top: 2px; font-size: 8.5px; font-weight: 700; letter-spacing: 0.16em; color: hsl(222 15% 45%)">FOUNDATION</span></span></span></div>
+<p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Sitara Foundation is a Mumbai-based education trust that has supported students from low and middle-income families since 1998. Its scholarships cover tuition for school, college and professional courses across India.</p>
+<p style="margin: 0; color: hsl(var(--secondary-foreground)); font-size: 15px; line-height: 25px">Beyond funding, the foundation runs mentoring and career sessions for its scholars and has supported more than 12,000 students so far.</p>
+<a href="ProviderDetail.dc.html" class="btn-outline" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500; text-decoration: none">See all scholarships by Sitara Foundation<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</section>
+<section id="eligibility" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Eligibility criteria</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 28px">
+<sc-for list="{{criteria}}" as="c" hint-placeholder-count="6">
+<div style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 38%)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 3px"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><div><div style="font-weight: 500">{{c.t}}</div><div style="font-size: 13px; color: hsl(var(--muted-foreground))">{{c.d}}</div></div></div>
+</sc-for>
+</div>
+</section>
+<section id="benefits" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Benefits</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 28px">
+<sc-for list="{{benefits}}" as="bn" hint-placeholder-count="4">
+<div style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; color: hsl(var(--primary))"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M12 8v13"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path></svg><div><div style="font-weight: 500">{{bn.t}}</div><div style="font-size: 13px; color: hsl(var(--muted-foreground))">{{bn.d}}</div></div></div>
+</sc-for>
+</div>
+</section>
+<section id="apply" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">How to apply</h2><div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start"><div style="position: relative; flex: 0 1 300px; width: 300px; max-width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: hsl(222 25% 18%); display: flex; align-items: center; justify-content: center">
+<sc-if value="{{videoIdle}}" hint-placeholder-val="{{ true }}">
+<span style="position: absolute; left: 12px; top: 10px; font-size: 11px; color: hsl(0 0% 100% / 0.7)">[Video thumbnail]</span>
+<button type="button" onClick="{{playVideo}}" aria-label="Play how to apply video" style="width: 48px; height: 48px; border-radius: 999px; border: 0; background: hsl(0 0% 100%); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center; box-shadow: var(--shadow-lg)"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"></path></svg></button>
+<span style="position: absolute; left: 12px; bottom: 10px; right: 12px; display: flex; justify-content: space-between; align-items: center; color: hsl(0 0% 100%); font-size: 12.5px; font-weight: 600">How to apply in 5 minutes<span style="height: 22px; padding: 0 8px; border-radius: 4px; background: hsl(0 0% 0% / 0.5); font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; font-variant-numeric: tabular-nums">2:15</span></span>
+</sc-if>
+<sc-if value="{{videoPlaying}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; color: hsl(0 0% 100% / 0.8); font-size: 13px">[Video player]<button type="button" onClick="{{stopVideo}}" style="height: 32px; padding: 0 14px; border: 1px solid hsl(0 0% 100% / 0.45); border-radius: 4px; background: transparent; color: hsl(0 0% 100%); font-size: 13px">Close video</button></div>
+</sc-if>
+</div>
+<ol style="flex: 1 1 280px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{howto}}" as="h" hint-placeholder-count="4">
+<li style="display: flex; gap: 12px"><span style="width: 28px; height: 28px; flex: 0 0 auto; border-radius: 999px; background: hsl(var(--primary) / 0.1); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 600">{{h.n}}</span><div><div style="font-weight: 600">{{h.t}}</div><div style="font-size: 13px; color: hsl(var(--muted-foreground))">{{h.d}}</div></div></li>
+</sc-for>
+</ol>
+</div>
+</section>
+<section id="documents" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Documents required</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{docs}}" as="d" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid hsl(var(--border-soft))">
+<span style="width: 32px; height: 32px; border-radius: 8px; background: hsl(var(--surface-muted)); color: hsl(var(--muted-foreground)); display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span>
+<span style="flex: 1 1 auto">{{d.t}}</span>
+<span style="{{d.style}}">{{d.src}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+<div style="aspect-ratio: 820 / 140; border-radius: 12px; margin-bottom: 32px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Promotional banner — 820 × 140]</span></div>
+<section id="timeline" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Selection timeline &amp; process</h2><div style="overflow-x: auto; margin: 0 -4px; padding: 0 4px 4px">
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr)); min-width: 560px">
+<sc-for list="{{timeline}}" as="tl" hint-placeholder-count="4">
+<li style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center"><span style="{{tl.dot}}"></span><span style="{{tl.line}}"></span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-right: 14px">
+<span style="font-size: 12px; font-weight: 600; color: hsl(var(--primary)); font-variant-numeric: tabular-nums">{{tl.date}}</span>
+<span style="font-weight: 600; font-size: 14px; line-height: 20px">{{tl.t}}</span>
+<span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground))">{{tl.d}}</span>
+</div>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+<section id="faq" style="display: flex; flex-direction: column; gap: 16px; padding: 32px 0; border-top: 1px solid hsl(var(--border))"><h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Frequently asked questions</h2><div>
+<sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
+<div style="border-bottom: 1px solid hsl(var(--border-soft))">
+<button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; border: 0; background: transparent; font-size: 15px; font-weight: 500; text-align: left">
+<span>{{f.q}}</span>
+<span style="{{f.chev}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span>
+</button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0 0 16px; color: hsl(var(--secondary-foreground)); line-height: 23px">{{f.a}}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+<div style="padding-top: 8px"><div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Advertisement</span><div style="height: 120px; border-radius: 12px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Google Ad slot — 728 × 90]</span></div></div></div>
+</div>
+
+<aside style="flex: 1 1 320px; min-width: 0; align-self: stretch">
+<div class="sd-sticky" style="display: flex; flex-direction: column; gap: 20px">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: hsl(var(--primary) / 0.06); border-bottom: 1px solid hsl(var(--border-soft))">
+<span role="img" aria-label="Sitara Foundation logo" style="height: 40px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 11px 0 8px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); white-space: nowrap"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto"><path d="M12 1C12.9 7.5 16.5 11.1 23 12 16.5 12.9 12.9 16.5 12 23 11.1 16.5 7.5 12.9 1 12 7.5 11.1 11.1 7.5 12 1Z" fill="hsl(42 95% 50%)"></path><path d="M19 1.5C19.3 3.6 20 4.3 22 4.6 20 4.9 19.3 5.6 19 7.6 18.7 5.6 18 4.9 16 4.6 18 4.3 18.7 3.6 19 1.5Z" fill="hsl(222 55% 28%)"></path></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: var(--font-display); font-weight: 800; color: hsl(222 55% 26%); font-size: 15px; letter-spacing: -0.01em">sitara</span><span style="margin-top: 2px; font-size: 6.5px; font-weight: 700; letter-spacing: 0.16em; color: hsl(222 15% 45%)">FOUNDATION</span></span></span>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+<span style="font-family: var(--font-display); font-size: 15px; line-height: 20px; font-weight: 700; overflow-wrap: anywhere">Sitara Foundation Merit Scholarship 2026–27</span>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">By Sitara Foundation · 2026–27</span>
+</div>
+<button type="button" class="nav-item" onClick="{{toggleSave}}" aria-pressed="{{saved}}" aria-label="{{saveLabel}}" title="{{saveLabel}}" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid hsl(var(--border)); border-radius: 4px; background: hsl(var(--surface)); display: inline-flex; align-items: center; justify-content: center; color: {{saveColor}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="{{saveFill}}" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg></button>
+</div>
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.16); border: 1px solid hsl(var(--brand-yellow) / 0.45)">
+<div style="display: flex; flex-direction: column; gap: 0">
+<span style="font-size: 12px; font-weight: 500; color: hsl(var(--secondary-foreground))">Award amount</span>
+<span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; font-variant-numeric: tabular-nums">Up to ₹50,000</span>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">Every year · renewable</span>
+</div>
+<span aria-hidden="true" style="width: 44px; height: 44px; flex: 0 0 auto; border-radius: 999px; background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></span>Last date</span><span style="font-size: 14px; line-height: 19px; font-weight: 600; font-variant-numeric: tabular-nums">20 Oct 2026</span><span style="{{dueStyle}}">{{due}}</span></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>Slots available</span><span style="font-size: 14px; line-height: 19px; font-weight: 600; font-variant-numeric: tabular-nums">500</span></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>For</span><span style="font-size: 14px; line-height: 19px; font-weight: 600; font-variant-numeric: tabular-nums">Undergraduate</span></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span style="display: inline-flex; color: hsl(var(--primary))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="m19 9-5 5-4-4-3 3"></path></svg></span>Applied so far</span><span style="font-size: 14px; line-height: 19px; font-weight: 600; font-variant-numeric: tabular-nums">1,240</span></div>
+</div>
+<a href="{{applyHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">{{authT0}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 8px; margin-top: -4px">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 38%)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Free to apply · about 5 minutes</span>
+<button type="button" class="btn-ghost" onClick="{{share}}" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; padding: 0 6px; border: 0; border-radius: 4px; background: transparent; color: hsl(var(--primary)); font-size: 13px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"></path></svg>{{shareLabel}}</button>
+</div>
+</div>
+</div>
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px">
+<img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 28px; height: 28px; object-fit: contain">
+<div style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em">Sparky pre-check</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: hsl(var(--secondary-foreground))">Log in and Sparky fills in your complete application from your profile details. It also checks your documents against these criteria, so you only review and submit.</p>
+<a href="{{loginHref}}" class="btn-outline" style="display: inline-flex; align-items: center; justify-content: center; height: 40px; border-radius: 4px; border: 1px solid hsl(var(--primary) / 0.3); background: hsl(var(--surface)); color: hsl(var(--primary)); font-size: 14px; font-weight: 500; text-decoration: none">{{authT1}}</a>
+</div>
+</div>
+</aside>
+</main>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 8px 32px 64px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em">Similar scholarships</h2>
+<div class="sch-grid">
+<sc-for list="{{similar}}" as="s" hint-placeholder-count="3">
+<a href="ScholarshipDetail.dc.html" class="card-h sch-card" aria-label="{{s.title}} — view details" style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{s.cover}}"><span aria-hidden="true" style="position: absolute; inset: 0; container-type: inline-size; overflow: hidden; color: hsl(0 0% 100%); text-align: left">
+<span style="position: absolute; right: -14%; top: -34%; width: 72%; aspect-ratio: 1; border-radius: 999px; background: hsl(0 0% 100% / 0.07)"></span>
+<span style="position: absolute; right: 5%; bottom: -16%; width: 42%; aspect-ratio: 1; border-radius: 999px; background: hsl(48 100% 55%)"></span>
+<svg viewBox="0 0 100 100" style="position: absolute; right: 7%; bottom: -16%; width: 38%; height: auto; color: {{s.bg}}"><circle cx="50" cy="44" r="15" fill="currentColor"></circle><path d="M16 100c0-24 15-36 34-36s34 12 34 36z" fill="currentColor"></path><path d="M29 30 50 19l21 11-21 11z" fill="hsl(222 25% 14%)"></path><path d="M66 32v10" stroke="hsl(222 25% 14%)" stroke-width="2.5" stroke-linecap="round"></path></svg>
+<span style="position: absolute; right: 40%; bottom: 30%; width: 13cqw; height: 13cqw; border-radius: 3.5cqw; background: hsl(0 0% 100%); color: {{s.bg}}; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px hsl(0 0% 0% / 0.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 60%; height: 60%"><path d="{{s.icon}}"></path></svg></span>
+<span style="position: absolute; left: 6%; top: 11%; width: 52%; display: flex; flex-direction: column; gap: 2.2cqw">
+<span style="font-size: 3.1cqw; line-height: 1.2; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(0 0% 100% / 0.75)">{{s.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 7cqw; line-height: 1.05; font-weight: 800">{{s.short}}</span>
+<span style="align-self: flex-start; padding: 0.8cqw 2.4cqw; border-radius: 999px; background: hsl(48 100% 55%); color: hsl(222 25% 14%); font-size: 3.6cqw; font-weight: 800; white-space: nowrap">{{s.award}}</span>
+<span style="font-size: 3.1cqw; font-weight: 600; color: hsl(0 0% 100% / 0.85)">Last date: {{s.dateShort}}</span>
+</span>
+</span>
+<span class="sch-cta" aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: hsl(222 25% 14% / 0.35); opacity: 0; transition: opacity .15s"><span style="display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 18px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 13.5px; font-weight: 500; box-shadow: var(--shadow-md)">View details<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></span>
+<span style="position: absolute; left: 14px; bottom: -20px"><span role="img" aria-label="{{s.provider}} logo" style="height: 40px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 11px 0 8px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); box-shadow: var(--shadow-sm); white-space: nowrap"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto"><sc-for list="{{s.lg}}" as="p" hint-placeholder-count="2"><path d="{{p.d}}" fill="{{p.f}}"></path></sc-for></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="{{s.lgStyle}}">{{s.lgName}}</span><span style="margin-top: 2px; font-size: 6.5px; font-weight: 700; letter-spacing: 0.16em; color: hsl(222 15% 45%)">{{s.lgSub}}</span></span></span></span>
+<span style="position: absolute; right: 10px; top: 10px"><span style="{{s.dueStyle}}">{{s.due}}</span></span>
+</div>
+<div style="flex: 1 1 auto; padding: 28px 16px 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{s.provider}}</span>
+<span style="font-family: var(--font-display); font-size: 16px; line-height: 21px; font-weight: 700; color: hsl(var(--foreground)); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{s.title}}</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 19px; color: hsl(var(--secondary-foreground)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{s.intro}}</p>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Eligibility</span><sc-for list="{{s.elig}}" as="e" hint-placeholder-count="2"><span style="display: flex; gap: 6px; font-size: 12.5px; line-height: 18px; color: hsl(var(--secondary-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="hsl(152 42% 32%)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg>{{e}}</span></sc-for></div>
+<div style="flex: 1 1 auto"></div>
+<div style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 8px; padding: 10px 12px; background: hsl(var(--surface-muted)); border-radius: 8px">
+<div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Award</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.award}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">Slots</span><span style="font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.slots}}</span></div>
+</div>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<div class="m-apply"><a href="{{applyHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border-radius: 999px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">{{authT0}}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div>
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2700}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { video: false, saved: false, shared: false, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), answers: [null, null, null], faq: 0, course: 'btech' };
+  }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    v.authT0 = a ? 'Apply now' : 'Log in and apply';
+    v.authT1 = a ? 'Pre-check my documents' : 'Log in to pre-check';
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const d = Math.max(0, Math.round((new Date('2026-10-20T00:00:00') - today) / 86400000));
+    const tone = d <= 7 ? ['hsl(0 75% 96%)', 'hsl(0 65% 45%)'] : ['hsl(42 90% 95%)', 'hsl(32 80% 32%)'];
+    const pillS = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', alignSelf: 'flex-start', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: bg, color: fg, whiteSpace: 'nowrap' });
+    const Q = ['Is your family income ₹5 lakh a year or less?', 'Did you score 70% or above in Class 12?', 'Are you enrolled in the first year of an undergraduate course?'];
+    const btn = (on) => ({ height: '32px', minWidth: '52px', padding: '0 12px', borderRadius: '4px', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(220 16% 90%)'), background: on ? 'hsl(var(--primary))' : 'hsl(0 0% 100%)', color: on ? 'hsl(0 0% 100%)' : 'hsl(222 25% 20%)', fontSize: '13px', fontWeight: 500 });
+    const setA = (i, v) => { const a = s.answers.slice(); a[i] = v; this.setState({ answers: a }); };
+    const answered = s.answers.every((a) => a !== null);
+    const ok = s.answers.every((a) => a === true);
+    const FEES = { btech: 240000, nursing: 120000, bcom: 60000 };
+    const fee = FEES[s.course];
+    const saving = Math.min(50000, fee);
+    const FAQ = [
+      ['Can I apply if I already receive another scholarship?', 'Yes, unless the other scholarship is from the same provider. Declare it in the application so the award can be adjusted if needed.'],
+      ['How is the award paid?', 'The amount is transferred to the bank account in your profile after document verification, usually within 30 days of selection.'],
+      ['Is there an interview?', 'Shortlisted students have a 15-minute online interview. The date is shared in your Buddy4Study inbox.'],
+      ['Can I edit my application after submitting?', 'You can edit it until the last date to apply. After that, the application is locked for verification.'],
+      ['What if my income certificate expires before the deadline?', 'Upload a renewed certificate before submitting. Sparky flags certificates expiring within 30 days.'],
+    ];
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      saved: this.state.saved, toggleSave: () => this.setState({ saved: !this.state.saved }),
+      saveLabel: this.state.saved ? 'Remove bookmark' : 'Bookmark this scholarship',
+      saveFill: this.state.saved ? 'currentColor' : 'none',
+      saveColor: this.state.saved ? 'hsl(var(--primary))' : 'hsl(var(--muted-foreground))',
+      share: () => this.setState({ shared: true }), shareLabel: this.state.shared ? 'Link copied' : 'Share',
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      due: d === 0 ? 'Closes today' : 'Closes in ' + d + (d === 1 ? ' day' : ' days'),
+      dueStyle: Object.assign(pillS(tone[0], tone[1]), { marginTop: '3px', whiteSpace: 'normal', height: 'auto', minHeight: '20px', maxWidth: '100%' }),
+      criteria: [
+        { t: 'Enrolled in the first year of an undergraduate course', d: 'Any stream, at a recognised college or university in India' },
+        { t: '70% or above in Class 12', d: 'Board marksheet or DigiLocker record accepted' },
+        { t: 'Family income up to ₹5 lakh a year', d: 'Income certificate issued within the last 12 months' },
+        { t: 'Indian citizen', d: 'All states and union territories' },
+        { t: 'Regular, full-time course', d: 'Distance and part-time programs are not covered' },
+        { t: 'No other scholarship from Sitara Foundation', d: 'Scholarships from other providers are fine' },
+      ],
+      benefits: [
+        { t: 'Up to ₹50,000 a year', d: 'Towards tuition and academic fees', icon: 'M6 3h12M6 8h12M6 13l8.5 8M6 13h3M9 13c6.667 0 6.667-10 0-10' },
+        { t: 'Renewable every year', d: 'With 60% or above in the previous year', icon: 'M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M8 16H3v5' },
+        { t: 'Direct bank transfer', d: 'Paid to your account after verification', icon: 'M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z' },
+        { t: 'Mentoring and career sessions', d: 'Monthly sessions with industry mentors', icon: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' },
+      ],
+      videoIdle: !s.video, videoPlaying: s.video, playVideo: () => this.setState({ video: true }), stopVideo: () => this.setState({ video: false }),
+      howto: [
+        { n: '1', t: 'Log in or register', d: 'Use your mobile number. It takes less than a minute.' },
+        { n: '2', t: 'Complete your profile', d: 'Add your education, family income and bank details once.' },
+        { n: '3', t: 'Upload documents', d: 'Fetch Aadhaar and marksheets from DigiLocker, upload the rest.' },
+        { n: '4', t: 'Submit before the deadline', d: 'Review your answers and submit. Track status from your dashboard.' },
+      ],
+      timeline: [
+        ['1 Sep – 20 Oct 2026', 'Application', 'Fill the form and upload documents online.'],
+        ['21 Oct – 5 Nov 2026', 'Verification', 'The scholarship desk checks every document.'],
+        ['6 – 25 Nov 2026', 'Merit and need review', 'Marks and family income are assessed; shortlisted students may get a call.'],
+        ['1 – 31 Dec 2026', 'Award payment', 'Results are shared and the amount is paid to your bank account.'],
+      ].map((t, i, all) => ({ date: t[0], t: t[1], d: t[2],
+        dot: { width: '14px', height: '14px', flex: '0 0 auto', borderRadius: '999px', border: '3px solid hsl(var(--primary))', background: i === 0 ? 'hsl(var(--primary))' : 'hsl(var(--surface))', boxSizing: 'border-box' },
+        line: { flex: '1 1 auto', height: '2px', background: i === all.length - 1 ? 'transparent' : 'hsl(var(--border))' } })),
+      checks: Q.map((q, i) => ({ q: q, isYes: s.answers[i] === true, isNo: s.answers[i] === false, yes: () => setA(i, true), no: () => setA(i, false), yesStyle: btn(s.answers[i] === true), noStyle: btn(s.answers[i] === false) })),
+      showResult: answered,
+      result: ok ? 'You may be eligible. Log in to confirm with your documents and apply.' : 'You may not meet every criterion. Log in to see scholarships that fit your profile instead.',
+      resultStyle: { padding: '12px 14px', borderRadius: '8px', fontSize: '14px', fontWeight: 500, background: ok ? 'hsl(152 45% 95%)' : 'hsl(42 90% 95%)', color: ok ? 'hsl(152 42% 28%)' : 'hsl(32 80% 28%)' },
+      docs: [
+        { t: 'Aadhaar card', src: 'DigiLocker', style: pillS('hsl(152 45% 95%)', 'hsl(152 42% 32%)') },
+        { t: 'Class 12 marksheet', src: 'DigiLocker', style: pillS('hsl(152 45% 95%)', 'hsl(152 42% 32%)') },
+        { t: 'Income certificate', src: 'Upload', style: pillS('hsl(220 16% 96%)', 'hsl(220 10% 40%)') },
+        { t: 'College admission letter or fee receipt', src: 'Upload', style: pillS('hsl(220 16% 96%)', 'hsl(220 10% 40%)') },
+        { t: 'Bank passbook first page', src: 'Upload', style: pillS('hsl(220 16% 96%)', 'hsl(220 10% 40%)') },
+      ],
+      steps: [
+        { n: '1', t: 'Apply online', d: 'Submit the form and documents before 20 Oct 2026.' },
+        { n: '2', t: 'Document check', d: 'Documents are verified by the scholarship desk.' },
+        { n: '3', t: 'Interview', d: 'Shortlisted students are interviewed online.' },
+        { n: '4', t: 'Award', d: 'Results in your inbox; payment to your bank account.' },
+      ],
+      faqs: FAQ.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, toggle: () => this.setState({ faq: s.faq === i ? -1 : i }), chev: { display: 'inline-flex', color: 'hsl(220 10% 46%)', transform: s.faq === i ? 'rotate(180deg)' : 'none', transition: 'transform .2s ease-out' } })),
+      course: s.course, onCourse: (e) => this.setState({ course: e.target.value }),
+      fee: inr(fee), saving: '− ' + inr(saving), left: inr(fee - saving),
+      bar: { height: '100%', width: Math.round((saving / fee) * 100) + '%', background: 'hsl(152 42% 42%)', transition: 'width .25s ease-out' },
+      coverLine: 'Covers ' + Math.round((saving / fee) * 100) + '% of the annual fee. Indicative — based on sample fee data.',
+      similar: [
+        { title: 'Udaan Girls in STEM Scholarship 2026', logo: 'UT', lg: [{'d': 'M2 20 22 4 14 20Z', 'f': 'hsl(185 60% 38%)'}, {'d': 'M2 20 22 4 9 12.5Z', 'f': 'hsl(195 65% 22%)'}], lgName: 'UDAAN', lgSub: 'TECH CSR', lgStyle: {'fontWeight': 800, 'color': 'hsl(190 60% 26%)', 'fontSize': '13px', 'letterSpacing': '0.14em'}, intro: 'Helps young women pursue engineering, science and technology degrees.', elig: ['Girls in B.Tech / B.Sc', 'Family income up to ₹8 lakh'], slots: 250, provider: 'Udaan Tech CSR', level: 'ug', types: ['girls', 'merit'], award: 30000, awardL: '₹30,000 / yr', inc: 800000, short: 'Girls in STEM Scholarship', bg: 'hsl(190 50% 24%)', icon: 'M10 2v7.31M14 9.3V1.99M8.5 2h7M14 9.3a6.5 6.5 0 1 1-4 0M5.52 16h12.96', date: '2026-11-02' },
+        { title: 'Pragati Post-Matric Scholarship Scheme', logo: 'PS', lg: [{'d': 'M3 15h4v6H3z', 'f': 'hsl(150 45% 45%)'}, {'d': 'M10 10h4v11h-4z', 'f': 'hsl(150 50% 30%)'}, {'d': 'M17 4h4v17h-4z', 'f': 'hsl(28 85% 50%)'}], lgName: 'Pragati', lgSub: 'SOCIAL WELFARE', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(150 50% 26%)', 'fontSize': '14px'}, intro: 'Covers full tuition for students from eligible families studying in the state.', elig: ['Resident of the state', 'Family income up to ₹2.5 lakh'], slots: 10000, provider: 'Pragati State Social Welfare Dept.', level: 'ug', types: ['state', 'means'], award: 120000, awardL: 'Full tuition', inc: 250000, short: 'Post-Matric Scholarship', bg: 'hsl(150 40% 22%)', icon: 'M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z', date: '2026-11-30' },
+        { title: 'Seva Nursing and Allied Health Scholarship', logo: 'SH', lg: [{'d': 'M9 2h6v7h7v6h-7v7H9v-7H2V9h7z', 'f': 'hsl(355 70% 46%)'}, {'d': 'M12 10.2c.6-.9 2.6-.9 2.6.8 0 1.2-1.6 2.2-2.6 3-1-.8-2.6-1.8-2.6-3 0-1.7 2-1.7 2.6-.8z', 'f': 'hsl(0 0% 100%)'}], lgName: 'seva', lgSub: 'HEALTHCARE', lgStyle: {'fontFamily': 'var(--font-display)', 'fontWeight': 800, 'color': 'hsl(355 65% 40%)', 'fontSize': '16px', 'letterSpacing': '-0.01em'}, intro: 'For students training as nurses, lab technicians and other health workers.', elig: ['Enrolled in nursing / allied health', 'Family income up to ₹6 lakh'], slots: 300, provider: 'Seva Healthcare CSR', level: 'ug', types: ['means'], award: 60000, awardL: 'Up to ₹60,000', inc: 600000, short: 'Nursing Scholarship 2026', bg: 'hsl(355 50% 30%)', icon: 'M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z', date: '2026-12-01' },
+      ].map((x) => { const n = Math.max(0, Math.round((new Date(x.date + 'T00:00:00') - today) / 86400000)); return Object.assign({}, x, {
+        award: x.awardL, slots: x.slots.toLocaleString('en-IN') + ' slots',
+        dateShort: new Date(x.date + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }),
+        due: n === 0 ? 'Closes today' : 'Closes in ' + n + (n === 1 ? ' day' : ' days'),
+        dueStyle: pillS(n <= 7 ? 'hsl(0 75% 96%)' : n <= 21 ? 'hsl(42 90% 95%)' : 'hsl(0 0% 100% / 0.92)', n <= 7 ? 'hsl(0 65% 45%)' : n <= 21 ? 'hsl(32 80% 32%)' : 'hsl(222 25% 14%)'),
+        cover: { position: 'relative', aspectRatio: '16 / 9', background: x.bg, overflow: 'hidden' } }); }),
+    };
+  }
+}
+</script>
+</body>
+</html>

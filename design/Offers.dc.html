@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student offers — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+
+.coupon{transition:border-color .15s,box-shadow .15s}.coupon:hover{box-shadow:var(--shadow-md)!important}.coupon:hover .cp-btn{background:hsl(var(--primary))!important;color:hsl(var(--primary-foreground))!important;border-style:solid!important}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="off" hint-size="100%,64px"></dc-import>
+
+<section style="background: hsl(var(--surface)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h1 style="margin: 0; font-size: 36px; line-height: 44px; font-weight: 600; letter-spacing: -0.02em">Student offers</h1>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: hsl(var(--muted-foreground))">Verified discounts on devices, test prep, courses, software and travel. Verify your student status once and every offer unlocks.</p>
+</div>
+</div>
+
+<!-- Featured reels -->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span style="width: 30px; height: 30px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.22); display: inline-flex; align-items: center; justify-content: center"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 22px; height: 22px; object-fit: contain"></span>Sparky's deal drops this week</span>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">Hand-picked coupons · swipe for more</span>
+</div>
+<div role="list" aria-label="Featured offers" style="display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px">
+<sc-for list="{{featured}}" as="o" hint-placeholder-count="5">
+<a role="listitem" href="{{o.authHref}}" class="card-h coupon" aria-label="{{o.heading}} offer from {{o.brand}}: {{o.save}}" style="flex: 0 0 272px; scroll-snap-align: start; position: relative; overflow: hidden; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{o.topStyleF}}">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 9px 0 4px; border-radius: 999px; background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); font-size: 11px; font-weight: 700"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 16px; height: 16px; object-fit: contain">Sparky's pick</span>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span role="img" aria-label="{{o.brand}} logo" style="height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); white-space: nowrap"><span style="{{o.markStyle}}">{{o.mark}}</span><span style="{{o.wordStyle}}">{{o.brand}}</span></span><sc-if value="{{o.soon}}" hint-placeholder-val="{{ false }}"><span style="{{o.dueStyle}}">{{o.due}}</span></sc-if></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-top: 6px">
+<span style="font-family: var(--font-display); font-size: 18px; line-height: 24px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.heading}}</span>
+<span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; color: {{o.color}}; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.save}}</span>
+<span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{o.title}}</span>
+</div>
+</div>
+<div style="position: relative; height: 0; margin: 0 14px; border-top: 2px dashed hsl(var(--border))"><span aria-hidden="true" style="position: absolute; left: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--surface)); border: 1px solid hsl(var(--border))"></span><span aria-hidden="true" style="position: absolute; right: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--surface)); border: 1px solid hsl(var(--border))"></span></div>
+<div style="flex: 1 1 auto; padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">For</span><span style="font-size: 13px; font-weight: 600">{{o.forWho}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Validity</span><span style="font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums">{{o.validity}}</span></div></div>
+<span class="cp-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px dashed hsl(var(--primary) / 0.5); background: hsl(var(--primary) / 0.04); color: hsl(var(--primary)); font-size: 13.5px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2M13 17v2M13 11v2"></path></svg>{{o.codeL}}</span>
+</div>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 32px 32px 64px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="6"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+</div>
+<div role="img" aria-label="Promotional banner — 1116 × 160 placeholder" style="background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden; width: 100%; aspect-ratio: 1116 / 160; min-height: 120px; border-radius: 12px; border: 1px solid hsl(var(--border))"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Promotional banner — 1116 × 160]</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))"><span style="font-weight: 600; color: hsl(var(--foreground))">{{count}}</span> offers</span>
+<div role="group" aria-label="Layout" style="display: inline-flex; padding: 3px; gap: 2px; background: hsl(var(--muted)); border-radius: 999px">
+<button type="button" onClick="{{setList}}" aria-pressed="{{isList}}" aria-label="List view" style="{{listBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h.01M3 18h.01M3 6h.01M8 12h13M8 18h13M8 6h13"></path></svg></button>
+<button type="button" onClick="{{setGrid}}" aria-pressed="{{isGrid}}" aria-label="Card view" style="{{gridBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg></button>
+</div>
+</div>
+<sc-if value="{{isList}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{offers}}" as="o" hint-placeholder-count="8">
+<a href="{{o.authHref}}" class="card-h coupon" aria-label="{{o.heading}} offer from {{o.brand}}: {{o.save}}" style="position: relative; overflow: hidden; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); display: flex; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{o.stubStyle}}"><span role="img" aria-label="{{o.brand}} logo" style="height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); white-space: nowrap"><span style="{{o.markStyle}}">{{o.mark}}</span><span style="{{o.wordStyle}}">{{o.brand}}</span></span><span style="font-family: var(--font-display); font-size: 24px; line-height: 28px; font-weight: 800; color: {{o.color}}; font-variant-numeric: tabular-nums">{{o.save}}</span></div>
+<div style="position: relative; width: 0; margin: 14px 0; border-left: 2px dashed hsl(var(--border))"><span aria-hidden="true" style="position: absolute; top: -26px; left: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span><span aria-hidden="true" style="position: absolute; bottom: -26px; left: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span></div>
+<div style="flex: 1 1 auto; min-width: 0; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px">
+<div style="flex: 999 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap"><span style="font-family: var(--font-display); font-size: 17px; font-weight: 700">{{o.heading}}</span><sc-if value="{{o.soon}}" hint-placeholder-val="{{ false }}"><span style="{{o.dueStyle}}">{{o.due}}</span></sc-if></span>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">{{o.title}}</span>
+</div>
+<div style="flex: 1 1 240px"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">For</span><span style="font-size: 13px; font-weight: 600">{{o.forWho}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Validity</span><span style="font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums">{{o.validity}}</span></div></div></div>
+<span class="cp-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px dashed hsl(var(--primary) / 0.5); background: hsl(var(--primary) / 0.04); color: hsl(var(--primary)); font-size: 13.5px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2M13 17v2M13 11v2"></path></svg>{{o.codeL}}</span>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isGrid}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{offers}}" as="o" hint-placeholder-count="8">
+<a href="{{o.authHref}}" class="card-h coupon" aria-label="{{o.heading}} offer from {{o.brand}}: {{o.save}}" style="position: relative; overflow: hidden; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{o.topStyle}}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span role="img" aria-label="{{o.brand}} logo" style="height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); white-space: nowrap"><span style="{{o.markStyle}}">{{o.mark}}</span><span style="{{o.wordStyle}}">{{o.brand}}</span></span><sc-if value="{{o.soon}}" hint-placeholder-val="{{ false }}"><span style="{{o.dueStyle}}">{{o.due}}</span></sc-if></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-top: 6px">
+<span style="font-family: var(--font-display); font-size: 18px; line-height: 24px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.heading}}</span>
+<span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; color: {{o.color}}; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.save}}</span>
+<span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{o.title}}</span>
+</div>
+</div>
+<div style="position: relative; height: 0; margin: 0 14px; border-top: 2px dashed hsl(var(--border))"><span aria-hidden="true" style="position: absolute; left: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span><span aria-hidden="true" style="position: absolute; right: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span></div>
+<div style="flex: 1 1 auto; padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">For</span><span style="font-size: 13px; font-weight: 600">{{o.forWho}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Validity</span><span style="font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums">{{o.validity}}</span></div></div>
+<span class="cp-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px dashed hsl(var(--primary) / 0.5); background: hsl(var(--primary) / 0.04); color: hsl(var(--primary)); font-size: 13.5px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2M13 17v2M13 11v2"></path></svg>{{o.codeL}}</span>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+<div style="font-size: 12px; color: hsl(var(--muted-foreground))">Sample offers. Brand names, logos and terms are dummy data until partner offers are connected.</div>
+</main>
+
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { playing: -1, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), cat: 'all', view: 'grid' }; }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    const dec = (l) => (l || []).map((x) => Object.assign({}, x, { authHref: a ? 'Offers.dc.html' : 'Login.dc.html', codeL: a ? 'Get code' : 'Log in to get code' }));
+    v.offers = dec(v.offers); v.featured = dec(v.featured);
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const days = (iso) => Math.max(0, Math.round((new Date(iso + 'T00:00:00') - today) / 86400000));
+    const pillS = (bg, fg) => ({ display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: bg, color: fg, whiteSpace: 'nowrap' });
+    const CATS = [['all', 'All offers'], ['dev', 'Devices'], ['prep', 'Test prep'], ['course', 'Online courses'], ['soft', 'Software'], ['travel', 'Travel']];
+    const label = Object.fromEntries(CATS);
+    const O = (brand, hue, mark, cat, heading, title, save, forWho, date) => ({ brand: brand, hue: hue, mark: mark, c: cat, cat: label[cat], heading: heading, title: title, save: save, forWho: forWho, date: date });
+    const DATA = [
+      O('Voltbook', 210, 'V', 'dev', 'Laptops', 'Student laptops for college and coding', 'Up to ₹8,000 off', 'College students', '2026-10-31'),
+      O('Tabix', 160, 'T', 'dev', 'Tablets', 'Tablets, styluses and keyboard covers', '12% off', 'Class 9 and above', '2026-11-30'),
+      O('RankUp', 18, 'R', 'prep', 'JEE and NEET prep', 'Full-length test series with analysis', '40% off', 'Class 11–12 students', '2026-11-20'),
+      O('PrepPath', 280, 'P', 'prep', 'CAT preparation', 'Live classes, mocks and doubt sessions', '₹5,000 off', 'Final-year UG students', '2026-12-15'),
+      O('Learnova', 190, 'L', 'course', 'Online courses', 'Data science certificate programme', '50% off', 'UG and PG students', '2026-12-31'),
+      O('Workly', 230, 'W', 'soft', 'Productivity software', 'Docs, sheets and cloud storage suite', 'Free for 12 months', 'Students with college email', '2026-12-15'),
+      O('Pixelora', 320, 'P', 'soft', 'Design tools', 'Graphic design and video editing apps', '60% off', 'College students', '2027-01-10'),
+      O('Yatrify', 35, 'Y', 'travel', 'Train and bus travel', 'Bookings for home and exam trips', '10% off', 'All registered students', '2026-10-25'),
+    ];
+    const chip = (on) => ({ height: '36px', padding: '0 14px', borderRadius: '999px', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(220 16% 90%)'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(0 0% 100%)', color: on ? 'hsl(var(--primary))' : 'hsl(222 25% 20%)', fontSize: '13px', fontWeight: on ? 600 : 500 });
+    const decorate = (o) => {
+        const n = days(o.date);
+        const col = 'hsl(' + o.hue + ' 60% 34%)';
+        return Object.assign({}, o, { soon: n <= 14, due: 'Ends in ' + n + (n === 1 ? ' day' : ' days'),
+          validity: 'Till ' + new Date(o.date + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+          dueStyle: pillS('hsl(42 90% 93%)', 'hsl(32 80% 32%)'), color: col,
+          markStyle: { width: '24px', height: '24px', borderRadius: '6px', background: col, color: 'hsl(0 0% 100%)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800 },
+          wordStyle: { fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800, letterSpacing: '-0.01em', color: col },
+          topStyleF: { height: '236px', boxSizing: 'border-box', padding: '14px 18px 18px', background: 'hsl(' + o.hue + ' 60% 97%)', display: 'flex', flexDirection: 'column', gap: '6px' },
+          topStyle: { height: '206px', boxSizing: 'border-box', padding: '16px 18px 18px', background: 'hsl(' + o.hue + ' 60% 97%)', display: 'flex', flexDirection: 'column', gap: '6px' },
+          stubStyle: { flex: '0 0 190px', padding: '16px', background: 'hsl(' + o.hue + ' 60% 97%)', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', gap: '10px' } });
+      };
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      count: DATA.filter((o) => s.cat === 'all' || o.c === s.cat).length,
+      isList: s.view === 'list', isGrid: s.view === 'grid',
+      setList: () => this.setState({ view: 'list' }), setGrid: () => this.setState({ view: 'grid' }),
+      listBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'list' ? 600 : 500, background: s.view === 'list' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'list' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'list' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+      gridBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'grid' ? 600 : 500, background: s.view === 'grid' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'grid' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'grid' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+      featured: DATA.slice().sort((a, b) => days(a.date) - days(b.date)).map(decorate),
+      cats: CATS.map((c) => ({ label: c[1], on: s.cat === c[0], style: chip(s.cat === c[0]), pick: () => this.setState({ cat: c[0] }) })),
+      offers: DATA.filter((o) => s.cat === 'all' || o.c === s.cat).map(decorate),
+    };
+  }
+}
+</script>
+</body>
+</html>

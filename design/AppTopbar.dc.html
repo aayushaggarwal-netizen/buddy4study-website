@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>App top bar</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}body{margin:0}
+.tb-user{transition:background-color .15s}.tb-user:hover{background:hsl(var(--primary) / .06)!important}
+.tb-bell{transition:background-color .15s}.tb-bell:hover{background:hsl(var(--primary) / .06)!important}
+.tb-web{transition:background-color .15s,color .15s}.tb-web:hover{background:hsl(var(--primary) / .06);color:hsl(var(--primary))!important}
+.tb-item{transition:background-color .15s}.tb-item:hover{background:hsl(var(--primary) / .06)}
+
+@media (max-width: 900px){.tb{padding:0 16px!important;gap:6px!important}.tb-logo{display:inline-flex!important}.tb-search{display:none!important}}
+@media (max-width: 640px){.tb-webl{display:none}.tb-web{padding:0 10px!important}.tb-uname{display:none!important}}
+</style>
+</helmet>
+<header class="b4s tb" style="position: relative; z-index: 30; width: 100%; box-sizing: border-box; height: 64px; padding: 0 28px; display: flex; align-items: center; gap: 16px; background: hsl(var(--surface)); border-bottom: 1px solid hsl(var(--border)); font-family: var(--font-sans); color: hsl(var(--foreground)); font-size: 14px; line-height: 22px">
+<a href="Dashboard.dc.html" class="tb-logo" aria-label="Buddy4Study home" style="display: none; flex-shrink: 0"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 30px; height: 30px; object-fit: contain"></a>
+<div style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap">{{title}}</div>
+<div style="flex: 1 1 auto"></div>
+<label class="tb-search" style="display: flex; align-items: center; gap: 8px; height: 40px; width: 380px; max-width: 45vw; padding: 0 12px; border: 1px solid hsl(var(--input)); border-radius: 4px; background: hsl(var(--surface)); color: hsl(var(--muted-foreground))">
+<img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 20px; height: 20px; object-fit: contain">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Ask Sparky or search</span>
+<input type="search" placeholder="Ask Sparky or search opportunities" style="border: 0; outline: none; background: transparent; width: 100%; font-size: 14px; color: hsl(var(--foreground))">
+</label>
+<a href="Main.dc.html" class="tb-web" style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 999px; font-size: 13.5px; font-weight: 500; text-decoration: none; color: hsl(var(--muted-foreground)); white-space: nowrap"><span class="tb-webl">View website</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg></a>
+<div style="position: relative">
+<button type="button" aria-label="{{bellLabel}}" aria-haspopup="true" aria-expanded="{{notifOpen}}" onClick="{{toggleNotif}}" class="tb-bell" style="position: relative; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 0; border-radius: 4px; background: transparent; color: hsl(var(--muted-foreground))">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>
+<sc-if value="{{hasUnread}}" hint-placeholder-val="{{ true }}"><span style="position: absolute; top: 9px; right: 10px; width: 8px; height: 8px; border-radius: 999px; background: hsl(var(--destructive)); border: 2px solid hsl(var(--surface))"></span></sc-if>
+</button>
+<sc-if value="{{notifOpen}}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-label="Close notifications" onClick="{{closeNotif}}" style="position: fixed; inset: 0; z-index: 40; border: 0; border-radius: 0; background: transparent; cursor: default"></button>
+<div role="dialog" aria-label="Notifications" style="position: absolute; right: -8px; top: 50px; z-index: 50; width: 360px; max-width: calc(100vw - 32px); background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 16px; box-shadow: 0 16px 40px -16px hsl(222 25% 14% / 0.25); overflow: hidden">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-bottom: 1px solid hsl(var(--border))">
+<span style="font-family: var(--font-display); font-size: 16px; font-weight: 800">Notifications</span>
+<sc-if value="{{hasUnread}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{markAll}}" style="border: 0; background: transparent; padding: 0; font-size: 13px; font-weight: 600; color: hsl(var(--primary)); cursor: pointer">Mark all as read</button></sc-if>
+</div>
+<div style="max-height: 380px; overflow-y: auto">
+<sc-for list="{{notifs}}" as="n" hint-placeholder-count="4">
+<a href="{{n.href}}" onClick="{{n.read}}" class="tb-item" style="{{n.style}}">
+<span style="{{n.icStyle}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{n.icon}}"></path></svg></span>
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13.5px; line-height: 19px; font-weight: 600; color: hsl(var(--foreground))">{{n.t}}</span><span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground))">{{n.d}}</span><span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">{{n.when}}</span></span>
+<sc-if value="{{n.unread}}" hint-placeholder-val="{{ true }}"><span aria-label="Unread" style="width: 8px; height: 8px; margin-top: 6px; flex-shrink: 0; border-radius: 999px; background: hsl(var(--primary))"></span></sc-if>
+</a>
+</sc-for>
+</div>
+<a href="Applications.dc.html" style="display: block; padding: 12px 16px; text-align: center; border-top: 1px solid hsl(var(--border)); font-size: 13.5px; font-weight: 600; text-decoration: none; color: hsl(var(--primary))">See all activity</a>
+</div>
+</sc-if>
+</div>
+<div style="position: relative">
+<button type="button" class="tb-user" onClick="{{toggleMenu}}" aria-haspopup="menu" aria-expanded="{{menuOpen}}" style="display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 10px 0 6px; border: 0; border-radius: 12px; background: transparent; color: hsl(var(--foreground)); text-align: left">
+<img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22%3E%3Cdefs%3E%3CclipPath id=%22c%22%3E%3Ccircle cx=%2260%22 cy=%2260%22 r=%2260%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path=%22url(%23c)%22%3E%3Crect width=%22120%22 height=%22120%22 fill=%22%23F6E7B8%22/%3E%3Ccircle cx=%2296%22 cy=%2222%22 r=%2226%22 fill=%22%23F2D98A%22/%3E%3Cpath d=%22M28 50c0-22 14-34 32-34s32 12 32 34v44H28z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M14 120c4-24 22-34 46-34s42 10 46 34z%22 fill=%22%238A4A2A%22/%3E%3Cpath d=%22M48 80h24v14c0 6-5 10-12 10s-12-4-12-10z%22 fill=%22%23B97F5A%22/%3E%3Cpath d=%22M52 96l8 10 8-10%22 fill=%22none%22 stroke=%22%23F6E7B8%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Cellipse cx=%2260%22 cy=%2258%22 rx=%2221%22 ry=%2225%22 fill=%22%23C98E66%22/%3E%3Cpath d=%22M38 52c4-16 14-22 24-22 10 0 19 5 21 18-8-2-17-7-22-13-4 8-12 14-23 17z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M38 50c-3 14-2 30 4 40l4-28z%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M82 48c3 14 2 30-4 42l-4-30z%22 fill=%22%232B1B14%22/%3E%3Cellipse cx=%2252%22 cy=%2260%22 rx=%222.4%22 ry=%222.8%22 fill=%22%232B1B14%22/%3E%3Cellipse cx=%2268%22 cy=%2260%22 rx=%222.4%22 ry=%222.8%22 fill=%22%232B1B14%22/%3E%3Cpath d=%22M47 53q5-3 9 0M64 53q5-3 9 0%22 fill=%22none%22 stroke=%22%232B1B14%22 stroke-width=%221.8%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M54 72q6 5 12 0%22 fill=%22none%22 stroke=%22%237A3B2A%22 stroke-width=%222.2%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2246%22 cy=%2268%22 r=%223.5%22 fill=%22%23E79A7C%22 opacity=%22.45%22/%3E%3Ccircle cx=%2274%22 cy=%2268%22 r=%223.5%22 fill=%22%23E79A7C%22 opacity=%22.45%22/%3E%3C/g%3E%3C/svg%3E" alt="" style="width: 36px; height: 36px; flex-shrink: 0; border-radius: 999px; object-fit: cover; display: block">
+<span class="tb-uname" style="display: flex; flex-direction: column; line-height: 18px"><span style="font-size: 13px; font-weight: 600">Ananya Sharma</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">Student</span></span>
+<svg style="{{chev}}" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-label="Close menu" onClick="{{closeMenu}}" style="position: fixed; inset: 0; z-index: 40; border: 0; border-radius: 0; background: transparent; cursor: default"></button>
+<div role="menu" style="position: absolute; right: 0; top: 54px; z-index: 50; width: 220px; padding: 6px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: 0 12px 32px -12px hsl(222 25% 14% / 0.22)">
+<div style="padding: 8px 12px 10px; border-bottom: 1px solid hsl(var(--border)); margin-bottom: 6px; display: flex; flex-direction: column; line-height: 18px"><span style="font-size: 13px; font-weight: 600">Ananya Sharma</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">B4S-203050</span></div>
+<a href="Settings.dc.html" role="menuitem" class="tb-item" style="display: flex; align-items: center; gap: 10px; width: 100%; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 500; color: hsl(var(--foreground))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>Settings</a>
+<a href="Main.dc.html" onClick="{{signOut}}" role="menuitem" class="tb-item" style="display: flex; align-items: center; gap: 10px; width: 100%; height: 40px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 500; color: hsl(var(--destructive))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path></svg>Log out</a>
+</div>
+</sc-if>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"title":{"editor":"text","default":"Home"},"$preview":{"width":1200,"height":64}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else { localStorage.removeItem('b4s-auth'); localStorage.removeItem('b4s-onboarded'); localStorage.removeItem('b4s-name'); localStorage.removeItem('b4s-stage'); } } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { menuOpen: false, notifOpen: false, read: [] }; }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.signOut = () => b4sSetAuth(false);
+    const st = this.state; const no = !!st.notifOpen; const rd = st.read || [];
+    const N = [
+      ['n1', 'Sitara Foundation scholarship closes in 3 days', 'Your application is 80% done. Upload your income certificate to submit.', '2 hours ago', 'Applications.dc.html', 'M12 6v6l4 2M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z', 'hsl(0 75% 96%)', 'hsl(0 65% 45%)'],
+      ['n2', '3 new matches for you', 'Two scholarships and a zero-collateral loan fit your profile.', 'Today, 9:10 am', 'Matches.dc.html', 'm12 3-1.9 5.8a2 2 0 0 1-1.29 1.29L3 12l5.8 1.9a2 2 0 0 1 1.29 1.29L12 21l1.9-5.8a2 2 0 0 1 1.29-1.29L21 12l-5.8-1.9a2 2 0 0 1-1.29-1.29Z', 'hsl(48 100% 55% / 0.2)', 'hsl(32 80% 32%)'],
+      ['n3', 'Income certificate flagged by Sparky', 'The name does not match your Aadhaar. Re-upload a corrected copy.', 'Yesterday', 'Documents.dc.html', 'M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z', 'hsl(42 90% 95%)', 'hsl(32 80% 32%)'],
+      ['n4', 'Application shortlisted', 'Udaan Girls in STEM moved you to the interview round.', '2 days ago', 'Applications.dc.html', 'M20 6 9 17l-5-5', 'hsl(152 45% 95%)', 'hsl(152 42% 32%)'],
+    ];
+    const unread = (id) => !rd.includes(id) && id !== 'n4';
+    v.notifOpen = no;
+    v.hasUnread = N.some((n) => unread(n[0]));
+    v.bellLabel = 'Notifications, ' + N.filter((n) => unread(n[0])).length + ' unread';
+    v.toggleNotif = () => this.setState({ notifOpen: !no, menuOpen: false });
+    v.closeNotif = () => this.setState({ notifOpen: false });
+    v.markAll = () => this.setState({ read: N.map((n) => n[0]) });
+    v.notifs = N.map((n) => { const u = unread(n[0]); return { t: n[1], d: n[2], when: n[3], href: n[4], icon: n[5], unread: u,
+      read: () => this.setState({ read: rd.concat([n[0]]), notifOpen: false }),
+      style: { display: 'flex', alignItems: 'flex-start', gap: '12px', padding: '12px 16px', textDecoration: 'none', borderBottom: '1px solid hsl(var(--border-soft, var(--border)))', background: u ? 'hsl(var(--primary) / 0.04)' : 'transparent' },
+      icStyle: { width: '34px', height: '34px', flexShrink: 0, borderRadius: '10px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: n[6], color: n[7] } }; });
+    return v;
+  }
+  _rv() {
+    const open = this.state.menuOpen;
+    return {
+      title: this.props.title ?? 'Home',
+      menuOpen: open,
+      toggleMenu: () => this.setState({ menuOpen: !open, notifOpen: false }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      chev: { color: 'hsl(var(--muted-foreground))', transition: 'transform .15s', transform: open ? 'rotate(180deg)' : 'none' },
+    };
+  }
+}
+</script>
+</body>
+</html>

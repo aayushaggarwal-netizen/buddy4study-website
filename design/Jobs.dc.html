@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jobs — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+
+.coupon{transition:border-color .15s,box-shadow .15s}.coupon:hover{box-shadow:var(--shadow-md)!important}.coupon:hover .cp-btn{background:hsl(var(--primary))!important;color:hsl(var(--primary-foreground))!important;border-style:solid!important}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="job" hint-size="100%,64px"></dc-import>
+
+<section style="background: hsl(var(--surface)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h1 style="margin: 0; font-size: 36px; line-height: 44px; font-weight: 600; letter-spacing: -0.02em">Internships and first jobs</h1>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: hsl(var(--muted-foreground))">Roles that fit your course and graduation year, from paid internships to campus hiring and apprenticeships.</p>
+</div>
+
+<!-- Featured opportunities -->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span style="width: 30px; height: 30px; border-radius: 8px; background: hsl(var(--brand-yellow) / 0.22); display: inline-flex; align-items: center; justify-content: center"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 22px; height: 22px; object-fit: contain"></span>Sparky's top opportunities this week</span>
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))">Hand-picked roles · swipe for more</span>
+</div>
+<div role="list" aria-label="Featured opportunities" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 10px">
+<sc-for list="{{featured}}" as="f" hint-placeholder-count="5">
+<a role="listitem" href="JobDetail.dc.html" class="card-h" aria-label="{{f.title}} at {{f.co}}" style="flex: 0 0 264px; scroll-snap-align: start; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 16px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{f.band}}">
+<span aria-hidden="true" style="position: absolute; right: -30px; top: -40px; width: 120px; height: 120px; border-radius: 999px; background: hsl(0 0% 100% / 0.08)"></span>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center">
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px 0 4px; border-radius: 999px; background: hsl(var(--brand-yellow)); color: hsl(var(--brand-ink)); font-size: 11px; font-weight: 700"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 18px; height: 18px; object-fit: contain">Sparky's pick</span>
+<span style="height: 22px; padding: 0 8px; border-radius: 999px; background: hsl(0 0% 100% / 0.16); color: hsl(0 0% 100%); font-size: 11px; font-weight: 600; display: inline-flex; align-items: center">{{f.typeL}}</span>
+</div>
+<span role="img" aria-label="{{f.co}} logo" style="position: relative; align-self: flex-start; height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); white-space: nowrap; box-shadow: var(--shadow-sm)"><span style="{{f.markStyle}}">{{f.mark}}</span><span style="{{f.wordStyle}}">{{f.co}}</span></span>
+</div>
+<div style="flex: 1 1 auto; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: var(--font-display); font-size: 17px; line-height: 22px; font-weight: 700">{{f.title}}</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>{{f.loc}}</span>
+<div style="display: flex; flex-direction: column; gap: 0; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">{{f.payL}}</span><span style="font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums">{{f.pay}}</span></div>
+<span style="font-size: 12px; color: hsl(var(--secondary-foreground))">{{f.eligTxt}}</span>
+<div style="flex: 1 1 auto"></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid hsl(var(--border-soft))"><span style="{{f.dueStyle}}">{{f.due}}</span><span style="font-size: 12.5px; font-weight: 600; color: hsl(var(--primary))">View role</span></div>
+</div>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 32px 32px 64px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 100%; min-width: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="5"><button type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+</div></div>
+<div style="flex: 1 1 100%; min-width: 0"><div role="img" aria-label="Promotional banner — 1116 × 160 placeholder" style="background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12px; text-align: center; padding: 8px; overflow: hidden; width: 100%; aspect-ratio: 1116 / 160; min-height: 120px; border-radius: 12px; border: 1px solid hsl(var(--border))"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span>[Promotional banner — 1116 × 160]</span></div></div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; color: hsl(var(--muted-foreground))"><span style="font-weight: 600; color: hsl(var(--foreground))">{{count}}</span> roles</span>
+<div role="group" aria-label="Layout" style="display: inline-flex; padding: 3px; gap: 2px; background: hsl(var(--muted)); border-radius: 999px">
+<button type="button" onClick="{{setList}}" aria-pressed="{{isList}}" aria-label="List view" style="{{listBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h.01M3 18h.01M3 6h.01M8 12h13M8 18h13M8 6h13"></path></svg></button>
+<button type="button" onClick="{{setGrid}}" aria-pressed="{{isGrid}}" aria-label="Card view" style="{{gridBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg></button>
+</div>
+</div>
+<sc-if value="{{isList}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{jobs}}" as="j" hint-placeholder-count="6">
+<a href="JobDetail.dc.html" class="card-h" aria-label="{{j.title}} at {{j.co}}" style="position: relative; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 16px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-wrap: wrap; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{j.bandSide}}">
+<span aria-hidden="true" style="position: absolute; right: -30px; top: -40px; width: 120px; height: 120px; border-radius: 999px; background: hsl(0 0% 100% / 0.08)"></span>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center">
+
+<span style="height: 22px; padding: 0 8px; border-radius: 999px; background: hsl(0 0% 100% / 0.16); color: hsl(0 0% 100%); font-size: 11px; font-weight: 600; display: inline-flex; align-items: center">{{j.typeL}}</span>
+</div>
+<span role="img" aria-label="{{j.co}} logo" style="position: relative; align-self: flex-start; height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); white-space: nowrap; box-shadow: var(--shadow-sm)"><span style="{{j.markStyle}}">{{j.mark}}</span><span style="{{j.wordStyle}}">{{j.co}}</span></span>
+</div>
+<div style="flex: 1 1 auto; min-width: 0; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+<div style="flex: 999 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: var(--font-display); font-size: 17px; line-height: 22px; font-weight: 700">{{j.title}}</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>{{j.loc}}</span>
+<span style="font-size: 12px; color: hsl(var(--secondary-foreground))">{{j.eligTxt}}</span>
+</div>
+<div style="flex: 0 0 auto; display: flex; flex-direction: column; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">{{j.payL}}</span><span style="font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap">{{j.pay}}</span></div>
+<div style="flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 8px"><sc-if value="{{j.authBadge}}" hint-placeholder-val="{{ false }}"><span style="{{j.badgeStyle}}">{{j.badgeT}}</span></sc-if><span style="{{j.dueStyle}}">{{j.due}}</span><span style="font-size: 12.5px; font-weight: 600; color: hsl(var(--primary))">View role</span></div>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isGrid}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
+<sc-for list="{{jobs}}" as="j" hint-placeholder-count="6">
+<a href="JobDetail.dc.html" class="card-h" aria-label="{{j.title}} at {{j.co}}" style="position: relative; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 16px; box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{j.band}}">
+<span aria-hidden="true" style="position: absolute; right: -30px; top: -40px; width: 120px; height: 120px; border-radius: 999px; background: hsl(0 0% 100% / 0.08)"></span>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center">
+<span style="{{j.dueBand}}">{{j.due}}</span>
+<span style="height: 22px; padding: 0 8px; border-radius: 999px; background: hsl(0 0% 100% / 0.16); color: hsl(0 0% 100%); font-size: 11px; font-weight: 600; display: inline-flex; align-items: center">{{j.typeL}}</span>
+</div>
+<span role="img" aria-label="{{j.co}} logo" style="position: relative; align-self: flex-start; height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); white-space: nowrap; box-shadow: var(--shadow-sm)"><span style="{{j.markStyle}}">{{j.mark}}</span><span style="{{j.wordStyle}}">{{j.co}}</span></span>
+</div>
+<div style="flex: 1 1 auto; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: var(--font-display); font-size: 17px; line-height: 22px; font-weight: 700">{{j.title}}</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: hsl(var(--muted-foreground))"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>{{j.loc}}</span>
+<div style="display: flex; flex-direction: column; gap: 0; padding: 10px 12px; border-radius: 8px; background: hsl(var(--surface-muted))"><span style="font-size: 11px; color: hsl(var(--muted-foreground))">{{j.payL}}</span><span style="font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums">{{j.pay}}</span></div>
+<span style="font-size: 12px; color: hsl(var(--secondary-foreground))">{{j.eligTxt}}</span>
+<div style="flex: 1 1 auto"></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid hsl(var(--border-soft))"><sc-if value="{{j.authBadge}}" hint-placeholder-val="{{ false }}"><span style="{{j.badgeStyle}}">{{j.badgeT}}</span></sc-if><span style="{{j.dueStyle}}">{{j.due}}</span><span style="font-size: 12.5px; font-weight: 600; color: hsl(var(--primary))">View role</span></div>
+</div>
+</a>
+</sc-for>
+</div>
+</sc-if>
+</div>
+
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><span style="font-family: var(--font-display); font-size: 17px; font-weight: 700">Prepare to apply</span><a href="Offers.dc.html" style="font-size: 13px; font-weight: 500; text-decoration: none">All offers</a></div>
+<span style="margin-top: -8px; font-size: 13px; color: hsl(var(--muted-foreground))">Student deals on courses that help you get hired.</span>
+<sc-for list="{{prepCoupons}}" as="c" hint-placeholder-count="3">
+<a href="{{c.authHref}}" class="card-h coupon" aria-label="{{c.heading}} offer from {{c.brand}}: {{c.save}}" style="position: relative; overflow: hidden; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; color: hsl(var(--foreground)); text-decoration: none">
+<div style="{{c.topStyleS}}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span role="img" aria-label="{{c.brand}} logo" style="height: 34px; display: inline-flex; align-items: center; gap: 7px; padding: 0 10px 0 5px; border-radius: 8px; background: hsl(0 0% 100%); border: 1px solid hsl(var(--border)); white-space: nowrap"><span style="{{c.markStyle}}">{{c.mark}}</span><span style="{{c.wordStyle}}">{{c.brand}}</span></span><sc-if value="{{c.soon}}" hint-placeholder-val="{{ false }}"><span style="{{c.dueStyle}}">{{c.due}}</span></sc-if></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-top: 6px">
+<span style="font-family: var(--font-display); font-size: 18px; line-height: 24px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{c.heading}}</span>
+<span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; color: {{c.color}}; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{c.save}}</span>
+<span style="font-size: 12.5px; line-height: 18px; color: hsl(var(--muted-foreground)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{c.title}}</span>
+</div>
+</div>
+<div style="position: relative; height: 0; margin: 0 14px; border-top: 2px dashed hsl(var(--border))"><span aria-hidden="true" style="position: absolute; left: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span><span aria-hidden="true" style="position: absolute; right: -26px; top: -12px; width: 22px; height: 22px; border-radius: 999px; background: hsl(var(--background)); border: 1px solid hsl(var(--border))"></span></div>
+<div style="flex: 1 1 auto; padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">For</span><span style="font-size: 13px; font-weight: 600">{{c.forWho}}</span></div><div style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground))">Validity</span><span style="font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums">{{c.validity}}</span></div></div>
+<span class="cp-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px dashed hsl(var(--primary) / 0.5); background: hsl(var(--primary) / 0.04); color: hsl(var(--primary)); font-size: 13.5px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2M13 17v2M13 11v2"></path></svg>{{c.codeL}}</span>
+</div>
+</a>
+</sc-for>
+</div>
+<div style="background: hsl(var(--brand-yellow) / 0.12); border: 1px solid hsl(var(--brand-yellow) / 0.4); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 36px; height: 36px; object-fit: contain">
+<div style="font-weight: 600">Roles matched to your course</div>
+<div style="font-size: 13px; color: hsl(var(--secondary-foreground))">Log in and Sparky filters roles by your course, graduation year, and city — and tells you which skills to add.</div>
+<a href="{{loginHref}}" class="btn-primary" style="display: inline-flex; align-items: center; justify-content: center; height: 40px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 14px; font-weight: 500; text-decoration: none">{{authT0}}</a>
+</div>
+</aside>
+</main>
+
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1900}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), type: 'all', q: '', view: 'list' }; }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    v.authT0 = a ? 'Go to my dashboard' : 'Log in';
+    const badge = (list) => (list || []).map((x, i) => Object.assign({}, x, { authBadge: a, badgeT: i % 3 === 1 ? 'Applied' : 'You match', badgeStyle: { flexShrink: 0, display: 'inline-flex', alignItems: 'center', gap: '5px', height: '24px', padding: '0 10px', borderRadius: '999px', fontSize: '12px', fontWeight: 600, fontFamily: 'var(--font-sans)', lineHeight: 1, whiteSpace: 'nowrap', background: i % 3 === 1 ? 'hsl(214 80% 96%)' : 'hsl(var(--success-soft))', color: i % 3 === 1 ? 'hsl(214 65% 38%)' : 'hsl(152 42% 28%)', border: '1px solid ' + (i % 3 === 1 ? 'hsl(214 65% 50% / 0.3)' : 'hsl(152 42% 42% / 0.35)') } }));
+    v.jobs = badge(v.jobs);
+    v.prepCoupons = (v.prepCoupons || []).map((x) => Object.assign({}, x, { authHref: a ? 'Offers.dc.html' : 'Login.dc.html', codeL: a ? 'Get code' : 'Log in to get code' }));
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const days = (iso) => Math.max(0, Math.round((new Date(iso + 'T00:00:00') - today) / 86400000));
+    const pill = (tone) => {
+      const t = { success: ['hsl(152 45% 95%)', 'hsl(152 42% 32%)'], warning: ['hsl(42 90% 95%)', 'hsl(32 80% 32%)'], destructive: ['hsl(0 75% 96%)', 'hsl(0 65% 45%)'], muted: ['hsl(220 16% 96%)', 'hsl(220 10% 40%)'], primary: ['hsl(var(--primary) / 0.08)', 'hsl(var(--primary))'] }[tone];
+      return { display: 'inline-flex', alignItems: 'center', height: '20px', padding: '0 8px', borderRadius: '999px', fontSize: '11.5px', fontWeight: 500, background: t[0], color: t[1], whiteSpace: 'nowrap' };
+    };
+    const TYPES = [['all', 'All roles'], ['intern', 'Internships'], ['full', 'Full-time'], ['part', 'Part-time'], ['appr', 'Apprenticeships']];
+    const TL = Object.fromEntries(TYPES);
+    const J = (mono, title, co, loc, type, payL, pay, elig, date) => ({ mono: mono, title: title, co: co, loc: loc, type: type, payL: payL, pay: pay, elig: elig, date: date });
+    const DATA = [
+      J('CV', 'Software engineering intern', 'Codevya', 'Remote', 'intern', 'Stipend', '₹25,000 / month', ['B.Tech / BCA', '2027 graduates'], '2026-10-22'),
+      J('FL', 'Graduate analyst', 'Finlytics', 'Bengaluru', 'full', 'CTC', '₹6.5 LPA', ['B.Com / BBA', '2026 batch'], '2026-11-05'),
+      J('AH', 'Nursing apprentice', 'Arogya Hospitals', 'Bengaluru', 'appr', 'Stipend', '₹18,000 / month', ['B.Sc Nursing final year'], '2026-11-25'),
+      J('DN', 'Data analytics intern', 'Datanest', 'Hybrid · Pune', 'intern', 'Stipend', '₹20,000 / month', ['Any graduate', 'Excel, SQL'], '2026-10-28'),
+      J('CL', 'Campus ambassador', 'Campusly', 'Remote', 'part', 'Pay', '₹5,000 / month', ['Any year'], '2026-11-15'),
+      J('IB', 'Associate engineer', 'Infrabyte', 'Bengaluru', 'full', 'CTC', '₹4.8 LPA', ['B.Tech', '2026 batch'], '2026-12-01'),
+    ];
+    const q = s.q.trim().toLowerCase();
+    const list = DATA.filter((j) => (s.type === 'all' || j.type === s.type) && (!q || (j.title + ' ' + j.co + ' ' + j.elig.join(' ')).toLowerCase().includes(q)));
+    const chip = (on) => ({ height: '36px', padding: '0 14px', borderRadius: '999px', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(220 16% 90%)'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(0 0% 100%)', color: on ? 'hsl(var(--primary))' : 'hsl(222 25% 20%)', fontSize: '13px', fontWeight: on ? 600 : 500 });
+    const deco = (j) => {
+      const n = days(j.date); const HUE = { CV: 210, FL: 160, AH: 355, DN: 265, CL: 30, IB: 195 }; const hue = HUE[j.mono] || 220; const col = 'hsl(' + hue + ' 55% 32%)';
+      return { title: j.title, co: j.co, loc: j.loc, payL: j.payL, pay: j.pay, typeL: TL[j.type], eligTxt: 'For ' + j.elig.join(' · '), mark: j.co.charAt(0),
+        band: { position: 'relative', overflow: 'hidden', padding: '12px 14px 14px', background: 'hsl(' + hue + ' 45% 24%)', display: 'flex', flexDirection: 'column', gap: '14px' },
+        bandSide: { position: 'relative', overflow: 'hidden', flex: '0 0 210px', padding: '14px', background: 'hsl(' + hue + ' 45% 24%)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '14px' },
+        markStyle: { width: '24px', height: '24px', borderRadius: '6px', background: col, color: 'hsl(0 0% 100%)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800 },
+        wordStyle: { fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800, color: col },
+        due: n === 0 ? 'Closes today' : 'Apply in ' + n + (n === 1 ? ' day' : ' days'), dueStyle: pill(n <= 7 ? 'destructive' : n <= 21 ? 'warning' : 'muted'),
+        dueBand: { display: 'inline-flex', alignItems: 'center', height: '22px', padding: '0 8px', borderRadius: '999px', fontSize: '11px', fontWeight: 600, background: n <= 7 ? 'hsl(0 75% 96%)' : 'hsl(0 0% 100% / 0.92)', color: n <= 7 ? 'hsl(0 65% 42%)' : 'hsl(222 25% 14%)' } };
+    };
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      q: s.q, onQ: (e) => this.setState({ q: e.target.value }),
+      types: TYPES.map((t) => ({ label: t[1], on: s.type === t[0], style: chip(s.type === t[0]), pick: () => this.setState({ type: t[0] }) })),
+      count: list.length,
+      isList: s.view === 'list', isGrid: s.view === 'grid',
+      setList: () => this.setState({ view: 'list' }), setGrid: () => this.setState({ view: 'grid' }),
+      listBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'list' ? 600 : 500, background: s.view === 'list' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'list' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'list' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+      gridBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '32px', height: '30px', padding: 0, border: 0, borderRadius: '4px', fontSize: '13px', fontWeight: s.view === 'grid' ? 600 : 500, background: s.view === 'grid' ? 'hsl(0 0% 100%)' : 'transparent', color: s.view === 'grid' ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.view === 'grid' ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' },
+      featured: DATA.slice().sort((a, b) => days(a.date) - days(b.date)).map(deco),
+      jobs: list.map(deco),
+      prepCoupons: [
+        ['CraftCV', 25, 'C', 'Resume building', 'Expert resume review in 48 hours', '50% off', 'Final-year students', '2026-12-31'],
+        ['Interviewly', 280, 'I', 'Interview practice', 'Mock interviews with recruiters', '₹500 off', 'UG and PG students', '2026-11-30'],
+        ['SkillSprint', 190, 'S', 'Excel and SQL course', 'Self-paced course with certificate', '40% off', 'College students', '2026-11-12'],
+      ].map((p) => { const col = 'hsl(' + p[1] + ' 60% 34%)'; const n = days(p[7]); return { brand: p[0], mark: p[2], heading: p[3], title: p[4], save: p[5], forWho: p[6], color: col, soon: n <= 14,
+        due: 'Ends in ' + n + (n === 1 ? ' day' : ' days'), dueStyle: pill('warning'),
+        validity: 'Till ' + new Date(p[7] + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+        markStyle: { width: '24px', height: '24px', borderRadius: '6px', background: col, color: 'hsl(0 0% 100%)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800 },
+        wordStyle: { fontFamily: 'var(--font-display)', fontSize: '14px', fontWeight: 800, letterSpacing: '-0.01em', color: col },
+        topStyleS: { height: '188px', boxSizing: 'border-box', padding: '14px 16px 16px', background: 'hsl(' + p[1] + ' 60% 97%)', display: 'flex', flexDirection: 'column', gap: '6px' } }; }),
+    };
+  }
+}
+</script>
+</body>
+</html>

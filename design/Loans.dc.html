@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Education loans — Buddy4Study</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/buddy4study/styles.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito:wght@600;700;800&amp;display=swap">
+<style>.b4s{--font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:"Nunito","Inter",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*="border-radius: 12px"]):not([style*="border-radius: 8px"]),.b4s a[style*="border-radius: 4px"]{border-radius:999px!important}
+body{margin:0;background:hsl(30 25% 97.5%)}
+a{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}
+.b4s *{box-sizing:border-box}
+.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}
+.b4s button{cursor:pointer}
+.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}
+.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}
+.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}
+.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}
+.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}
+.row-h{transition:background-color .15s}.row-h:hover{background:hsl(220 20% 97%)!important}
+.b4s input[type=range]{accent-color:hsl(var(--primary))}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+/*R*/
+.b4s img,.b4s video{max-width:100%}
+.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}
+.m-apply{display:none}
+@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}
+.b4s{overflow-x:clip}
+@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}
+@media (max-width: 900px){
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"]{padding-top:44px!important;padding-bottom:44px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"]{font-size:40px!important;line-height:1.2!important}
+}
+@media (max-width: 640px){
+ .b4s [style*="margin: 0px auto"],.b4s [style*="margin: 0 auto"]{padding-left:16px!important;padding-right:16px!important}
+ .b4s [style*="font-size: 64px"],.b4s [style*="font-size: 56px"],.b4s [style*="font-size: 52px"],.b4s [style*="font-size: 48px"],.b4s [style*="font-size: 44px"],.b4s [style*="font-size: 42px"],.b4s [style*="font-size: 40px"]{font-size:30px!important;line-height:1.25!important}
+ .b4s [style*="font-size: 36px"],.b4s [style*="font-size: 34px"],.b4s [style*="font-size: 32px"]{font-size:26px!important;line-height:1.25!important}
+ .b4s h2[style*="font-size: 30px"],.b4s h2[style*="font-size: 28px"],.b4s h1[style*="font-size: 28px"],.b4s h1[style*="font-size: 30px"]{font-size:23px!important;line-height:1.3!important}
+ .b4s [style*="padding: 72px 32px"],.b4s [style*="padding: 64px 32px"],.b4s [style*="padding: 56px 32px"],.b4s [style*="padding: 48px 32px"]{padding-top:36px!important;padding-bottom:36px!important}
+ .b4s [style*="padding: 28px;"],.b4s [style*="padding: 32px;"]{padding:20px!important}
+ .b4s [style*="padding: 24px;"]{padding:18px!important}
+ .b4s table{display:block;overflow-x:auto;max-width:100%}
+ .b4s [style*="flex: 0 0 210px"],.b4s [style*="flex: 0 0 200px"],.b4s [style*="flex: 0 0 220px"],.b4s [style*="flex: 0 0 240px"]{flex-basis:100%!important}
+ .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}
+}
+/*/R*/
+</style>
+</helmet>
+<div class="b4s" style="width: 100%; min-height: 100vh; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-sans); font-feature-settings: 'cv02','cv03','cv04','cv11','ss01'; font-size: 14px; line-height: 22px; {{themeVars}}">
+<dc-import name="PublicHeader" theme="{{theme}}" on-theme="{{setTheme}}" active="loan" hint-size="100%,64px"></dc-import>
+
+<!-- Hero -->
+<section style="background: hsl(var(--surface-muted)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary)); font-size: 12px; font-weight: 600"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>100% free for students</span>
+<h1 style="margin: 0; font-size: 44px; line-height: 52px; font-weight: 800; letter-spacing: -0.02em">Save up to 40% on loan repayment for your <span style="color: hsl(var(--primary))">education</span></h1>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{heroPoints}}" as="p" hint-placeholder-count="5">
+<li style="display: flex; align-items: center; gap: 12px; font-size: 15px; color: hsl(var(--secondary-foreground))"><span style="width: 30px; height: 30px; flex: 0 0 auto; border-radius: 8px; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{p.icon}}"></path></svg></span>{{p.t}}</li>
+</sc-for>
+</ul>
+</div>
+
+<div style="flex: 1 1 400px; min-width: 0; max-width: 520px; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-md); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 17px; font-weight: 700"><img src="ds/buddy4study/assets/b4s-logo.png" alt="" style="width: 24px; height: 24px; object-fit: contain">Apply for an education loan</span>
+<span style="font-size: 12px; font-weight: 600; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums">Step 1 of 8</span>
+</div>
+<div style="height: 6px; border-radius: 999px; background: hsl(var(--muted)); overflow: hidden"><div style="width: 12.5%; height: 100%; background: hsl(var(--primary))"></div></div>
+<label style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 15px; font-weight: 600">How much loan do you need for the complete course?</span>
+<span style="font-size: 12.5px; color: hsl(var(--muted-foreground))">Type the exact amount, or pick the closest one below.</span>
+<span style="display: flex; align-items: center; height: 48px; border: 1px solid hsl(var(--input)); border-radius: 4px; background: hsl(var(--surface)); overflow: hidden; margin-top: 4px">
+<span style="padding: 0 12px; height: 100%; display: inline-flex; align-items: center; background: hsl(var(--surface-muted)); border-right: 1px solid hsl(var(--input)); color: hsl(var(--muted-foreground)); font-weight: 600">₹</span>
+<input type="text" inputmode="numeric" value="{{amountText}}" onChange="{{onAmount}}" placeholder="e.g. 2,50,000" style="flex: 1 1 auto; height: 100%; border: 0; outline: none; padding: 0 12px; background: transparent; font-size: 16px; font-variant-numeric: tabular-nums">
+</span>
+</label>
+<div role="group" aria-label="Quick amounts" style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="9"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.style}}">{{c.l}}</button></sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<input type="range" min="50000" max="10000000" step="50000" value="{{amount}}" onChange="{{onSlide}}" aria-label="Loan amount" style="width: 100%; margin: 0">
+<div style="display: flex; justify-content: space-between; font-size: 11.5px; color: hsl(var(--muted-foreground))"><span>₹50,000</span><span>₹1 crore</span></div>
+</div>
+<a href="{{loginHref}}" class="btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-size: 15px; font-weight: 600; text-decoration: none">Continue<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground)); text-align: center">Checking offers does not affect your credit score.</span>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section style="max-width: 1180px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<span style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: hsl(var(--primary))">About Buddy4Study</span>
+<h2 style="margin: 0; max-width: 760px; font-size: 32px; line-height: 40px; font-weight: 800; letter-spacing: -0.015em">India's largest scholarship platform, <span style="color: hsl(var(--primary))">now in education loans</span></h2>
+<p style="margin: 0; max-width: 560px; font-size: 16px; line-height: 26px; color: hsl(var(--muted-foreground))">Trusted by millions of students to find scholarships and financial aid. Now helping students get the best education loan rates.</p>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; padding-top: 20px">
+<sc-for list="{{stats}}" as="st" hint-placeholder-count="4">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 22px 16px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<span style="width: 40px; height: 40px; border-radius: 999px; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{st.icon}}"></path></svg></span>
+<span style="font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 800; font-variant-numeric: tabular-nums">{{st.v}}</span>
+<span style="font-size: 13.5px; font-weight: 600">{{st.l}}</span>
+<span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{st.d}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- How we help -->
+<section style="background: hsl(var(--surface)); border-top: 1px solid hsl(var(--border)); border-bottom: 1px solid hsl(var(--border))">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<span style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: hsl(var(--primary))">How we help</span>
+<h2 style="margin: 0; font-size: 32px; line-height: 40px; font-weight: 800; letter-spacing: -0.015em">Your complete <span style="color: hsl(var(--primary))">education loan</span> solution</h2>
+<p style="margin: 0; max-width: 520px; font-size: 16px; line-height: 26px; color: hsl(var(--muted-foreground))">From discovery to disbursement, we simplify every step of the education loan journey.</p>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; padding-top: 20px; text-align: left">
+<sc-for list="{{helps}}" as="h" hint-placeholder-count="3">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="display: flex; justify-content: space-between; align-items: center"><span style="width: 44px; height: 44px; border-radius: 12px; background: hsl(var(--primary) / 0.08); color: hsl(var(--primary)); display: inline-flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{h.icon}}"></path></svg></span><span style="font-family: var(--font-display); font-size: 28px; font-weight: 800; color: hsl(var(--primary) / 0.15)">{{h.n}}</span></span>
+<span style="font-family: var(--font-display); font-size: 18px; font-weight: 700">{{h.t}}</span>
+<span style="font-size: 14px; line-height: 22px; color: hsl(var(--muted-foreground))">{{h.d}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- Partners -->
+<section style="max-width: 1180px; margin: 0 auto; padding: 64px 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<span style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: hsl(var(--primary))">Our banking partners</span>
+<h2 style="margin: 0; font-size: 28px; line-height: 36px; font-weight: 800; letter-spacing: -0.015em">Trusted by <span style="color: hsl(var(--primary))">leading banks and lenders</span></h2>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; padding-top: 16px">
+<sc-for list="{{banks}}" as="b" hint-placeholder-count="8">
+<span role="img" aria-label="{{b}} logo" style="height: 64px; border-radius: 12px; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 8px"><span style="font-size: 14px; font-weight: 700; color: hsl(var(--secondary-foreground))">{{b}}</span><span style="font-size: 10.5px; color: hsl(var(--muted-foreground))">[Partner logo]</span></span>
+</sc-for>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section style="max-width: 1180px; margin: 0 auto; padding: 48px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<h2 style="margin: 0; font-size: 28px; line-height: 36px; font-weight: 800; letter-spacing: -0.015em">What students say</h2>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<sc-for list="{{quotes}}" as="q" hint-placeholder-count="3">
+<figure style="margin: 0; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px; box-shadow: var(--shadow-sm); padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color: hsl(var(--primary) / 0.25)"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path></svg>
+<blockquote style="margin: 0; flex: 1 1 auto; font-size: 14.5px; line-height: 23px; color: hsl(var(--secondary-foreground))">{{q.t}}</blockquote>
+<figcaption style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 14px; border-top: 1px solid hsl(var(--border-soft))">
+<span style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 999px; background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600">{{q.ini}}</span><span style="display: flex; flex-direction: column; line-height: 18px"><span style="font-weight: 600">{{q.n}}</span><span style="font-size: 12px; color: hsl(var(--muted-foreground))">{{q.c}}</span></span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; line-height: 18px"><span style="font-size: 11.5px; color: hsl(var(--muted-foreground))">Saved</span><span style="font-weight: 700; color: hsl(var(--success)); font-variant-numeric: tabular-nums">{{q.s}}</span></span>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+
+<!-- FAQ -->
+<section style="background: hsl(var(--surface)); border-top: 1px solid hsl(var(--border))">
+<div style="max-width: 860px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; text-align: center; font-size: 32px; line-height: 40px; font-weight: 800; letter-spacing: -0.015em">Frequently asked questions</h2>
+<p style="margin: 0 0 12px; text-align: center; font-size: 16px; color: hsl(var(--muted-foreground))">Everything you need to know about education loans through Buddy4Study.</p>
+<sc-for list="{{faqs}}" as="f" hint-placeholder-count="8">
+<div style="background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 12px">
+<button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; border: 0; border-radius: 12px; background: transparent; font-size: 15px; font-weight: 500; text-align: left">
+<span>{{f.q}}</span>
+<span style="{{f.chev}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span>
+</button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 0 20px 18px; color: hsl(var(--secondary-foreground)); line-height: 23px">{{f.a}}</p>
+</sc-if>
+</div>
+</sc-for>
+<p style="margin: 20px 0 0; text-align: center; font-size: 12px; color: hsl(var(--muted-foreground))">Disclaimer: calculations are estimates. Actual benefits may vary based on eligibility and lender terms.</p>
+</div>
+</section>
+
+<dc-import name="PublicFooter" hint-size="100%,380px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+function b4sAuthed(cmp) {
+  if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
+  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+}
+function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), amount: 0, faq: 1 };
+  }
+  componentDidMount() {
+    this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
+  }
+  componentWillUnmount() { try { if (typeof removeEventListener === 'function') removeEventListener('storage', this._onStore); } catch (e) {} }
+  renderVals() {
+    const v = this._rv();
+    const a = b4sAuthed(this);
+    v.authed = a; v.guest = !a;
+    v.loginHref = a ? 'Dashboard.dc.html' : 'Login.dc.html';
+    v.applyHref = a ? 'Applications.dc.html' : 'Login.dc.html';
+    return v;
+  }
+  _rv() {
+    const s = this.state;
+    const fmtINR = (n) => n.toLocaleString('en-IN');
+    const CHIPS = [['₹1L', 100000], ['₹2L', 200000], ['₹3L', 300000], ['₹5L', 500000], ['₹7.5L', 750000], ['₹10L', 1000000], ['₹20L', 2000000], ['₹40L+', 4000000], ['₹1 Cr', 10000000]];
+    const chip = (on) => ({ height: '32px', padding: '0 12px', borderRadius: '999px', border: '1px solid ' + (on ? 'hsl(var(--primary))' : 'hsl(220 16% 88%)'), background: on ? 'hsl(var(--primary) / 0.08)' : 'hsl(0 0% 100%)', color: on ? 'hsl(var(--primary))' : 'hsl(222 25% 20%)', fontSize: '13px', fontWeight: on ? 600 : 500, fontVariantNumeric: 'tabular-nums' });
+    const FAQ = [
+      ['What is an education loan?', 'A loan that covers tuition, hostel, books and other study costs. You usually start repaying after your course ends, with interest charged during the study period.'],
+      ['Who is eligible to apply?', 'Indian students with confirmed admission to a recognised course in India or abroad. Most lenders also need a parent or guardian as co-applicant.'],
+      ['What funding options are available?', 'Public and private bank loans, NBFC loans, government interest subsidy schemes like CSIS, and scholarships that reduce how much you need to borrow.'],
+      ['What types of education loans can I choose from?', 'Secured loans with collateral, collateral-free loans up to a set limit, and study-abroad loans. We show which ones fit your course and amount.'],
+      ['How much loan amount can I get?', 'From ₹50,000 up to ₹1 crore or more, depending on the course, college, co-applicant income and whether you offer collateral.'],
+      ['What documents are required?', 'Admission letter, fee structure, mark sheets, ID and address proof, and income proof of the co-applicant. Collateral papers are needed only for secured loans.'],
+      ['Do I need a co-applicant?', 'Yes, most lenders need a parent, guardian or spouse as co-applicant. Their income and credit history affect the rate you get.'],
+      ['What is the repayment period?', 'Usually 5 to 15 years after a moratorium of course duration plus 6 to 12 months.'],
+      ['What interest rate will I get?', 'Rates start from about 6.85% at national banks and vary by lender, course, college and co-applicant profile.'],
+      ['Why not rely only on scholarships?', 'Scholarships rarely cover the full cost. Combining them with a well-planned loan closes the gap without overborrowing.'],
+      ['How long does approval take?', 'Typically 7 to 15 working days once all documents are submitted. Some NBFCs approve faster.'],
+      ['Why apply through Buddy4Study?', 'We compare offers from several lenders, check subsidy eligibility, and support you until disbursement, at no cost to you.'],
+      ['Is my data safe?', 'Yes. Your details are shared only with the lenders you choose to apply to, and never sold.'],
+    ];
+    const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
+    const th = THEMES[this.state.theme] || THEMES.brown;
+    return {
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
+      heroPoints: [
+        { t: 'No collateral needed', icon: 'M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z' },
+        { t: 'Education loans from just 6.85% at national banks', icon: 'M19 5 5 19M6.5 4a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 15a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z' },
+        { t: '100% interest subsidy through the CSIS scheme', icon: 'M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z' },
+        { t: 'Simple process with end-to-end support', icon: 'M22 12h-4l-3 9L9 3l-3 9H2' },
+        { t: 'Trusted by 5 lakh+ students', icon: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' },
+      ],
+      amount: s.amount, amountText: s.amount ? fmtINR(s.amount) : '',
+      onAmount: (e) => { const v = Number(String(e.target.value).replace(/[^0-9]/g, '')); this.setState({ amount: Math.min(v, 100000000) }); },
+      onSlide: (e) => this.setState({ amount: Number(e.target.value) }),
+      chips: CHIPS.map((c) => ({ l: c[0], on: s.amount === c[1], style: chip(s.amount === c[1]), pick: () => this.setState({ amount: c[1] }) })),
+      stats: [
+        { v: '15,000+', l: 'Scholarships listed', d: 'Government, private and international', icon: 'M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5' },
+        { v: '1.4 Cr+', l: 'Students on the platform', d: "India's largest education community", icon: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' },
+        { v: '₹900+ Cr', l: 'Funds managed', d: 'Scholarships and education finance', icon: 'M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4' },
+        { v: '1.53 lakh+', l: 'Students helped', d: 'With scholarships and loan planning', icon: 'M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5' },
+      ],
+      helps: [
+        { n: '01', t: 'Explore loan options', d: 'See education loans from public and private banks and NBFCs, matched to your course and college.', icon: 'M21 21l-4.3-4.3M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16z' },
+        { n: '02', t: 'Find eligible loan schemes', d: 'Check the schemes you qualify for, including PM Vidyalaxmi, CSIS and state-level subsidies.', icon: 'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M9 15l2 2 4-4' },
+        { n: '03', t: 'Connect with lenders', d: 'Apply to the right lender and get support until the money reaches your college.', icon: 'm11 17 2 2a1 1 0 1 0 3-3M14 14l2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4M21 3l1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8' },
+      ],
+      banks: ['[Partner bank 1]', '[Partner bank 2]', '[Partner bank 3]', '[Partner bank 4]', '[Partner NBFC 1]', '[Partner NBFC 2]', '[Partner NBFC 3]', '[Partner lender 8]'],
+      quotes: [
+        { t: 'I did not know I qualified for a full interest subsidy. Buddy4Study walked me through the CSIS scheme and the paperwork.', n: 'Priya Sharma', c: 'IIM Lucknow', s: '₹2.8 lakh', ini: 'PS' },
+        { t: 'I did not know about the scholarship options. This tool showed me exactly how much I could save before taking a loan.', n: 'Rahul Verma', c: 'XLRI Jamshedpur', s: '₹1.5 lakh', ini: 'RV' },
+        { t: 'The calculator helped me compare loan options and pick the best one. My family is relieved.', n: 'Ananya Patel', c: 'ISB Hyderabad', s: '₹4.2 lakh', ini: 'AP' },
+      ],
+      faqs: FAQ.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, toggle: () => this.setState({ faq: s.faq === i ? -1 : i }), chev: { display: 'inline-flex', color: 'hsl(220 10% 46%)', transform: s.faq === i ? 'rotate(180deg)' : 'none', transition: 'transform .2s' } })),
+    };
+  }
+}
+</script>
+</body>
+</html>
