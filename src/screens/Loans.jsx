@@ -4,6 +4,7 @@
 // Edit the design file and run `npm run convert` instead.
 import React from 'react';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import PublicFooter from '@/components/PublicFooter';
 import PublicHeader from '@/components/PublicHeader';
 
@@ -11,14 +12,14 @@ const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--fon
 
 function b4sAuthed(cmp) {
   if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
-  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+  try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
 }
-function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+function b4sSetAuth(on) { try { if (typeof b4sStorage !== 'undefined') { if (on) b4sStorage.setItem('b4s-auth', '1'); else b4sStorage.removeItem('b4s-auth'); } } catch (e) {} }
 class Loans extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), amount: 0, faq: 1 };
+    this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), amount: 0, faq: 1 };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -56,7 +57,7 @@ class Loans extends React.Component {
     const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       heroPoints: [
         { t: 'No collateral needed', icon: 'M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z' },
@@ -92,7 +93,7 @@ class Loans extends React.Component {
 }
 
 Loans.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Loans" precedence="dc">{CSS}</style>

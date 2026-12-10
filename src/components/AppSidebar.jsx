@@ -5,13 +5,14 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 
 
 const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:\"Nunito\",\"Inter\",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}body{margin:0}\n.sb{transition:width .2s ease-out}\n.sb-tog{transition:background-color .15s,color .15s}.sb-tog:hover{background:hsl(var(--primary) / .08)!important;color:hsl(var(--primary))!important}\n.sb-c .nav-item{justify-content:center;padding:0!important;gap:0!important}\n.sb-c .nav-item > span:not(:first-child){display:none}\n.sb-c .sb-hide{display:none!important}\n.sb-c .sb-head{flex-direction:column;justify-content:center!important;height:auto!important;gap:10px!important;padding:14px 0!important}\n\n@media (max-width: 900px){\n nav.sb{position:fixed!important;left:0;right:0;bottom:0;z-index:75;width:100%!important;height:64px;flex-direction:row!important;align-items:stretch;gap:0!important;padding:4px 6px calc(4px + env(safe-area-inset-bottom))!important;background:hsl(var(--surface));border-top:1px solid hsl(var(--sidebar-border));box-shadow:0 -8px 24px -14px hsl(222 25% 14% / .25)}\n nav.sb .sb-head,nav.sb .sb-hide{display:none!important}\n nav.sb .nav-item{flex:1 1 0;flex-direction:column!important;justify-content:center!important;gap:3px!important;height:auto!important;padding:0!important;font-size:11px!important;border-radius:10px!important;position:relative}\n nav.sb .nav-item > span:first-of-type{display:block!important;flex:0 0 auto!important}\n nav.sb .nav-item > span:not(:first-of-type){position:absolute;top:2px;left:calc(50% + 6px);transform:scale(.85)}\n nav.sb .nav-item svg{width:20px;height:20px}\n}\n";
 
 class AppSidebar extends React.Component {
   state = {};
-  constructor(props) { super(props); this.state = { collapsed: (() => { try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-sidebar') === 'collapsed'; } catch (e) { return false; } })() }; }
+  constructor(props) { super(props); this.state = { collapsed: (() => { try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-sidebar') === 'collapsed'; } catch (e) { return false; } })() }; }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-sidebar') this.setState({ collapsed: e.newValue === 'collapsed' }); };
     try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
@@ -28,7 +29,7 @@ class AppSidebar extends React.Component {
       togL: c ? 'Expand menu' : 'Collapse menu',
       togIcon: c ? 'm14 9 3 3-3 3' : 'm16 15-3-3 3-3',
       exploreRule: c ? { height: '1px', margin: '12px 8px', background: 'hsl(var(--sidebar-border))' } : { display: 'none' },
-      toggle: () => { const n = !c; try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-sidebar', n ? 'collapsed' : 'open'); } catch (e) {} this.setState({ collapsed: n }); },
+      toggle: () => { const n = !c; try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-sidebar', n ? 'collapsed' : 'open'); } catch (e) {} this.setState({ collapsed: n }); },
       s: { home: st('home'), matches: st('matches'), apps: st('apps'), docs: st('docs'), profile: st('profile'), community: st('community') },
       explore: [
         { n: '01', label: 'Admissions', href: '/admissions' },
@@ -42,7 +43,7 @@ class AppSidebar extends React.Component {
 }
 
 AppSidebar.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-AppSidebar" precedence="dc">{CSS}</style>

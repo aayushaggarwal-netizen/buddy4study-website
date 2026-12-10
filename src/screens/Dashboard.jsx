@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import AppSidebar from '@/components/AppSidebar';
 import AppTopbar from '@/components/AppTopbar';
 
@@ -12,7 +13,7 @@ const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--fon
 
 class Dashboard extends React.Component {
   state = {};
-  constructor(props) { super(props); this.state = { done: {}, tab: 'all', askedQ: '', ob: (() => { try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-onboarded') ? 0 : 1; } catch (e) { return 0; } })(), obName: (() => { try { return (typeof localStorage !== 'undefined' && localStorage.getItem('b4s-name')) || ''; } catch (e) { return ''; } })(), obStage: '' }; }
+  constructor(props) { super(props); this.state = { done: {}, tab: 'all', askedQ: '', ob: (() => { try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-onboarded') ? 0 : 1; } catch (e) { return 0; } })(), obName: (() => { try { return (typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-name')) || ''; } catch (e) { return ''; } })(), obStage: '' }; }
   renderVals() {
     const s = this.state;
     const stage = this.props.stage ?? 'class12';
@@ -129,7 +130,7 @@ class Dashboard extends React.Component {
       greeting: part + ', ' + (((this.state.obName || '').trim().split(/\s+/)[0]) || 'Ananya'),
       ...(() => {
         const st = this.state; const step = st.ob; const name = (st.obName || '').trim();
-        const done = () => { try { if (typeof localStorage !== 'undefined') { localStorage.setItem('b4s-onboarded', '1'); if (name) localStorage.setItem('b4s-name', name); if (st.obStage) localStorage.setItem('b4s-stage', st.obStage); } } catch (e) {} this.setState({ ob: 0 }); };
+        const done = () => { try { if (typeof b4sStorage !== 'undefined') { b4sStorage.setItem('b4s-onboarded', '1'); if (name) b4sStorage.setItem('b4s-name', name); if (st.obStage) b4sStorage.setItem('b4s-stage', st.obStage); } } catch (e) {} this.setState({ ob: 0 }); };
         const ok = step === 1 ? name.length >= 2 : !!st.obStage;
         const STG = [['school', 'Class 11–12', 'Choosing a college'], ['ug', 'In college', 'Undergraduate'], ['final', 'Final year', 'Looking for jobs'], ['pg', 'Postgraduate', 'Master’s or PhD']];
         return {
@@ -211,7 +212,7 @@ class Dashboard extends React.Component {
 }
 
 Dashboard.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Dashboard" precedence="dc">{CSS}</style>

@@ -5,6 +5,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
+import __override from '@/overrides/Login';
 
 
 const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:\"Nunito\",\"Inter\",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*=\"border-radius: 12px\"]):not([style*=\"border-radius: 8px\"]),.b4s a[style*=\"border-radius: 4px\"]{border-radius:999px!important}\nbody{margin:0;background:hsl(30 25% 97.5%)}\na{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}\n.b4s *{box-sizing:border-box}\n.b4s button,.b4s input,.b4s select{font:inherit;color:inherit}\n.b4s button{cursor:pointer}\n.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}\n.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}\n.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}\n.b4s input[type=checkbox]{accent-color:hsl(var(--primary))}\n.lg-input{height:46px;padding:0 14px;border:1px solid hsl(var(--input));border-radius:12px;background:hsl(var(--surface));font-size:14px;transition:border-color .15s,box-shadow .15s}\n.lg-input:focus{outline:none;border-color:hsl(var(--primary) / .6);box-shadow:0 0 0 3px hsl(var(--primary) / .12)}\n.lg-field{display:flex;align-items:center;height:46px;border:1px solid hsl(var(--input));border-radius:12px;background:hsl(var(--surface));overflow:hidden;transition:border-color .15s,box-shadow .15s}\n.lg-field:focus-within{border-color:hsl(var(--primary) / .6);box-shadow:0 0 0 3px hsl(var(--primary) / .12)}\n@keyframes spFloat{0%,100%{transform:translate(-50%,-50%) rotate(-2deg)}50%{transform:translate(-50%,-56%) rotate(2deg)}}\n@keyframes spShadow{0%,100%{transform:translateX(-50%) scaleX(1);opacity:1}50%{transform:translateX(-50%) scaleX(.82);opacity:.6}}\n@keyframes spSpin{to{transform:rotate(360deg)}}\n@keyframes spIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}\n@keyframes spBob{0%,100%{translate:0 0}50%{translate:0 -6px}}\n.sp-float{animation:spFloat 4.5s ease-in-out infinite;transform-origin:50% 90%}\n.sp-shadow{animation:spShadow 4.5s ease-in-out infinite}\n.sp-ring{animation:spSpin 40s linear infinite}\n.sp-chip{opacity:0;animation:spIn .5s ease-out forwards,spBob 5s ease-in-out infinite}\n.sp-chip-1{animation-delay:.4s,1s}.sp-chip-2{animation-delay:.7s,1.8s}.sp-chip-3{animation-delay:1s,2.6s}\n@media (prefers-reduced-motion: reduce){.sp-float,.sp-shadow,.sp-ring,.sp-chip{animation:none!important;opacity:1!important}}\n@media (max-width: 900px){.lg-visual{display:none!important}}\n.lg-link{border:0;background:transparent;padding:0;font-size:inherit;font-weight:600;color:hsl(var(--primary));text-decoration:underline;text-underline-offset:2px;cursor:pointer;color:hsl(var(--primary))!important}\n.lg-link:hover{color:hsl(var(--primary-hover))}\n.lg-lang-opt{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:8px 12px;border:0;border-radius:8px;background:transparent;font-size:14px;text-align:left}\n.lg-lang-opt:hover{background:hsl(var(--primary) / .06)}\n@keyframes lgIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}\n.lg-modal{animation:lgIn .18s ease-out}\n/*R*/\n.b4s img,.b4s video{max-width:100%}\n.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}\n.m-apply{display:none}\n@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}\n.b4s{overflow-x:clip}\n@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}\n@media (max-width: 900px){\n .b4s [style*=\"padding: 72px 32px\"],.b4s [style*=\"padding: 64px 32px\"],.b4s [style*=\"padding: 56px 32px\"]{padding-top:44px!important;padding-bottom:44px!important}\n .b4s [style*=\"font-size: 64px\"],.b4s [style*=\"font-size: 56px\"],.b4s [style*=\"font-size: 52px\"],.b4s [style*=\"font-size: 48px\"]{font-size:40px!important;line-height:1.2!important}\n}\n@media (max-width: 640px){\n .b4s [style*=\"margin: 0px auto\"],.b4s [style*=\"margin: 0 auto\"]{padding-left:16px!important;padding-right:16px!important}\n .b4s [style*=\"font-size: 64px\"],.b4s [style*=\"font-size: 56px\"],.b4s [style*=\"font-size: 52px\"],.b4s [style*=\"font-size: 48px\"],.b4s [style*=\"font-size: 44px\"],.b4s [style*=\"font-size: 42px\"],.b4s [style*=\"font-size: 40px\"]{font-size:30px!important;line-height:1.25!important}\n .b4s [style*=\"font-size: 36px\"],.b4s [style*=\"font-size: 34px\"],.b4s [style*=\"font-size: 32px\"]{font-size:26px!important;line-height:1.25!important}\n .b4s h2[style*=\"font-size: 30px\"],.b4s h2[style*=\"font-size: 28px\"],.b4s h1[style*=\"font-size: 28px\"],.b4s h1[style*=\"font-size: 30px\"]{font-size:23px!important;line-height:1.3!important}\n .b4s [style*=\"padding: 72px 32px\"],.b4s [style*=\"padding: 64px 32px\"],.b4s [style*=\"padding: 56px 32px\"],.b4s [style*=\"padding: 48px 32px\"]{padding-top:36px!important;padding-bottom:36px!important}\n .b4s [style*=\"padding: 28px;\"],.b4s [style*=\"padding: 32px;\"]{padding:20px!important}\n .b4s [style*=\"padding: 24px;\"]{padding:18px!important}\n .b4s table{display:block;overflow-x:auto;max-width:100%}\n .b4s [style*=\"flex: 0 0 210px\"],.b4s [style*=\"flex: 0 0 200px\"],.b4s [style*=\"flex: 0 0 220px\"],.b4s [style*=\"flex: 0 0 240px\"]{flex-basis:100%!important}\n .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}\n}\n/*/R*/\n";
@@ -12,12 +14,12 @@ const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--fon
 const LANGS = [['en', 'English', 'English'], ['hi', 'हिन्दी', 'Hindi'], ['kn', 'ಕನ್ನಡ', 'Kannada'], ['mr', 'मराठी', 'Marathi'], ['gu', 'ગુજરાતી', 'Gujarati'], ['bn', 'বাংলা', 'Bengali']];
 function b4sAuthed(cmp) {
   if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
-  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+  try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
 }
-function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+function b4sSetAuth(on) { try { if (typeof b4sStorage !== 'undefined') { if (on) b4sStorage.setItem('b4s-auth', '1'); else b4sStorage.removeItem('b4s-auth'); } } catch (e) {} }
 class Login extends React.Component {
   state = {};
-  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), mode: 'login', mobile: '', otpSent: false, otp: '', lang: 'en', langOpen: false, modal: null, timer: 0, channel: 'sms', helpNote: '' }; }
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), mode: 'login', mobile: '', otpSent: false, otp: '', lang: 'en', langOpen: false, modal: null, timer: 0, channel: 'sms', helpNote: '' }; }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
     try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
@@ -46,7 +48,7 @@ class Login extends React.Component {
     return {
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       theme: this.state.theme,
-      setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       eyebrow: 'Log in or sign up',
       heading: 'Welcome to Buddy4Study',
       sub: 'New or returning, it works the same way. We will log you in or create your free profile.',
@@ -110,7 +112,7 @@ class Login extends React.Component {
 }
 
 Login.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Login" precedence="dc">{CSS}</style>
@@ -118,5 +120,7 @@ Login.prototype.render = function render() {
     </>
   );
 };
+
+__override(Login);
 
 export default Login;

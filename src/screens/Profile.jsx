@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import AppSidebar from '@/components/AppSidebar';
 import AppTopbar from '@/components/AppTopbar';
 
@@ -93,7 +94,7 @@ class Profile extends React.Component {
 }
 
 Profile.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Profile" precedence="dc">{CSS}</style>

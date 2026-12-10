@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 
 
 const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:\"Nunito\",\"Inter\",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*=\"border-radius: 12px\"]):not([style*=\"border-radius: 8px\"]),.b4s a[style*=\"border-radius: 4px\"]{border-radius:999px!important}body{margin:0}";
@@ -26,7 +27,7 @@ class PublicFooter extends React.Component {
 }
 
 PublicFooter.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-PublicFooter" precedence="dc">{CSS}</style>

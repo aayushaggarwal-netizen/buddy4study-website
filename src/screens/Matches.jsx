@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import AppSidebar from '@/components/AppSidebar';
 import AppTopbar from '@/components/AppTopbar';
 
@@ -14,7 +15,7 @@ class SrcSch extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { sortOpen: false, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), filtersOpen: false, playing: -1, view: 'list', level: 'all', types: [], income: 'any', soon: false, sort: 'recommended', q: '', sq: '', applied: [], thinking: false };
+    this.state = { sortOpen: false, theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), filtersOpen: false, playing: -1, view: 'list', level: 'all', types: [], income: 'any', soon: false, sort: 'recommended', q: '', sq: '', applied: [], thinking: false };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -111,7 +112,7 @@ class SrcSch extends React.Component {
     const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       sq: s.sq, onSq: (e) => this.setState({ sq: e.target.value }),
       onSqKey: (e) => { if (e.key === 'Enter') this.sparky(s.sq); },
@@ -167,7 +168,7 @@ class SrcSch extends React.Component {
 
 class SrcJob extends React.Component {
   state = {};
-  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), type: 'all', q: '', view: 'list' }; }
+  constructor(props) { super(props); this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), type: 'all', q: '', view: 'list' }; }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
     try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
@@ -220,7 +221,7 @@ class SrcJob extends React.Component {
     const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       q: s.q, onQ: (e) => this.setState({ q: e.target.value }),
       types: TYPES.map((t) => ({ label: t[1], on: s.type === t[0], style: chip(s.type === t[0]), pick: () => this.setState({ type: t[0] }) })),
@@ -249,7 +250,7 @@ class SrcAdm extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false };
+    this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -346,7 +347,7 @@ class SrcAdm extends React.Component {
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
       featured: featured,
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       streams: STREAMS.map((x) => ({ label: x[1], on: s.stream === x[0], pick: () => this.setState({ stream: x[0] }),
         style: { flex: '1 0 auto', height: '40px', padding: '0 16px', border: 0, borderRadius: '6px', fontSize: '14px', fontWeight: s.stream === x[0] ? 600 : 500, background: s.stream === x[0] ? 'hsl(0 0% 100%)' : 'transparent', color: s.stream === x[0] ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.stream === x[0] ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' } })),
@@ -384,7 +385,7 @@ class SrcAdm extends React.Component {
 
 class SrcOff extends React.Component {
   state = {};
-  constructor(props) { super(props); this.state = { playing: -1, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), cat: 'all', view: 'grid' }; }
+  constructor(props) { super(props); this.state = { playing: -1, theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), cat: 'all', view: 'grid' }; }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
     try { if (typeof addEventListener === 'function') addEventListener('storage', this._onStore); } catch (e) {}
@@ -434,7 +435,7 @@ class SrcOff extends React.Component {
     const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       count: DATA.filter((o) => s.cat === 'all' || o.c === s.cat).length,
       isList: s.view === 'list', isGrid: s.view === 'grid',
@@ -447,7 +448,7 @@ class SrcOff extends React.Component {
     };
   }
 }
-const SRC_STATE = { SrcSch: () => ({ sortOpen: false, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), filtersOpen: false, playing: -1, view: 'list', level: 'all', types: [], income: 'any', soon: false, sort: 'recommended', q: '', sq: '', applied: [], thinking: false }), SrcJob: () => ({ theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), type: 'all', q: '', view: 'list' }), SrcAdm: () => ({ theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false }), SrcOff: () => ({ playing: -1, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), cat: 'all', view: 'grid' }) };
+const SRC_STATE = { SrcSch: () => ({ sortOpen: false, theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), filtersOpen: false, playing: -1, view: 'list', level: 'all', types: [], income: 'any', soon: false, sort: 'recommended', q: '', sq: '', applied: [], thinking: false }), SrcJob: () => ({ theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), type: 'all', q: '', view: 'list' }), SrcAdm: () => ({ theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false }), SrcOff: () => ({ playing: -1, theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), cat: 'all', view: 'grid' }) };
 function srcVals(Cls) { try { const f = Object.create(Cls.prototype); f.props = {}; f.state = SRC_STATE[Cls.name](); f.setState = () => {}; return f._rv(); } catch (e) { return {}; } }
 class Matches extends React.Component {
   state = {};
@@ -523,7 +524,7 @@ Object.defineProperty(SrcAdm, 'name', { value: "SrcAdm" });
 Object.defineProperty(SrcOff, 'name', { value: "SrcOff" });
 
 Matches.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Matches" precedence="dc">{CSS}</style>

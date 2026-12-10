@@ -4,20 +4,21 @@
 // Edit the design file and run `npm run convert` instead.
 import React from 'react';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import PublicHeader from '@/components/PublicHeader';
 
 const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--font-body:var(--font-sans);--font-display:\"Nunito\",\"Inter\",ui-sans-serif,system-ui,sans-serif}.b4s h1,.b4s h2,.b4s h3,.b4s h4,.b4s h5,.b4s h6{font-family:var(--font-display)}.b4s button:not([style*=\"border-radius: 12px\"]):not([style*=\"border-radius: 8px\"]),.b4s a[style*=\"border-radius: 4px\"]{border-radius:999px!important}\nbody{margin:0;background:hsl(30 25% 97.5%)}\na{color:hsl(var(--primary))}a:hover{color:hsl(var(--primary-hover))}\n.b4s *{box-sizing:border-box}\n.b4s button,.b4s input,.b4s select,.b4s textarea{font:inherit;color:inherit}\n.b4s button{cursor:pointer}\n.b4s a:focus-visible,.b4s button:focus-visible,.b4s input:focus-visible,.b4s select:focus-visible{outline:2px solid hsl(var(--ring));outline-offset:2px}\n.btn-primary{transition:background-color .15s}.btn-primary:hover{background:hsl(var(--primary) / .9)!important}\n.btn-outline{transition:background-color .15s,border-color .15s}.btn-outline:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}\n.nav-item{transition:background-color .15s,color .15s}.nav-item:hover{background:hsl(220 16% 94%)!important;color:hsl(222 25% 14%)!important}\n.card-h{transition:border-color .15s}.card-h:hover{border-color:hsl(222 25% 14% / .2)!important}\n.pill-q{transition:background-color .15s,border-color .15s}.pill-q:hover{background:hsl(var(--primary) / .05)!important;border-color:hsl(var(--primary) / .5)!important}\n.mega-link{transition:color .15s}.mega-link:hover{color:hsl(var(--primary))!important}\n@keyframes b4sdot{0%,80%,100%{opacity:.25}40%{opacity:1}}.ai-dot{animation:b4sdot 1.1s ease-in-out infinite}\n@keyframes b4sfade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}.fade-in{animation:b4sfade .25s ease-out}\n@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}\n@media (max-width: 900px){.sp-split{height:auto!important}.sp-chat{height:70vh!important;border-right:0!important;border-bottom:1px solid hsl(220 16% 92%)}}\n/*R*/\n.b4s img,.b4s video{max-width:100%}\n.b4s h1,.b4s h2,.b4s h3,.b4s h4{color:inherit}\n.m-apply{display:none}\n@media (max-width: 900px){.m-apply{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(var(--surface));border-top:1px solid hsl(var(--border));box-shadow:0 -8px 24px -12px hsl(222 25% 14% / .2)}.m-apply a{flex:1 1 auto}.b4s:has(.m-apply){padding-bottom:72px}.b4s:has(.m-apply) .cl-fab{bottom:84px!important}}\n.b4s{overflow-x:clip}\n@media (max-width: 1080px){.b4s-nav{display:none!important}.b4s-menu{display:inline-flex!important}}\n@media (max-width: 900px){\n .b4s [style*=\"padding: 72px 32px\"],.b4s [style*=\"padding: 64px 32px\"],.b4s [style*=\"padding: 56px 32px\"]{padding-top:44px!important;padding-bottom:44px!important}\n .b4s [style*=\"font-size: 64px\"],.b4s [style*=\"font-size: 56px\"],.b4s [style*=\"font-size: 52px\"],.b4s [style*=\"font-size: 48px\"]{font-size:40px!important;line-height:1.2!important}\n}\n@media (max-width: 640px){\n .b4s [style*=\"margin: 0px auto\"],.b4s [style*=\"margin: 0 auto\"]{padding-left:16px!important;padding-right:16px!important}\n .b4s [style*=\"font-size: 64px\"],.b4s [style*=\"font-size: 56px\"],.b4s [style*=\"font-size: 52px\"],.b4s [style*=\"font-size: 48px\"],.b4s [style*=\"font-size: 44px\"],.b4s [style*=\"font-size: 42px\"],.b4s [style*=\"font-size: 40px\"]{font-size:30px!important;line-height:1.25!important}\n .b4s [style*=\"font-size: 36px\"],.b4s [style*=\"font-size: 34px\"],.b4s [style*=\"font-size: 32px\"]{font-size:26px!important;line-height:1.25!important}\n .b4s h2[style*=\"font-size: 30px\"],.b4s h2[style*=\"font-size: 28px\"],.b4s h1[style*=\"font-size: 28px\"],.b4s h1[style*=\"font-size: 30px\"]{font-size:23px!important;line-height:1.3!important}\n .b4s [style*=\"padding: 72px 32px\"],.b4s [style*=\"padding: 64px 32px\"],.b4s [style*=\"padding: 56px 32px\"],.b4s [style*=\"padding: 48px 32px\"]{padding-top:36px!important;padding-bottom:36px!important}\n .b4s [style*=\"padding: 28px;\"],.b4s [style*=\"padding: 32px;\"]{padding:20px!important}\n .b4s [style*=\"padding: 24px;\"]{padding:18px!important}\n .b4s table{display:block;overflow-x:auto;max-width:100%}\n .b4s [style*=\"flex: 0 0 210px\"],.b4s [style*=\"flex: 0 0 200px\"],.b4s [style*=\"flex: 0 0 220px\"],.b4s [style*=\"flex: 0 0 240px\"]{flex-basis:100%!important}\n .cl-fab,.gz-fab{right:16px!important;bottom:16px!important}\n}\n/*/R*/\n";
 
 function b4sAuthed(cmp) {
   if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
-  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+  try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
 }
-function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+function b4sSetAuth(on) { try { if (typeof b4sStorage !== 'undefined') { if (on) b4sStorage.setItem('b4s-auth', '1'); else b4sStorage.removeItem('b4s-auth'); } } catch (e) {} }
 class AskSparky extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), draft: '', msgs: [], lastQ: '', busy: false, tab: 'all', sort: 'match' };
+    this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), draft: '', msgs: [], lastQ: '', busy: false, tab: 'all', sort: 'match' };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -110,7 +111,7 @@ class AskSparky extends React.Component {
     const THEMES = { brown: ['18 55% 33%', '18 55% 27%', '18 55% 40%'], mulberry: ['330 48% 32%', '330 48% 26%', '330 48% 40%'], vine: ['272 42% 30%', '272 42% 24%', '272 42% 38%'] };
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       isLanding: s.msgs.length === 0, isSplit: s.msgs.length > 0,
       draft: s.draft, onDraft: (e) => this.setState({ draft: e.target.value }),
@@ -142,7 +143,7 @@ class AskSparky extends React.Component {
 }
 
 AskSparky.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-AskSparky" precedence="dc">{CSS}</style>

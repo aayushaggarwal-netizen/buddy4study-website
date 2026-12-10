@@ -1,4 +1,5 @@
 import './globals.css';
+import Toaster from '@/lib/Toaster';
 
 export const metadata = {
   title: { default: 'Buddy4Study', template: '%s' },
@@ -17,7 +18,10 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&family=Cabin+Sketch:wght@700&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Toaster />
+      </body>
     </html>
   );
 }

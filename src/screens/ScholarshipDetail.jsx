@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import PublicFooter from '@/components/PublicFooter';
 import PublicHeader from '@/components/PublicHeader';
 
@@ -12,14 +13,14 @@ const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--fon
 
 function b4sAuthed(cmp) {
   if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
-  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+  try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
 }
-function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+function b4sSetAuth(on) { try { if (typeof b4sStorage !== 'undefined') { if (on) b4sStorage.setItem('b4s-auth', '1'); else b4sStorage.removeItem('b4s-auth'); } } catch (e) {} }
 class ScholarshipDetail extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { video: false, saved: false, shared: false, theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), answers: [null, null, null], faq: 0, course: 'btech' };
+    this.state = { video: false, saved: false, shared: false, theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), answers: [null, null, null], faq: 0, course: 'btech' };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -66,7 +67,7 @@ class ScholarshipDetail extends React.Component {
       saveFill: this.state.saved ? 'currentColor' : 'none',
       saveColor: this.state.saved ? 'hsl(var(--primary))' : 'hsl(var(--muted-foreground))',
       share: () => this.setState({ shared: true }), shareLabel: this.state.shared ? 'Link copied' : 'Share',
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       due: d === 0 ? 'Closes today' : 'Closes in ' + d + (d === 1 ? ' day' : ' days'),
       dueStyle: Object.assign(pillS(tone[0], tone[1]), { marginTop: '3px', whiteSpace: 'normal', height: 'auto', minHeight: '20px', maxWidth: '100%' }),
@@ -136,7 +137,7 @@ class ScholarshipDetail extends React.Component {
 }
 
 ScholarshipDetail.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-ScholarshipDetail" precedence="dc">{CSS}</style>

@@ -5,6 +5,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { __css, __list, __s, __t } from '@/lib/dc-runtime';
+import { b4sStorage, userView as __userView } from '@/lib/session';
 import PublicFooter from '@/components/PublicFooter';
 import PublicHeader from '@/components/PublicHeader';
 
@@ -12,14 +13,14 @@ const CSS = ".b4s{--font-sans:\"Inter\",ui-sans-serif,system-ui,sans-serif;--fon
 
 function b4sAuthed(cmp) {
   if (!cmp._authL) { cmp._authL = true; try { if (typeof addEventListener === 'function') addEventListener('storage', (e) => { if (e.key === 'b4s-auth') cmp.setState({ _auth: e.newValue }); }); } catch (e) {} }
-  try { return typeof localStorage !== 'undefined' && localStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
+  try { return typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-auth') === '1'; } catch (e) { return false; }
 }
-function b4sSetAuth(on) { try { if (typeof localStorage !== 'undefined') { if (on) localStorage.setItem('b4s-auth', '1'); else localStorage.removeItem('b4s-auth'); } } catch (e) {} }
+function b4sSetAuth(on) { try { if (typeof b4sStorage !== 'undefined') { if (on) b4sStorage.setItem('b4s-auth', '1'); else b4sStorage.removeItem('b4s-auth'); } } catch (e) {} }
 class Admissions extends React.Component {
   state = {};
   constructor(props) {
     super(props);
-    this.state = { theme: (() => { try { const v = typeof localStorage !== 'undefined' && localStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false };
+    this.state = { theme: (() => { try { const v = typeof b4sStorage !== 'undefined' && b4sStorage.getItem('b4s-theme'); return ['brown', 'mulberry', 'vine'].includes(v) ? v : 'brown'; } catch (e) { return 'brown'; } })(), view: 'list', stream: 'eng', sort: 'rank', under2: false, hostel: false, open: false, cmp: [], table: false };
   }
   componentDidMount() {
     this._onStore = (e) => { if (e.key === 'b4s-theme' && e.newValue && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
@@ -116,7 +117,7 @@ class Admissions extends React.Component {
     const th = THEMES[this.state.theme] || THEMES.brown;
     return {
       featured: featured,
-      theme: this.state.theme, setTheme: (t) => { try { if (typeof localStorage !== 'undefined') localStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
+      theme: this.state.theme, setTheme: (t) => { try { if (typeof b4sStorage !== 'undefined') b4sStorage.setItem('b4s-theme', t); } catch (e) {} this.setState({ theme: t }); },
       themeVars: '--primary: ' + th[0] + '; --primary-hover: ' + th[1] + '; --ring: ' + th[2],
       streams: STREAMS.map((x) => ({ label: x[1], on: s.stream === x[0], pick: () => this.setState({ stream: x[0] }),
         style: { flex: '1 0 auto', height: '40px', padding: '0 16px', border: 0, borderRadius: '6px', fontSize: '14px', fontWeight: s.stream === x[0] ? 600 : 500, background: s.stream === x[0] ? 'hsl(0 0% 100%)' : 'transparent', color: s.stream === x[0] ? 'hsl(var(--primary))' : 'hsl(220 10% 40%)', boxShadow: s.stream === x[0] ? '0 1px 2px 0 hsl(222 25% 14% / 0.06)' : 'none' } })),
@@ -153,7 +154,7 @@ class Admissions extends React.Component {
 }
 
 Admissions.prototype.render = function render() {
-  const $v = (this.renderVals && this.renderVals()) || {};
+  const $v = { ...((this.renderVals && this.renderVals()) || {}), __user: __userView() };
   return (
     <>
       <style href="dc-Admissions" precedence="dc">{CSS}</style>
